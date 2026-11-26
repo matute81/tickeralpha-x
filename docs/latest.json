@@ -1,219 +1,199 @@
 {
-  "updated_at": "2026-11-25T02:00:53-05:00",
+  "updated_at": "2026-11-26T01:52:41-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-11-25",
-    "generated_at": "2026-11-25T01:59:47-05:00",
-    "draft_path": "drafts/2026-11-25-am.md",
+    "session_date": "2026-11-26",
+    "generated_at": "2026-11-26T01:51:23-05:00",
+    "draft_path": "drafts/2026-11-26-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "Jobless claims lead eight US prints at 8:30",
+        "title": "ASEAN summit meets as new US tariff headlines land",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Eight US economic releases land at 8:30 a.m.\nET on Nov. 25.\n\nInitial jobless claims carry a 200,000 reading in the survey window \u2014 prior week was 203,000.\n\nThe four-week average is estimated at 196,000 versus 197.75 previously.\n\nThe same window includes durable goods orders (month-over-month estimate +0.4%, prior +1.9%), personal income (+0.4% vs +0.2%), and personal spending (+0.4% vs +0.5%).\n\nThe Fed\u2019s preferred inflation gauge, core PCE excluding food and energy, is expected at +0.3% for the month and +3.2% from a year ago; prior year-over-year was +3.1%.\n\nHeadline PCE is expected at +0.3% month-on-month and +3.8% year-on-year.\n\nOctober new home sales follow at 3:00 p.m.\nET \u2014 estimate 0.65 million units, prior 0.676 million.\n\nWhich 8:30 print do you watch first when the tape is already mixed?",
+        "body": "Reuters tied the Vietnam meetings of the Pacific trade bloc and ASEAN to a new US tariff salvo on Wednesday.\n\n$^HSI closed up 1.6% at 22,320.00.\n\n$^N225 closed up 0.9% at 57,499.16.\n\nThe Wall Street Journal reported Asian markets staged a comeback as investors looked past the latest US tariff proposals, with Wall Street having recouped much of the prior session\u2019s drop ahead of the US Thanksgiving holiday.\n\nWhich regional market print are you tracking against the tariff headlines?",
         "skip_reason": "",
         "supporting_data": [
-          "Initial jobless claims estimate: 200 K \u2014 [source: FMP economic calendar]",
-          "Initial jobless claims previous: 203 K \u2014 [source: FMP economic calendar]",
-          "Jobless claims 4-week average estimate: 196 K \u2014 [source: FMP economic calendar]",
-          "Jobless claims 4-week average previous: 197.75 K \u2014 [source: FMP economic calendar]",
-          "Durable goods orders MoM estimate: 0.4% \u2014 [source: FMP economic calendar]",
-          "Durable goods orders MoM previous: 1.9% \u2014 [source: FMP economic calendar]",
-          "Core PCE Price Index YoY estimate: 3.2% \u2014 [source: FMP economic calendar]",
-          "Core PCE Price Index YoY previous: 3.1% \u2014 [source: FMP economic calendar]",
-          "New Home Sales (Oct) estimate: 0.65 M \u2014 [source: FMP economic calendar]",
-          "New Home Sales (Oct) previous: 0.676 M \u2014 [source: FMP economic calendar]"
+          "Hang Seng change: +1.6% \u2014 [FMP: ^HSI index quote]",
+          "Hang Seng level: 22,320.00 \u2014 [FMP: ^HSI index quote]",
+          "Nikkei 225 change: +0.9% \u2014 [FMP: ^N225 index quote]",
+          "Nikkei 225 level: 57,499.16 \u2014 [FMP: ^N225 index quote]"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
+        "source_url": "https://www.reuters.com/markets/emerging/pacific-trade-bloc-asean-meet-vietnam-trump-fires-new-tariff-salvo-2026-11-26/",
+        "source_notes": "https://www.reuters.com/markets/emerging/pacific-trade-bloc-asean-meet-vietnam-trump-fires-new-tariff-salvo-2026-11-26/"
       },
       {
-        "title": "Reports cite tariff steps on 16 economies",
+        "title": "10-year Treasury at 4.8% as Fed-inflation debate widens",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Reports describe tariff increases aimed at 16 major economies, including China and the European Union.\n\nThat policy story sits next to Reuters reporting that US and Chinese officials discussed farm trade and market access in agriculture talks.\n\nIn the prior US index session, the S&P 500 finished at 7,201.09, down 0.5% on the day.\n\nThe Nasdaq Composite closed at 23,733.53, down 1.5%.\n\nThe Dow Jones Industrial Average closed at 50,018.70, up 0.9%.\n\nJapan\u2019s Nikkei 225 closed at 57,011.62, down 2.8%.\n\nThe WSJ tied softer Asian equities to doubts around the AI trade and tariff headlines.\n\nWhen tariff headlines hit, do you start with indexes or the trade headlines?",
+        "body": "The Wall Street Journal described how AI-related equity swings are colliding with a Federal Reserve focused on cooling inflation\u2014how much market stress would count before policy shifts is the subtext in that piece.\n\n$^VIX closed up 7.3% at 28.29.\n\n$^GSPC closed down 0.3% at 7,182.78.\n\n$^IXIC closed down 0.6% at 23,585.80.\n\nThe 10-year Treasury yield in the Nov. 25 curve snapshot was 4.8%; the gap between 2-year and 10-year yields was 0.24 percentage points.\n\nWhat inflation or jobs print do you watch first when 10-year yields sit near these levels?",
         "skip_reason": "",
         "supporting_data": [
-          "S&P 500 close: 7,201.09 \u2014 [source: FMP ^GSPC]",
-          "S&P 500 daily change: -0.5% \u2014 [source: FMP ^GSPC]",
-          "Nasdaq Composite close: 23,733.53 \u2014 [source: FMP ^IXIC]",
-          "Nasdaq Composite daily change: -1.5% \u2014 [source: FMP ^IXIC]",
-          "Dow Jones close: 50,018.70 \u2014 [source: FMP ^DJI]",
-          "Dow Jones daily change: +0.9% \u2014 [source: FMP ^DJI]",
-          "Nikkei 225 close: 57,011.62 \u2014 [source: FMP ^N225]",
-          "Nikkei 225 daily change: -2.8% \u2014 [source: FMP ^N225]"
+          "VIX level: 28.29 \u2014 [FMP: ^VIX index quote]",
+          "VIX change: +7.3% \u2014 [FMP: ^VIX changesPercentage]",
+          "S&P 500 level: 7,182.78 \u2014 [FMP: ^GSPC index quote]",
+          "S&P 500 change: -0.3% \u2014 [FMP: ^GSPC changesPercentage]",
+          "Nasdaq Composite level: 23,585.80 \u2014 [FMP: ^IXIC index quote]",
+          "Nasdaq Composite change: -0.6% \u2014 [FMP: ^IXIC changesPercentage]",
+          "10-year Treasury yield: 4.8% \u2014 [FMP: treasury year10]",
+          "2s10s spread: 0.24 \u2014 [FMP: treasury spread_2s10s]"
         ],
-        "source_url": "https://news.sky.com/story/donald-trump-set-to-raise-tariffs-on-16-major-economies-13616253",
-        "source_notes": "https://news.sky.com/story/donald-trump-set-to-raise-tariffs-on-16-major-economies-13616253"
+        "source_url": "https://www.wsj.com/economy/central-banking/wild-market-swings-are-colliding-with-a-fed-bent-on-taming-inflation-73ccab56",
+        "source_notes": "https://www.wsj.com/economy/central-banking/wild-market-swings-are-colliding-with-a-fed-bent-on-taming-inflation-73ccab56"
       },
       {
-        "title": "US jury convicts Huawei on fraud charges",
+        "title": "Oct goods trade balance due at 8:30, -133B view",
         "status": "ready",
         "kind": "x_idea",
-        "body": "A US jury convicted Huawei on multiple criminal charges, including bank fraud, money laundering, and conspiracy to steal trade secrets.\n\nCNBC reports financial penalties are on the table, with sentencing set for September 2027.\n\nThe verdict arrives in the same news cycle as US\u2013China agriculture talks on farm trade and market access.\n\nCoverage also notes widening spreads on credit default swaps tied to the AI theme.\n\nIn the prior session, Brent crude settled at 89.97, down 1.6% on the day.\n\nGold futures settled at 3,520.80, down 1.2%.\n\nHow much do US legal outcomes on foreign tech firms factor into how you read trade headlines?",
+        "body": "The US goods trade balance for October is scheduled for Nov. 27 at 13:30 ET in the economic calendar.\n\nConsensus estimate: -133B (billions of dollars).\n\nPrior reading: -135.1B.\n\nThe release is flagged high impact; it measures how much the value of imported goods exceeded exports for the month\u2014a monthly read on external demand and trade flows.\n\nAfter the holiday-shortened week, which US data point on the calendar are you lining up first?",
         "skip_reason": "",
         "supporting_data": [
-          "Brent crude price: 89.97 \u2014 [source: FMP BZUSD]",
-          "Brent crude daily change: -1.6% \u2014 [source: FMP BZUSD]",
-          "Gold futures price: 3,520.80 \u2014 [source: FMP GCUSD]",
-          "Gold futures daily change: -1.2% \u2014 [source: FMP GCUSD]"
+          "Event: Goods Trade Balance (Oct) \u2014 [FMP: economic_calendar]",
+          "Estimate: -133B \u2014 [FMP: economic_calendar estimate]",
+          "Previous: -135.1B \u2014 [FMP: economic_calendar previous]",
+          "Scheduled date/time: 2026-11-27 13:30:00 \u2014 [FMP: economic_calendar date]",
+          "Impact: High \u2014 [FMP: economic_calendar impact]"
         ],
-        "source_url": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html",
-        "source_notes": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html"
+        "source_url": "https://financialmodelingprep.com/",
+        "source_notes": "https://financialmodelingprep.com/"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-11-25",
-    "generated_at": "2026-11-25T02:00:19-05:00",
-    "draft_path": "drafts/2026-11-25.md",
+    "session_date": "2026-11-26",
+    "generated_at": "2026-11-26T01:51:50-05:00",
+    "draft_path": "drafts/2026-11-26.md",
     "errors": [],
     "slots": [
       {
-        "title": "Nvidia \u22125.9% as AI doubts return",
+        "title": "Meta +3.4% as Nasdaq slips 0.6%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$NVDA closed down 5.9% at 155.38, off 9.67 from the prior close, on volume above 382 million shares.\n\nThe chip-led Nasdaq lost 1.5% to 23,733.53 while the S&P 500 slipped 0.5% to 7,201.09.\n\nReporting framed the move alongside doubt about the artificial-intelligence trade and tariff jitters after sharp gains had faded in Asian markets.\n\n- $TSM \u22124.0% to 349.20\n- $AVGO \u22124.0% to 301.08\n- $ASML \u22123.4% to 1,336.06\n- $INTC \u22128.1% to 54.80\n\nWhich chip name\u2019s move stood out most on your screen?",
+        "body": "$META closed up 3.4% at 609.89, a 20.07-point gain on the day.\n\nThe Nasdaq Composite finished at 23,585.80, down 0.6% (\u2212147.73 points).\n\nCoverage tied the broader tape to continued pressure on AI-exposed names while a tech-heavy U.S. index was described as nearing bear-market territory.\n\nHow much weight do you put on single-name strength when the index is still red?",
         "skip_reason": "",
         "supporting_data": [
-          "NVDA change: \u22125.9% \u2014 FMP quote / mega_caps",
-          "NVDA price: 155.38 \u2014 FMP quote / mega_caps",
-          "^IXIC: \u22121.5%, 23,733.53 \u2014 FMP indexes",
-          "^GSPC: \u22120.5%, 7,201.09 \u2014 FMP indexes",
-          "TSM: \u22124.0%, 349.20 \u2014 FMP mega_caps",
-          "AVGO: \u22124.0%, 301.08 \u2014 FMP mega_caps",
-          "ASML: \u22123.4%, 1,336.06 \u2014 FMP mega_caps",
-          "INTC: \u22128.1%, 54.80 \u2014 FMP actives"
+          "META price: 609.89 \u2014 mega_caps / FMP EOD",
+          "META changesPercentage: 3.4% \u2014 mega_caps",
+          "META change: 20.07 \u2014 mega_caps",
+          "^IXIC price: 23,585.80 \u2014 indexes",
+          "^IXIC changesPercentage: -0.6% \u2014 indexes",
+          "^IXIC change: -147.73 \u2014 indexes"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-lower-on-ai-doubts-tariff-jitters-a0da3389",
-        "source_notes": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-lower-on-ai-doubts-tariff-jitters-a0da3389"
+        "source_url": "https://news.sky.com/story/nasdaq-100-teeters-on-brink-of-bear-market-as-wall-street-tech-stocks-fall-further-13616624",
+        "source_notes": "https://news.sky.com/story/nasdaq-100-teeters-on-brink-of-bear-market-as-wall-street-tech-stocks-fall-further-13616624"
       },
       {
-        "title": "Healthcare averages up 4.1%",
+        "title": "Oracle \u22125.1% tags 99.34 session low",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Healthcare led the sector board with an average gain of 4.1% among Nasdaq-classified names.\n\nMegacap pharma and biotech closed higher on the day.\n\n- $ABBV +4.1% to 300.28\n- $LLY +3.2% to 1,407.59\n- $JNJ +2.9% to 276.46\n\nTechnology lagged, down 0.5% on average, while consumer defensive names averaged +1.8%.\n\nThe Nasdaq Composite still finished down 1.5% as chip and software weights pulled the index lower.\n\nDo you track healthcare as its own sleeve or as part of a broad index?",
+        "body": "$ORCL closed down 5.1% at 103.88 (\u22125.62).\n\nThe session low was 99.34 \u2014 the same figure as its 52-week low in the data.\n\nCommentary on the quarter noted strong hyperscaler spending expectations but renewed selling in AI enablers as focus shifted to how that spending shows up in revenue.\n\nWhich line matters more to you: the close or the low?",
         "skip_reason": "",
         "supporting_data": [
-          "Healthcare sector averageChange: 4.1% \u2014 FMP sectors",
-          "ABBV: +4.1%, 300.28 \u2014 FMP mega_caps",
-          "LLY: +3.2%, 1,407.59 \u2014 FMP mega_caps",
-          "JNJ: +2.9%, 276.46 \u2014 FMP mega_caps",
-          "Technology sector: \u22120.5% \u2014 FMP sectors",
-          "Consumer Defensive sector: +1.8% \u2014 FMP sectors",
-          "^IXIC: \u22121.5% \u2014 FMP indexes"
+          "ORCL price: 103.88 \u2014 mega_caps",
+          "ORCL changesPercentage: -5.1% \u2014 mega_caps",
+          "ORCL change: -5.62 \u2014 mega_caps",
+          "ORCL dayLow: 99.34 \u2014 mega_caps",
+          "ORCL yearLow: 99.34 \u2014 mega_caps"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/sector-performance",
-        "source_notes": "https://financialmodelingprep.com/api/v3/sector-performance"
+        "source_url": "https://seekingalpha.com/article/4972118-global-equity-insights-quarterly-report-november-2026",
+        "source_notes": "https://seekingalpha.com/article/4972118-global-equity-insights-quarterly-report-november-2026"
       },
       {
-        "title": "Dow +0.9%, Nasdaq \u22121.5%",
+        "title": "Chip-linked megacaps fall with Nvidia \u22123.9%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Dow closed up 423.39 points, or 0.9%, at 50,018.70.\n\nThe Nasdaq lost 356.02 points, or 1.5%, to 23,733.53.\n\nThe Russell 2000 edged up 0.6% to 2,684.94.\n\nSector data showed financial services up 0.8% on average and energy up 0.7%, while industrials averaged \u22122.4%.\n\n- $MSFT +0.7% to 496.13\n- $CRM +4.2% to 193.26\n- $HD +2.2% to 353.69\n- $DE \u22123.0% to 613.76\n\n$DE was on the calendar for quarterly results with a consensus EPS view of $4.03.\n\nWhere do you usually look first when the Dow and Nasdaq diverge like this?",
+        "body": "Large chip and AI-linked names closed lower on the session:\n\n- $NVDA \u22123.9% to 149.30\n- $ASML \u22122.5% to 1,303.08\n- $TSM \u22122.0% to 342.34\n- $AMD \u22121.8% to 406.03\n\nReporting described a global memory-chip shortage pushing electronics costs higher for consumers.\n\n$NVDA was among the most active symbols in the feed by volume (359.5M shares).\n\nDo you track the group or one name when semis move together?",
         "skip_reason": "",
         "supporting_data": [
-          "^DJI: +0.9%, 50,018.70 \u2014 FMP indexes",
-          "^IXIC: \u22121.5%, 23,733.53 \u2014 FMP indexes",
-          "^RUT: +0.6%, 2,684.94 \u2014 FMP indexes",
-          "Financial Services sector: +0.8% \u2014 FMP sectors",
-          "Industrials sector: \u22122.4% \u2014 FMP sectors",
-          "MSFT: +0.7%, 496.13 \u2014 FMP mega_caps",
-          "CRM: +4.2%, 193.26 \u2014 FMP mega_caps",
-          "DE: \u22123.0%, 613.76; epsEstimated 4.03 \u2014 FMP mega_caps / earnings_calendar"
+          "NVDA price: 149.30, changesPercentage: -3.9% \u2014 mega_caps",
+          "ASML price: 1,303.08, changesPercentage: -2.5% \u2014 mega_caps",
+          "TSM price: 342.34, changesPercentage: -2.0% \u2014 mega_caps",
+          "AMD price: 406.03, changesPercentage: -1.8% \u2014 mega_caps",
+          "NVDA volume: 359527027 \u2014 mega_caps"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quotes/index",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quotes/index"
+        "source_url": "https://www.wsj.com/tech/memory-chip-shortage-ai-electronics-prices-e58a065a",
+        "source_notes": "https://www.wsj.com/tech/memory-chip-shortage-ai-electronics-prices-e58a065a"
       },
       {
-        "title": "U.S. cash session \u2014 Nov. 25, 2026",
+        "title": "U.S. cash session \u2014 Nov. 26, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The S&P 500 closed down 36.08 points, or 0.5%, at 7,201.09, with an intraday range between 7,138.93 and 7,223.95.\n\nThe Nasdaq Composite underperformed, falling 1.5% to 23,733.53 after trading between 23,455.84 and 23,884.74.\n\nThe Dow Jones Industrial Average rose 0.9% to 50,018.70, up 423.39 points from the prior session.\n\nThe Russell 2000 added 0.6% to 2,684.94.\n\nThe CBOE Volatility Index edged down 1.0% to 26.36, with a session low of 26.11 and high of 26.52.\n\nNVIDIA finished down 5.9% at 155.38 and was among the most active listings; Taiwan Semiconductor fell 4.0% to 349.20 and Broadcom fell 4.0% to 301.08 in the same group.\n\nThe Direxion Daily Semiconductor Bull 3X ETF, $SOXL, closed down 24.6% at 32.60, also among the session\u2019s most active symbols.\n\nHealthcare was the strongest Nasdaq sector in the dataset, averaging +4.1%; AbbVie rose 4.1% to 300.28, Eli Lilly rose 3.2% to 1,407.59, and Johnson & Johnson rose 2.9% to 276.46.\n\nIndustrials averaged \u22122.4% among Nasdaq sectors; Deere & Company closed down 3.0% at 613.76 on a day it appeared on the earnings calendar with an estimated EPS of $4.03.\n\nEnergy averaged +0.7% on the sector board; Exxon Mobil rose 0.9% to 158.38.\n\nFinancial services averaged +0.8%; Oracle fell 3.7% to 109.51 and Meta fell 1.3% to 589.82 among large technology and communications names.\n\nGold futures settled down 1.1% at 3,521.10; Brent crude was down 1.6% at 89.97 while the U.S. Oil Fund ETF rose 1.6% to 135.43.\n\nThe Invesco DB US Dollar Index Bullish Fund, a dollar-proxy ETF, slipped 0.5% to 29.63; bitcoin traded around 59,162, down 1.0% on the session print in the cross-asset feed.\n\nTreasury snapshot data dated 2026-11-23 showed the 10-year yield at 4.9% and the 2s10s spread at 0.29 percentage points.\n\nOverseas indexes in the feed included the Nikkei 225 down 2.8% at 57,011.62 and the Hang Seng down 1.0% at 21,994.00.\n\nThe economic calendar listed high-impact U.S. releases for the same date including Core PCE price measures, durable goods, personal income and spending, and jobless claims at 8:30 a.m.\nET, plus October new home sales at 3:00 p.m.\nET with a sales estimate of 0.65 million units.",
+        "body": "The S&P 500 closed at 7,182.78, down 0.3% (\u221218.31 points), after trading between 6,970.11 and 7,199.31.\n\nThe Nasdaq Composite finished at 23,585.80, down 0.6%, with a session low of 22,632.40 \u2014 in line with headlines describing tech weakness and a tech-heavy index near bear-market territory.\n\nThe Dow Jones Industrial Average bucked the trend: 50,182.95, up 0.3% (+164.25), range 48,913.74 to 50,395.24.\n\nThe Russell 2000 rose 0.7% to 2,704.06; small caps outpaced the Nasdaq on the day.\n\nThe VIX closed at 28.29, up 7.3% (+1.93) from 26.36, the fear gauge\u2019s high for that session in the feed.\n\nAmong megacaps, $META stood out at +3.4% (609.89); $GOOGL and $GOOG were about \u22122.1% / \u22122.0%; $NVDA \u22123.9% (149.30); $MSFT \u22121.2% (489.93); $ORCL \u22125.1% (103.88, low 99.34 vs year low 99.34);:\n- $AAPL +0.4%\n- $HD +2.1%\n- $CVX +1.1%\n- $UNH +1.3%\n- $V +1.8%\n\n(424.39).\n\nLiquid losers in the screen included $PHAR \u221224.0% (10.05) and $AMBA \u221219.8% (35.68).\nSector index moves were not populated in this close bundle.\n\nThe economic calendar listed U.S. Thanksgiving Day (no market-impact flag) and same-day mortgage-rate releases (15- and 30-year) at 5:00 p.m.\nET in the feed.\nNo earnings entries were listed for this close.\n\nGold futures (GCUSD) settled at 3,594.90, up 1.7% (+59.10).\nBrent crude (BZUSD) was 90.74, down 4.1% (\u22123.87).\nThe UUP dollar fund proxy was 29.60, down 0.1%.\nBitcoin was 60,451, up 0.1%.\n\nOverseas indexes in the snapshot: Nikkei 225 +0.9% (57,499.16), Hang Seng +1.6% (22,324.00), FTSE 100 \u22120.4% (10,426.94).\n\nTreasury yields in the bundle (dated 2026-11-25): 10-year 4.8%, 2-year 4.6%, 2s10s spread 0.24 percentage points.",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC: \u22120.5%, 7,201.09 \u2014 FMP indexes",
-          "^IXIC: \u22121.5%, 23,733.53 \u2014 FMP indexes",
-          "^DJI: +0.9%, 50,018.70 \u2014 FMP indexes",
-          "^RUT: +0.6%, 2,684.94 \u2014 FMP indexes",
-          "^VIX: \u22121.0%, 26.36 \u2014 FMP indexes",
-          "NVDA: \u22125.9%, 155.38 \u2014 FMP mega_caps",
-          "SOXL: \u221224.6%, 32.60 \u2014 FMP liquid_losers",
-          "Healthcare sector: +4.1% \u2014 FMP sectors",
-          "GCUSD: \u22121.1%, 3,521.10 \u2014 FMP cross_asset",
-          "BZUSD: \u22121.6%, 89.97 \u2014 FMP cross_asset",
-          "treasury year10: 4.92, spread_2s10s: 0.29 \u2014 FMP treasury",
-          "^N225: \u22122.8% \u2014 FMP overseas"
+          "^GSPC: 7,182.78, -0.3% \u2014 indexes",
+          "^IXIC: 23,585.80, -0.6% \u2014 indexes",
+          "^DJI: 50,182.95, +0.3% \u2014 indexes",
+          "^RUT: 2,704.06, +0.7% \u2014 indexes",
+          "^VIX: 28.29, +7.3% \u2014 indexes",
+          "META, NVDA, ORCL, etc. \u2014 mega_caps",
+          "GCUSD: 3,594.90, +1.7% \u2014 cross_asset",
+          "BZUSD: 90.74, -4.1% \u2014 cross_asset",
+          "UUP: 29.60, -0.1% \u2014 cross_asset",
+          "BTCUSD: 60,451.00, +0.1% \u2014 cross_asset",
+          "year10: 4.85, spread_2s10s: 0.24 \u2014 treasury"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quotes/index",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quotes/index"
+        "source_url": "https://tickeralpha.ai",
+        "source_notes": "https://tickeralpha.ai"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-11-25",
-    "generated_at": "2026-11-25T02:00:53-05:00",
-    "draft_path": "drafts/2026-11-25-week-ahead.md",
+    "session_date": "2026-11-26",
+    "generated_at": "2026-11-26T01:52:41-05:00",
+    "draft_path": "drafts/2026-11-26-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Durable goods orders, 0.4% view at 8:30",
+        "title": "October goods trade gap, -$133B view",
         "status": "ready",
         "kind": "x_idea",
-        "body": "October durable goods orders \u2014 month over month \u2014 print Wednesday at 8:30 a.m.\nET.\n\nConsensus: +0.4%.\n\nPrior month: +1.9%.\n\nThe same release includes orders excluding transportation (+0.5% est., prior +0.5%) and excluding defense (+0.8% est., prior +2.3%).\n\nThose splits strip out volatile aircraft and defense lines so you can see underlying factory demand.\n\nAll figures resolve in one batch with the other 8:30 a.m. indicators.\n\nWhat line do you watch first \u2014 headline, ex-transport, or ex-defense?",
+        "body": "Thursday, Nov. 27, 8:30 a.m.\nET: Goods Trade Balance for October.\n\nConsensus estimate: -$133B (goods only, not full trade balance).\n\nPrior print: -$135.1B.\n\nThe release scores high impact on the U.S. calendar in this dataset.\n\nIt is the only U.S. economic release still dated after Nov. 25 in the week window that runs through Nov. 27.\n\nWhat do you usually watch first on a trade gap print\u2014level or revision to the prior month?",
         "skip_reason": "",
         "supporting_data": [
-          "Durable Goods Orders MoM (Oct) estimate: 0.4% \u2014 source: FMP economic_calendar",
-          "Durable Goods Orders MoM (Oct) previous: 1.9% \u2014 source: FMP economic_calendar",
-          "Durable Goods Orders Ex Transp MoM (Oct) estimate: 0.5% \u2014 source: FMP economic_calendar",
-          "Durable Goods Orders Ex Transp MoM (Oct) previous: 0.5% \u2014 source: FMP economic_calendar",
-          "Durable Goods Orders Ex Defense MoM (Oct) estimate: 0.8% \u2014 source: FMP economic_calendar",
-          "Durable Goods Orders Ex Defense MoM (Oct) previous: 2.3% \u2014 source: FMP economic_calendar",
-          "Release date/time: 2026-11-25 13:30:00 \u2014 source: FMP economic_calendar"
+          "Goods Trade Balance estimate: -133 (B USD) \u2014 [source: FMP economic_calendar]",
+          "Goods Trade Balance previous: -135.1 (B USD) \u2014 [source: FMP economic_calendar]",
+          "Release date/time: 2026-11-27 13:30:00 \u2014 [source: FMP economic_calendar]",
+          "Impact: High \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://www.reuters.com/business/media-telecom/global-markets-ai-cds-urgent-2026-11-25/",
-        "source_notes": "https://www.reuters.com/business/media-telecom/global-markets-ai-cds-urgent-2026-11-25/"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       },
       {
-        "title": "Jobless claims at 200K, 8:30 Wednesday",
+        "title": "GDPNow Q4 read lands at 2.9%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Initial jobless claims (week ended Nov. 21) \u2014 Wednesday, 8:30 a.m.\nET.\n\nEstimate: 200K.\n\nPrior print: 203K.\n\nFour-week average \u2014 estimate: 196K.\n\nPrior four-week average: 197.75K \u2192 197.8K for the reader.\n\nContinuing claims (Nov. 14) ship in the same report.\n\nEstimate: 1,711K.\n\nPrior: 1,763K.\n\nThe filing count is a high-frequency read on layoffs; continuing claims track how many people remain on unemployment rolls.\n\nWhich print matters more to you this week \u2014 the weekly filing number or continuing claims?",
+        "body": "Atlanta Fed GDPNow (Q4) was on the calendar for Nov. 25, 4:45 p.m.\nET.\n\nActual: 2.9%.\n\nEstimate in the feed: 3.2%.\n\nPrevious GDPNow reading: 3.2%.\n\nMedium impact on the calendar.\n\nIt summarizes how recent prints (growth and spending data) are stacking into one Q4 growth number\u2014not a final GDP report.\n\nHeading into the Nov. 27 session, that 2.9% is the latest scheduled growth nowcast in the feed.\n\nDo you track GDPNow between official GDP releases?",
         "skip_reason": "",
         "supporting_data": [
-          "Initial Jobless Claims (Nov/21) estimate: 200K \u2014 source: FMP economic_calendar",
-          "Initial Jobless Claims (Nov/21) previous: 203K \u2014 source: FMP economic_calendar",
-          "Jobless Claims 4-Week Average (Nov/21) estimate: 196K \u2014 source: FMP economic_calendar",
-          "Jobless Claims 4-Week Average (Nov/21) previous: 197.75K \u2014 source: FMP economic_calendar",
-          "Continuing Jobless Claims (Nov/14) estimate: 1,711K \u2014 source: FMP economic_calendar",
-          "Continuing Jobless Claims (Nov/14) previous: 1,763K \u2014 source: FMP economic_calendar",
-          "Release date/time: 2026-11-25 13:30:00 \u2014 source: FMP economic_calendar"
+          "GDPNow actual: 2.9% \u2014 [source: FMP economic_calendar]",
+          "GDPNow estimate: 3.2% \u2014 [source: FMP economic_calendar]",
+          "GDPNow previous: 3.2% \u2014 [source: FMP economic_calendar]",
+          "Release date/time: 2026-11-25 16:45:00 \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html",
-        "source_notes": "https://www.cnbc.com/2026/11/25/huawei-fraud-trade-trial.html"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       },
       {
-        "title": "Personal income 0.4%, spending 0.4%",
+        "title": "Nov 23\u201327 week closes with one print",
         "status": "ready",
         "kind": "x_idea",
-        "body": "October personal income \u2014 month over month \u2014 Wednesday, 8:30 a.m.\nET.\n\nEstimate: +0.4%.\n\nPrior: +0.2%.\n\nPersonal spending \u2014 same timestamp.\n\nEstimate: +0.4%.\n\nPrior: +0.5%.\n\nHeadline PCE price index \u2014 the Fed\u2019s broad consumer inflation gauge \u2014 prints in the same release.\n\nYoY estimate: 3.8%.\n\nPrior YoY: 3.6%.\n\nMoM estimate: 0.3%.\n\nPrior MoM: 0.5%.\n\nIncome covers what households earned; spending covers what they paid out; PCE shows how prices moved across that basket.\n\nDo you track the monthly spending pace or the year-over-year inflation line?",
+        "body": "Week window in the data: Nov. 23\u2013Nov. 27.\n\nAfter the Nov. 25 cluster of releases (income, spending, inflation, claims, durables), one U.S. event remains dated in the calendar: Goods Trade Balance (Oct) on Nov. 27, 8:30 a.m.\nET, estimate -$133B.\n\nPrior-session benchmarks from the feed:\n\n- $SPX (^GSPC) -0.3% to 7,182.78\n\n- Nasdaq (^IXIC) -0.6% to 23,585.80\n\n- Dow (^DJI) +0.3% to 50,182.95\n\n- Russell 2000 (^RUT) +0.7% to 2,704.06\n\nCBOE Volatility Index (^VIX): +7.3% to 28.29.\n\nCoverage in the feed also notes a holiday-shortened stretch on the tape (e.g.\nThanksgiving-week trading).\n\nWhat\u2019s on your checklist for that lone Thursday macro print?",
         "skip_reason": "",
         "supporting_data": [
-          "Personal Income MoM (Oct) estimate: 0.4% \u2014 source: FMP economic_calendar",
-          "Personal Income MoM (Oct) previous: 0.2% \u2014 source: FMP economic_calendar",
-          "Personal Spending MoM (Oct) estimate: 0.4% \u2014 source: FMP economic_calendar",
-          "Personal Spending MoM (Oct) previous: 0.5% \u2014 source: FMP economic_calendar",
-          "PCE Price Index YoY (Oct) estimate: 3.8% \u2014 source: FMP economic_calendar",
-          "PCE Price Index YoY (Oct) previous: 3.6% \u2014 source: FMP economic_calendar",
-          "PCE Price Index MoM (Oct) estimate: 0.3% \u2014 source: FMP economic_calendar",
-          "PCE Price Index MoM (Oct) previous: 0.5% \u2014 source: FMP economic_calendar",
-          "Release date/time: 2026-11-25 13:30:00 \u2014 source: FMP economic_calendar"
+          "week_start: 2026-11-23 \u2014 [source: FMP_DATA week-ahead]",
+          "week_end: 2026-11-27 \u2014 [source: FMP_DATA week-ahead]",
+          "^GSPC: 7,182.78, -0.3% \u2014 [source: FMP indexes]",
+          "^IXIC: 23,585.80, -0.6% \u2014 [source: FMP indexes]",
+          "^DJI: 50,182.95, +0.3% \u2014 [source: FMP indexes]",
+          "^RUT: 2,704.06, +0.7% \u2014 [source: FMP indexes]",
+          "^VIX: 28.29, +7.3% \u2014 [source: FMP indexes]",
+          "Goods Trade Balance: Nov. 27, estimate -133B \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://www.wsj.com/economy/worse-than-the-dot-com-crash-what-an-ai-bust-could-mean-for-the-economy-2a0e5ab3",
-        "source_notes": "https://www.wsj.com/economy/worse-than-the-dot-com-crash-what-an-ai-bust-could-mean-for-the-economy-2a0e5ab3"
+        "source_url": "https://seekingalpha.com/article/4972161-we-could-use-holiday-week",
+        "source_notes": "https://seekingalpha.com/article/4972161-we-could-use-holiday-week"
       }
     ]
   }

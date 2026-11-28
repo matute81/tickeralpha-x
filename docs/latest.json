@@ -1,209 +1,215 @@
 {
-  "updated_at": "2026-11-27T01:45:17-05:00",
+  "updated_at": "2026-11-28T01:19:16-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-11-27",
-    "generated_at": "2026-11-27T01:44:03-05:00",
-    "draft_path": "drafts/2026-11-27-am.md",
+    "session_date": "2026-11-28",
+    "generated_at": "2026-11-28T01:18:19-05:00",
+    "draft_path": "drafts/2026-11-28-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "Q3 GDP revised to 4.3%, probe demanded",
+        "title": "Proposed China biotech JV ban and oncology",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Third-quarter U.S. GDP growth was revised up by 0.9 percentage point to 4.3% annualized, from the earlier 3.4% advance reading.\n\nThe Bureau of Economic Analysis published the update; the president asked for a probe into the revision and tied it to pre-election reporting.\n\nThe 10-year Treasury yield in the latest FMP snapshot (Nov. 25) stood at 4.8%.\n\nThe 2-year was at 4.6%, for a 2s10s spread of 0.24 point.\n\nWhat should count as a \u201crevision\u201d versus a data-quality issue in official growth figures?",
+        "body": "WSJ reports a proposed federal ban on U.S. joint ventures with Chinese biotech companies.\n\nThe opinion piece sizes the risk to oncology drug development at roughly 20%.\n\nThe story is policy and health-sector supply, not a single company print.\n\nHow much of the drug pipeline in your feed is tied to U.S.\u2013China research partnerships?",
         "skip_reason": "",
         "supporting_data": [
-          "Q3 U.S. real GDP (revised): 4.3% annualized \u2014 [source: CNBC news, FMP feed]",
-          "Prior advance estimate: 3.4% \u2014 [source: CNBC news, FMP feed]",
-          "Revision: +0.9 percentage point \u2014 [source: CNBC news, FMP feed]",
-          "10-year Treasury yield: 4.8% \u2014 [source: FMP treasury, 2026-11-25]",
-          "2-year Treasury yield: 4.6% \u2014 [source: FMP treasury, 2026-11-25]",
-          "2s10s spread: 0.24 \u2014 [source: FMP treasury, 2026-11-25]"
+          "Oncology development impact cited: about 20% \u2014 [source: WSJ news item in FMP feed]",
+          "Headline source: Treasury Aims at China, Hits American Cancer Patients \u2014 [source: https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739]"
         ],
-        "source_url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "source_notes": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
+        "source_url": "https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739",
+        "source_notes": "https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739"
       },
       {
-        "title": "Black Friday amid stubborn inflation",
+        "title": "OPEC meeting set for Nov. 29 at 10 a.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "U.S. retail faces Black Friday with surveys still pointing to solid top-line spending.\n\nReuters cites stubborn inflation and high fuel prices as factors shaping how cautious households feel, even when they still open their wallets.\n\nGold futures were up 4.1% to $3,679.00 in the cross-asset snapshot.\n\nThe oil ETF $USO rose 3.3% to $139.89, while Brent crude was down 2.2% to $92.54 per barrel in the same feed.\n\nHow much of holiday spending do you watch in prices versus payment plans and debt?",
+        "body": "OPEC meets Saturday, Nov. 29, 10:00 a.m.\nET.\n\nFMP\u2019s calendar marks it medium impact, USD.\n\nOil cross-assets from the prior close:\n- Brent \u22124.0% to 90.84\n- $USO \u22121.5% to 137.77\n\nThe session is after the Thanksgiving-shortened U.S. week.\n\nWhat output-related detail do you usually watch first from OPEC weeks?",
         "skip_reason": "",
         "supporting_data": [
-          "Gold (GCUSD): $3,679.00, +4.1% \u2014 [source: FMP cross_asset gold]",
-          "USO: $139.89, +3.3% \u2014 [source: FMP cross_asset wti/USO]",
-          "Brent (BZUSD): $92.54, -2.2% \u2014 [source: FMP cross_asset brent]"
+          "Event: OPEC Meeting \u2014 2026-11-29 10:00:00 \u2014 [source: FMP economic_calendar]",
+          "Impact: Medium \u2014 [source: FMP economic_calendar]",
+          "Brent price: 90.84 \u2014 [source: FMP cross_asset BZUSD]",
+          "Brent changesPercentage: \u22124.0% \u2014 [source: FMP cross_asset BZUSD]",
+          "USO price: 137.77 \u2014 [source: FMP cross_asset USO]",
+          "USO changesPercentage: \u22121.5% \u2014 [source: FMP cross_asset USO]"
         ],
-        "source_url": "https://www.reuters.com/business/retail-consumer/cautious-consumers-gear-up-black-friday-inflation-woes-bite-2026-11-27/",
-        "source_notes": "https://www.reuters.com/business/retail-consumer/cautious-consumers-gear-up-black-friday-inflation-woes-bite-2026-11-27/"
+        "source_url": "https://financialmodelingprep.com/",
+        "source_notes": "https://financialmodelingprep.com/"
       },
       {
-        "title": "Asia equities up as sentiment steadies",
+        "title": "S&P +1.6% in shortened holiday week",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Asian equity benchmarks moved higher in the session covered by WSJ, with the piece linking the tone to calmer sentiment around AI-related stocks.\n\nIndex levels from the injected feed:\n\n- ^N225 +2.1% to 58,717.48\n- ^HSI +1.9% to 22,652.42\n- ^FTSE +1.7% to 10,609.30\n\nU.S. index futures were cited in the story as part of the regional backdrop; the prior U.S. cash close had $SPX-related benchmark ^GSPC at 7,182.78, down 0.3%.\n\nWhich overseas session move do you track first when U.S. markets are closed for the holiday?",
+        "body": "$SPX closed at 7,297.49, +114.71 (+1.6%).\n\nFox Business: Wall Street\u2019s comeback left the S&P 500 with its largest weekly gain in more than a year.\n\nPrior close benchmarks:\n:\n- $IXIC +2.3% to 24,129.50\n- $DJI +1.2% to 50,774.90\n- $RUT +1.7% to 2,750.30\n\n$VIX \u221211.2% to 23.81.\n\nBarron\u2019s framed Friday as part of the strongest week for indexes since 2008.\n\nDid you treat this week as a one-day print or a full-week story?",
         "skip_reason": "",
         "supporting_data": [
-          "Nikkei 225 (^N225): 58,717.48, +2.1% \u2014 [source: FMP overseas ^N225]",
-          "Hang Seng (^HSI): 22,652.42, +1.9% \u2014 [source: FMP overseas ^HSI]",
-          "FTSE 100 (^FTSE): 10,609.30, +1.7% \u2014 [source: FMP overseas ^FTSE]",
-          "S&P 500 (^GSPC): 7,182.78, -0.3% \u2014 [source: FMP indexes ^GSPC]"
+          "^GSPC price: 7,297.49 \u2014 [source: FMP indexes ^GSPC]",
+          "^GSPC change: 114.71 \u2014 [source: FMP indexes ^GSPC]",
+          "^GSPC changesPercentage: 1.6% \u2014 [source: FMP indexes ^GSPC]",
+          "^IXIC price: 24,129.50 \u2014 [source: FMP indexes ^IXIC]",
+          "^IXIC changesPercentage: 2.3% \u2014 [source: FMP indexes ^IXIC]",
+          "^DJI price: 50,774.90 \u2014 [source: FMP indexes ^DJI]",
+          "^DJI changesPercentage: 1.2% \u2014 [source: FMP indexes ^DJI]",
+          "^RUT price: 2,750.30 \u2014 [source: FMP indexes ^RUT]",
+          "^RUT changesPercentage: 1.7% \u2014 [source: FMP indexes ^RUT]",
+          "^VIX price: 23.81 \u2014 [source: FMP indexes ^VIX]",
+          "^VIX changesPercentage: \u221211.2% \u2014 [source: FMP indexes ^VIX]"
         ],
-        "source_url": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d",
-        "source_notes": "https://www.wsj.com/finance/asian-markets-mostly-higher-as-sentiment-stabilizes-8f998c4d"
+        "source_url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
+        "source_notes": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-11-27",
-    "generated_at": "2026-11-27T01:44:42-05:00",
-    "draft_path": "drafts/2026-11-27.md",
+    "session_date": "2026-11-28",
+    "generated_at": "2026-11-28T01:18:44-05:00",
+    "draft_path": "drafts/2026-11-28.md",
     "errors": [],
     "slots": [
       {
-        "title": "Amazon down 3.1% at the close",
+        "title": "Nasdaq up 2.3% into best week in months",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$AMZN closed \u22123.1% at 244.43.\n\nPrior close was 252.29; the session range ran 235.96 to 246.55.\n\nThat move was one of the heavier slides among U.S. megacaps on a day when the Nasdaq Composite finished \u22120.6% at 23,585.80.\n\nVolume was 61.7M shares.\n\nWhich megacap moves stood out to you in that session?",
+        "body": "$^IXIC +2.3% to 24,129.50 (+543.70).\n\n$^GSPC +1.6% to 7,297.49 (+114.71).\n\n$^DJI +1.2% to 50,774.90 (+592.00).\n\nCoverage described Wall Street\u2019s comeback during a Thanksgiving-shortened week, with the Nasdaq called out for its strongest week in about seven months as tech names participated in the advance.\n\nWhich index move stood out most to you on the close?",
         "skip_reason": "",
         "supporting_data": [
-          "AMZN change: -3.1% \u2014 mega_caps / FMP quote",
-          "AMZN price: 244.43 \u2014 mega_caps",
-          "AMZN previous close: 252.29 \u2014 mega_caps",
-          "AMZN day low / high: 235.96 / 246.55 \u2014 mega_caps",
-          "AMZN volume: 61713896 \u2014 mega_caps",
-          "Nasdaq Composite changesPercentage: -0.6% \u2014 indexes ^IXIC",
-          "Nasdaq Composite price: 23,585.80 \u2014 indexes ^IXIC"
+          "Nasdaq Composite close: 24,129.50, +2.3% \u2014 FMP quote ^IXIC",
+          "Nasdaq point change: +543.70 \u2014 FMP quote ^IXIC",
+          "S&P 500 close: 7,297.49, +1.6% \u2014 FMP quote ^GSPC",
+          "S&P 500 point change: +114.71 \u2014 FMP quote ^GSPC",
+          "Dow Jones close: 50,774.90, +1.2% \u2014 FMP quote ^DJI",
+          "Dow point change: +592.00 \u2014 FMP quote ^DJI"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/AMZN",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/AMZN"
+        "source_url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
+        "source_notes": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/"
       },
       {
-        "title": "Russell 2000 up 0.7% as Nasdaq dips",
+        "title": "Tesla finishes at 400.00, up 5.2%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Russell 2000 finished +0.7% at 2,704.06.\n\nThe S&P 500 closed \u22120.3% at 7,182.78.\n\nThe Nasdaq Composite closed \u22120.6% at 23,585.80.\n\nThe Dow Jones Industrial Average bucked the large-cap pressure and rose +0.3% to 50,182.95.\n\nThat split\u2014small caps and the Dow up, S&P and Nasdaq down\u2014is the shape of the prior U.S. cash session in index terms.\n\nDo you usually watch small caps or the big tech indexes first?",
+        "body": "$TSLA +5.2% to 400.00 (+19.86).\n\nSession range: 384.66\u2013401.18.\n\nVolume: 26,634,592 shares.\n\nThe stock was among the larger megacap dollar moves on a day when the S&P 500 rose 1.6% and the Nasdaq rose 2.3%.\n\nWhere does $TSLA sit on your watchlist after this close?",
         "skip_reason": "",
         "supporting_data": [
-          "Russell 2000 changesPercentage: +0.7% \u2014 indexes ^RUT",
-          "Russell 2000 price: 2,704.06 \u2014 indexes ^RUT",
-          "S&P 500 changesPercentage: -0.3% \u2014 indexes ^GSPC",
-          "S&P 500 price: 7,182.78 \u2014 indexes ^GSPC",
-          "Nasdaq changesPercentage: -0.6% \u2014 indexes ^IXIC",
-          "Nasdaq price: 23,585.80 \u2014 indexes ^IXIC",
-          "Dow changesPercentage: +0.3% \u2014 indexes ^DJI",
-          "Dow price: 50,182.95 \u2014 indexes ^DJI"
+          "TSLA close: 400.00 \u2014 FMP quote TSLA",
+          "TSLA change: +19.86 \u2014 FMP quote TSLA",
+          "TSLA changesPercentage: +5.2% \u2014 FMP quote TSLA",
+          "TSLA day low: 384.66 \u2014 FMP quote TSLA",
+          "TSLA day high: 401.18 \u2014 FMP quote TSLA",
+          "TSLA volume: 26,634,592 \u2014 FMP quote TSLA"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quotes/index",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quotes/index"
+        "source_url": "https://financialmodelingprep.com/api/v3/quote/TSLA",
+        "source_notes": "https://financialmodelingprep.com/api/v3/quote/TSLA"
       },
       {
-        "title": "Alphabet tags 262.73 year low",
+        "title": "Semiconductors up 14.2% on SOXL close",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$GOOGL closed \u22122.1% at 273.10.\n\nThe session low was 262.73\u2014the same level as the 52-week low in the data.\n\n$GOOG closed \u22122.0% at 270.98; its session low was 260.69, also its 52-week low.\n\nBoth share classes traded down on a day when the Technology sector average change was +2.5% on Nasdaq.\n\nHow do you use 52-week highs and lows when you scan a chart?",
+        "body": "$SOXL +14.2% to 36.57 (+4.55).\n\n- $AMD +4.6% to 424.54\n- $AVGO +3.8% to 312.34\n- $NVDA +0.8% to 150.49\n\n$NVDA volume: 185,759,641 shares.\n\nFox Business framed the day around an AI chip shortage and memory squeeze lifting tech prices ahead of the holiday shopping season, naming large platform and hardware companies in that context.\n\nAre you tracking chips through the ETFs or the individual names?",
         "skip_reason": "",
         "supporting_data": [
-          "GOOGL changesPercentage: -2.1% \u2014 mega_caps",
-          "GOOGL price: 273.10 \u2014 mega_caps",
-          "GOOGL dayLow: 262.73 \u2014 mega_caps",
-          "GOOGL yearLow: 262.73 \u2014 mega_caps",
-          "GOOG changesPercentage: -2.0% \u2014 mega_caps",
-          "GOOG price: 270.98 \u2014 mega_caps",
-          "GOOG dayLow: 260.69 \u2014 mega_caps",
-          "GOOG yearLow: 260.69 \u2014 mega_caps",
-          "Technology sector averageChange: +2.5% (round from 2.54) \u2014 sectors"
+          "SOXL close: 36.57, +14.2% \u2014 FMP actives",
+          "SOXL change: +4.55 \u2014 FMP actives",
+          "AMD close: 424.54, +4.6% \u2014 FMP quote AMD",
+          "AVGO close: 312.34, +3.8% \u2014 FMP quote AVGO",
+          "NVDA close: 150.49, +0.8% \u2014 FMP quote NVDA",
+          "NVDA volume: 185,759,641 \u2014 FMP quote NVDA"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/GOOGL",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/GOOGL"
+        "source_url": "https://www.youtube.com/watch?v=jR3YUzm_YrY",
+        "source_notes": "https://www.youtube.com/watch?v=jR3YUzm_YrY"
       },
       {
-        "title": "U.S. cash session \u2014 Nov. 27, 2026",
+        "title": "U.S. cash session \u2014 Nov. 28, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The S&P 500 closed down 0.3% at 7,182.78, off 18.31 points from the prior close of 7,201.09.\nThe Nasdaq Composite lagged, finishing down 0.6% at 23,585.80.\nThe Dow Jones Industrial Average rose 0.3% to 50,182.95, and the Russell 2000 gained 0.7% to 2,704.06\u2014so cyclical and small-cap benchmarks held up while the broad growth benchmark softened.\n\nThe CBOE Volatility Index fell 5.3% to 26.80, down 1.49 points from 28.29.\nThat was a lower reading on a day when equity indexes were mixed rather than uniformly higher.\n\nAmong Nasdaq sector averages in the data, Industrials led at +5.6%, Communication Services at +4.4%, Energy at +3.1%, and Technology at +2.5%.\nConsumer Defensive was the laggard at \u22120.4%; Healthcare was virtually flat at +0.1%.\n\nMegacap technology names were mostly lower.\n$NVDA closed \u22123.9% at 149.30.\n$AMZN closed \u22123.1% at 244.43.\n$MSFT closed \u22121.2% at 489.93.\n$GOOGL closed \u22122.1% at 273.10 with a session low at its 52-week low of 262.73.\n$TSM and $ASML were down 2.0% and 2.5%, respectively.\n$META was an exception, closing up 3.4% at 609.89.\n\n$HD rose 2.1% to 361.26, among the stronger megacap gainers in the set.\n$NFLX gained 0.9% to 59.41.\n$PEP and $PG edged up 0.9% and 0.4%.\n$TSLA finished \u22121.2% at 380.14.\nHealthcare heavyweights $JNJ, $LLY, and $ABBV were down 0.9%, 1.1%, and 1.9%.\n\nThe most extreme declines in the liquid losers list were $PHAR at \u221224.0% to 10.05 and $AMBA at \u221219.8% to 35.68.\nActives included heavy volume interest around $NVDA, leveraged chip ETF $SOXL (\u22121.8%), and $TQQQ (\u22122.0%).\n\nGold futures rose 4.0% to 3,678.10, up 142.30 on the day.\nBitcoin traded at 61,601.30, up 1.8%.\nBrent crude fell 2.1% to 92.59, while the U.S. Oil Fund ($USO) rose 3.3% to 139.89.\nThe dollar proxy $UUP was down 0.1% at 29.60; EUR/USD was unchanged at 1.10.\n\nOverseas benchmarks in the feed were higher: Japan\u2019s Nikkei 225 rose 2.1% to 58,717.48, the FTSE 100 gained 1.7% to 10,609.30, and the Hang Seng rose 1.9% to 22,643.50.\n\nThe latest Treasury snapshot in the data (dated 2026-11-25) shows the 10-year yield at 4.8% and the 2s10s spread at 0.24.\nThe economic calendar lists a high-impact U.S. release\u2014October goods trade balance\u2014with a consensus near \u2212133B dollars at 13:30 New York time; the injected bundle does not include an actual print for that release.\n\nNo names appeared in the earnings calendar block for this bundle.\nHeadlines in the feed included Asian equities firmer as sentiment around AI-linked stocks stabilized and coverage of U.S. shoppers heading into Black Friday amid inflation concerns\u2014context for retail and consumer stories, not tied to a single earnings actual in this dataset.",
+        "body": "The Nasdaq Composite led U.S. benchmarks, closing at 24,129.50, up 543.70 points or 2.3%.\nThe S&P 500 finished at 7,297.49, up 114.71 points or 1.6%, with an intraday span of 7,211.46 to 7,304.10.\nThe Dow Jones Industrial Average rose 592.00 points to 50,774.90, a 1.2% gain.\n\nThe Russell 2000 added 46.24 points to 2,750.30, up 1.7%.\nCoverage characterized the stretch as a strong comeback week for Wall Street, with the S&P 500 described as posting its largest weekly gain in more than a year and investors returning toward AI-linked equities.\n\nNo major U.S. economic releases or earnings entries appeared in the session calendar payload for this close.\nSector-level performance breakdowns were not included in the injected data set.\n\nMegacap technology and consumer names advanced in line with the Nasdaq move.\nAmazon closed at 254.12, up 9.69 or 4.0%.\nMeta Platforms finished at 628.96, up 19.07 or 3.1%.\nApple rose 2.96 to 358.54, up 0.8%, near a 52-week high of 360.83.\nNetflix gained 1.52 to 60.93, up 2.6%.\nOracle rose 3.25 to 107.13, up 3.1%.\n\nTesla closed at 400.00, up 19.86 or 5.2%, on volume of 26,634,592 shares.\nAdvanced Micro Devices rose 18.51 to 424.54, up 4.6%.\nBroadcom added 11.48 to 312.34, up 3.8%.\nNVIDIA edged up 1.19 to 150.49, up 0.8%, on 185,759,641 shares.\nASML gained 22.74 to 1,325.82, up 1.7%.\nThe Direxion Daily Semiconductor Bull 3X ETF, SOXL, surged 14.2% to 36.57.\n\nFinancial and healthcare large caps moved modestly higher.\nVisa rose 5.17 to 429.56, up 1.2%.\nMastercard gained 6.99 to 666.96, up 1.1%.\nBank of America added 0.53 to 49.07, up 1.1%.\nUnitedHealth rose 5.22 to 351.41, up 1.5%.\nAbbVie slipped 2.60 to 291.88, down 0.9%.\nEli Lilly was flat at 1,392.38.\nExxon Mobil rose 2.10 to 160.18, up 1.3% while Brent crude fell 4.0%.\n\nThe CBOE Volatility Index fell 2.99 to 23.81, down 11.2%, with a session low matching the close at 23.81 versus a prior close of 26.80.\n\nGold futures rose 132.70 to 3,668.50, up 3.8%.\nBrent crude settled at 90.84, down 3.77 or 4.0%.\nThe United States Oil Fund closed at 137.77, down 2.12 or 1.5%.\nThe Invesco DB US Dollar Index Bullish Fund, UUP, ticked up 0.12 to 29.72, up 0.4%.\nBitcoin traded near 59,715.12, down 0.3%.\n\nTreasury yields in the injected snapshot dated 2026-11-27 showed the 10-year at 4.9% and the 2-year at 4.7%, for a 2s10s spread of 0.25 percentage points.\n\nOverseas benchmarks from the same data window included the Hang Seng up 3.3% to 22,694.80, the Nikkei 225 up 2.1% to 58,711.11, the FTSE 100 up 0.8% to 10,698.81, and the iShares MSCI Germany ETF proxy up 1.1% to 40.52.\n\nAmong active symbols, Anthropic-related exposure showed ANT up 11.0% to 91.88 while several listed inverse Anthropic products were down roughly 22%.\nSandisk rose 16.0% to 85.36.\nBanco Bradesco gained 15.2% to 2.80.",
         "skip_reason": "",
         "supporting_data": [
-          "S&P 500: 7,182.78, \u22120.3% \u2014 indexes ^GSPC",
-          "Nasdaq: 23,585.80, \u22120.6% \u2014 indexes ^IXIC",
-          "Dow: 50,182.95, +0.3% \u2014 indexes ^DJI",
-          "Russell 2000: 2,704.06, +0.7% \u2014 indexes ^RUT",
-          "VIX: 26.80, \u22125.3% \u2014 indexes ^VIX",
-          "Sector averages \u2014 sectors array",
-          "Mega cap quotes \u2014 mega_caps",
-          "PHAR / AMBA \u2014 liquid_losers",
-          "Gold: 3,678.10, +4.0% \u2014 cross_asset gold",
-          "BTC: 61,601.30, +1.8% \u2014 cross_asset btc",
-          "Brent: 92.59, \u22122.1% \u2014 cross_asset brent",
-          "USO: 139.89, +3.3% \u2014 cross_asset wti",
-          "Nikkei / FTSE / HSI \u2014 overseas",
-          "Treasury 10y: 4.8%, spread_2s10s: 0.24 \u2014 treasury",
-          "Goods trade calendar \u2014 economic_calendar"
+          "^IXIC: 24,129.50, +2.3% \u2014 FMP quote ^IXIC",
+          "^GSPC: 7,297.49, +1.6% \u2014 FMP quote ^GSPC",
+          "^DJI: 50,774.90, +1.2% \u2014 FMP quote ^DJI",
+          "^RUT: 2,750.30, +1.7% \u2014 FMP quote ^RUT",
+          "^VIX: 23.81, -11.2% \u2014 FMP quote ^VIX",
+          "GCUSD gold: 3,668.50, +3.8% \u2014 FMP cross_asset gold",
+          "BZUSD Brent: 90.84, -4.0% \u2014 FMP cross_asset brent",
+          "USO: 137.77, -1.5% \u2014 FMP cross_asset wti",
+          "UUP: 29.72, +0.4% \u2014 FMP cross_asset dxy",
+          "BTCUSD: 59,715.12, -0.3% \u2014 FMP cross_asset btc",
+          "Treasury 10y / 2s10s: 4.9% / 0.25 \u2014 FMP treasury",
+          "TSLA, AMZN, META, SOXL figures \u2014 FMP mega_caps / actives"
         ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
+        "source_url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
+        "source_notes": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-11-27",
-    "generated_at": "2026-11-27T01:45:17-05:00",
-    "draft_path": "drafts/2026-11-27-week-ahead.md",
+    "session_date": "2026-11-28",
+    "generated_at": "2026-11-28T01:19:16-05:00",
+    "draft_path": "drafts/2026-11-28-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Q3 GDP growth lands at 4.3% on Nov. 25",
+        "title": "November payrolls due with 90K jobs estimate",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Q3 U.S. GDP growth (total output, quarter over quarter, annualized): **4.3%**.\n\nConsensus before the release: **3.5%**.\n\nPrior reading in the series: **2.2%**.\n\nRelease window: **Nov. 25, 8:30 a.m.\nET** \u2014 same batch as personal income, PCE inflation, and durable goods.\n\nThat number is the revised third-quarter pace of expansion, not a forecast for the current quarter.\n\nAtlanta Fed GDPNow for Q4 was updated Nov. 25 to **2.9%** (quarter-to-date model, not the official GDP report).\n\nWhich part of this week's growth and inflation stack are you tracking into December?",
+        "body": "November\u2019s official jobs count prints Friday, December 4, at 8:30 a.m.\nET.\n\nNonfarm payrolls\u2014the headline measure of hiring across the economy\u2014carry a consensus estimate of 90,000 jobs added versus 165,000 in October.\n\nThe unemployment rate (share of the labor force actively looking for work) is expected at 4.1%, unchanged from the prior month.\n\nAverage hourly earnings are on the calendar twice: up 3.1% year over year and 0.3% month over month, gauges of wage pressure in consumer prices.\n\nPrivate payrolls alone are estimated at 85,000; manufacturing payrolls at 11,000.\n\nThe broader U-6 rate, which includes part-time workers who want full-time work, is estimated at 7.9%.\n\nThe same release window resolves Michigan consumer sentiment for December (estimate 52.6 versus 51.5 prior), a survey of household confidence separate from the payroll report.\n\nWeek window: November 30 through December 4.\n\nWhich line on the jobs report do you track first\u2014headline hiring, unemployment, or wages?",
         "skip_reason": "",
         "supporting_data": [
-          "GDP Growth Rate QoQ (Q3) actual: 4.3% \u2014 source: FMP economic_calendar",
-          "GDP Growth Rate QoQ (Q3) estimate: 3.5% \u2014 source: FMP economic_calendar",
-          "GDP Growth Rate QoQ (Q3) previous: 2.2% \u2014 source: FMP economic_calendar",
-          "Release date/time: 2026-11-25 13:30:00 \u2014 source: FMP economic_calendar",
-          "Atlanta Fed GDPNow (Q4) actual: 2.9% \u2014 source: FMP economic_calendar"
+          "Non Farm Payrolls (Nov) estimate: 90 K \u2014 source: FMP economic_calendar",
+          "Non Farm Payrolls (Nov) previous: 165 K \u2014 source: FMP economic_calendar",
+          "Unemployment Rate (Nov) estimate: 4.1% \u2014 source: FMP economic_calendar",
+          "Average Hourly Earnings YoY (Nov) estimate: 3.1% \u2014 source: FMP economic_calendar",
+          "Average Hourly Earnings MoM (Nov) estimate: 0.3% \u2014 source: FMP economic_calendar",
+          "Nonfarm Payrolls Private (Nov) estimate: 85 K \u2014 source: FMP economic_calendar",
+          "Michigan Consumer Sentiment (Dec) estimate: 52.6 \u2014 source: FMP economic_calendar",
+          "Michigan Consumer Sentiment (Dec) previous: 51.5 \u2014 source: FMP economic_calendar",
+          "Release date/time: 2026-12-04 13:30:00 ET (payrolls bundle); 2026-12-04 15:00:00 ET (Michigan) \u2014 source: FMP economic_calendar"
         ],
-        "source_url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "source_notes": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
+        "source_url": "https://financialmodelingprep.com/developer/docs#economics-calendar",
+        "source_notes": "https://financialmodelingprep.com/developer/docs#economics-calendar"
       },
       {
-        "title": "Core PCE inflation at 3.3% year over year",
+        "title": "$CRM reports Tuesday on $3.45 EPS view",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Core PCE price index, year over year (Oct): **3.3%**.\n\nEstimate heading in: **3.2%**.\n\nPrior month: **3.1%**.\n\nMonth-over-month core PCE for October: **0.3%** (estimate **0.3%**, previous **0.3%**).\n\nHeadline PCE year over year: **3.8%** (in line with the **3.8%** estimate).\n\nAll of the above printed **Wednesday, Nov. 25, 8:30 a.m.\nET**.\n\nCore PCE strips out volatile food and energy so you can see underlying price pressure in consumer spending.\n\nAre you pairing this print with income and spending from the same release?",
+        "body": "Several large software and semiconductor names report in the first half of the week.\n\nMonday, December 1:\n\n- $MRVL \u2014 EPS estimate $1.10; revenue estimate about $3.15B (Marvell Technology)\n\nTuesday, December 2:\n\n- $CRM \u2014 EPS estimate $3.45; revenue estimate about $11.46B (Salesforce)\n- $SNOW \u2014 EPS estimate $0.60; revenue estimate about $1.65B (Snowflake)\n\nThose prints measure cloud subscriptions, enterprise demand, and chip-related revenue for the latest quarter\u2014numbers only, not guidance until companies release.\n\nOther scheduled reports in the same window include $OKTA, $NTAP, $MDB, and $CPRT on December 1 and $FIVE on December 2 per the earnings calendar.\n\nWhich ticker\u2019s revenue line matters most for how you read enterprise tech this week?",
         "skip_reason": "",
         "supporting_data": [
-          "Core PCE Price Index YoY (Oct) actual: 3.3% \u2014 source: FMP economic_calendar",
-          "Core PCE Price Index YoY (Oct) estimate: 3.2% \u2014 source: FMP economic_calendar",
-          "Core PCE Price Index YoY (Oct) previous: 3.1% \u2014 source: FMP economic_calendar",
-          "Core PCE Price Index MoM (Oct) actual: 0.3% \u2014 source: FMP economic_calendar",
-          "PCE Price Index YoY (Oct) actual: 3.8% \u2014 source: FMP economic_calendar",
-          "Release date/time: 2026-11-25 13:30:00 \u2014 source: FMP economic_calendar"
+          "$CRM EPS estimate: 3.45 \u2014 source: FMP earnings_calendar",
+          "$CRM revenue estimate: $11.46B (11463730000) \u2014 source: FMP earnings_calendar",
+          "$CRM report date: 2026-12-02 \u2014 source: FMP earnings_calendar",
+          "$SNOW EPS estimate: 0.60 (0.598 rounded) \u2014 source: FMP earnings_calendar",
+          "$SNOW revenue estimate: $1.65B (1654756000) \u2014 source: FMP earnings_calendar",
+          "$SNOW report date: 2026-12-02 \u2014 source: FMP earnings_calendar",
+          "$MRVL EPS estimate: 1.10 \u2014 source: FMP earnings_calendar",
+          "$MRVL revenue estimate: $3.15B (3154115000) \u2014 source: FMP earnings_calendar",
+          "$MRVL report date: 2026-12-01 \u2014 source: FMP earnings_calendar"
         ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
+        "source_url": "https://financialmodelingprep.com/developer/docs#earnings-calendar",
+        "source_notes": "https://financialmodelingprep.com/developer/docs#earnings-calendar"
       },
       {
-        "title": "$DELL EPS 9.45 vs 6.60 estimate Nov. 24",
+        "title": "ISM surveys bookend the week at 55 and 54.5",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Earnings that crossed the wire **Mon\u2013Wed, Nov. 23\u201325**, before U.S. markets thinned out for Thanksgiving:\n\n- $CRWD (Nov. 23) \u2014 EPS **0.34** vs estimate **0.31**; revenue **$1.58B** vs **$1.53B** estimate  \n- $DELL (Nov. 24) \u2014 EPS **9.45** vs estimate **6.60**; revenue **$54.9B** vs **$49.3B** estimate  \n- $DE (Nov. 25) \u2014 EPS **3.89** vs estimate **4.03**; revenue **$12.1B** vs **$10.4B** estimate\n\nAlso on the calendar the same stretch: $ADI, $WDAY, $HPQ, $BBY (Nov. 24) and $HPE, $ZS, $ZM (Nov. 23).\n\nEach report is fiscal-quarter profit and sales versus the Street\u2019s pre-release averages\u2014not guidance for the week ahead unless the company updates outlook on the call.\n\nWhich of these names\u2019 filings are you reading before the next earnings window opens?",
+        "body": "Factory and services activity surveys land before the November jobs print.\n\nMonday, December 1, 10:00 a.m.\nET: ISM Manufacturing PMI for November.\n\nEstimate 55.0 (prior 55.5).\n\nA PMI above 50 means more managers report expansion than contraction in manufacturing.\n\nThe same release includes JOLTs job openings for October (estimate 7.46M openings) and Chicago-area factory conditions via November Chicago PMI Monday at 9:45 a.m.\nET (estimate 54.6).\n\nTuesday, December 2, 8:15 a.m.\nET: ADP National Employment Change for November\u2014private payrolls from the payroll processor, estimate 80,000 jobs versus 86,000 prior.\n\nWednesday, December 3, 8:30 a.m.\nET: weekly initial jobless claims (estimate 195,000) and continuing claims (estimate 1,705,000).\n\nWednesday, 10:00 a.m.\nET: ISM Services PMI for November, estimate 54.5 (prior 54.5)\u2014the services-side counterpart to Monday\u2019s factory survey.\n\nTogether these dates mark what measures activity and labor demand before Friday\u2019s government payrolls.\n\nDo you weight the manufacturing or services ISM more for your read of the week?",
         "skip_reason": "",
         "supporting_data": [
-          "DELL date: 2026-11-24 \u2014 source: FMP earnings_calendar",
-          "DELL epsActual: 9.45 \u2014 source: FMP earnings_calendar",
-          "DELL epsEstimated: 6.60 \u2014 source: FMP earnings_calendar",
-          "DELL revenueActual: 54937000000 ($54.9B rounded) \u2014 source: FMP earnings_calendar",
-          "DELL revenueEstimated: 49324350000 ($49.3B rounded) \u2014 source: FMP earnings_calendar",
-          "CRWD epsActual / epsEstimated: 0.34 / 0.31 (0.31) \u2014 source: FMP earnings_calendar",
-          "DE epsActual / epsEstimated: 3.89 / 4.03 \u2014 source: FMP earnings_calendar"
+          "ISM Manufacturing PMI (Nov) estimate: 55.0 \u2014 source: FMP economic_calendar",
+          "ISM Manufacturing PMI (Nov) previous: 55.5 \u2014 source: FMP economic_calendar",
+          "ISM Services PMI (Nov) estimate: 54.5 \u2014 source: FMP economic_calendar",
+          "ADP Employment Change (Nov) estimate: 80 K \u2014 source: FMP economic_calendar",
+          "ADP Employment Change (Nov) previous: 86 K \u2014 source: FMP economic_calendar",
+          "Initial Jobless Claims (Nov/28) estimate: 195 K \u2014 source: FMP economic_calendar",
+          "JOLTs Job Openings (Oct) estimate: 7.46 M \u2014 source: FMP economic_calendar",
+          "Chicago PMI (Nov) estimate: 54.6 \u2014 source: FMP economic_calendar",
+          "week_start: 2026-11-30; week_end: 2026-12-04 \u2014 source: FMP_DATA mode week-ahead"
         ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
+        "source_url": "https://financialmodelingprep.com/developer/docs#economics-calendar",
+        "source_notes": "https://financialmodelingprep.com/developer/docs#economics-calendar"
       }
     ]
   }

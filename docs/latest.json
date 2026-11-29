@@ -1,143 +1,144 @@
 {
-  "updated_at": "2026-11-28T01:19:16-05:00",
+  "updated_at": "2026-11-29T00:38:43-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-11-28",
-    "generated_at": "2026-11-28T01:18:19-05:00",
-    "draft_path": "drafts/2026-11-28-am.md",
+    "session_date": "2026-11-29",
+    "generated_at": "2026-11-29T00:37:42-05:00",
+    "draft_path": "drafts/2026-11-29-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "Proposed China biotech JV ban and oncology",
+        "title": "FDIC closes $6B bank, $1.83B tab",
         "status": "ready",
         "kind": "x_idea",
-        "body": "WSJ reports a proposed federal ban on U.S. joint ventures with Chinese biotech companies.\n\nThe opinion piece sizes the risk to oncology drug development at roughly 20%.\n\nThe story is policy and health-sector supply, not a single company print.\n\nHow much of the drug pipeline in your feed is tied to U.S.\u2013China research partnerships?",
+        "body": "United Fidelity Bank\u2019s closure is described as the largest financial shuttering in three years, with an estimated $1.83 billion cost to the FDIC.\n\nThe lender is put at about $6 billion in size \u2014 the priciest failure since First Republic Bank in 2023.\n\nWhen a bank fails, the FDIC (the agency that insures most U.S. deposits) steps in to protect customers and wind down or sell the institution.\n\nNo stock tickers are tied to this headline in today\u2019s feed; the story is regulatory and deposit-insurance policy, not a single listed name.\n\nWhich part of the banking safety net do you follow closest \u2014 headlines like this, or the quarterly bank health data?",
         "skip_reason": "",
         "supporting_data": [
-          "Oncology development impact cited: about 20% \u2014 [source: WSJ news item in FMP feed]",
-          "Headline source: Treasury Aims at China, Hits American Cancer Patients \u2014 [source: https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739]"
+          "Bank size (~$6B): cited in news \u2014 source: Fox Business / FMP news feed",
+          "FDIC estimated cost ($1.83B): cited in news \u2014 source: Fox Business / FMP news feed",
+          "Failure characterization (largest in ~3 years): cited in news \u2014 source: Fox Business / FMP news feed"
         ],
-        "source_url": "https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739",
-        "source_notes": "https://www.wsj.com/opinion/treasury-aims-at-china-hits-american-cancer-patients-c6656739"
+        "source_url": "https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years",
+        "source_notes": "https://www.foxbusiness.com/economy/feds-shut-down-6b-bank-largest-financial-shuttering-3-years"
       },
       {
-        "title": "OPEC meeting set for Nov. 29 at 10 a.m.",
+        "title": "Brent down 4.0% on supply headlines",
         "status": "ready",
         "kind": "x_idea",
-        "body": "OPEC meets Saturday, Nov. 29, 10:00 a.m.\nET.\n\nFMP\u2019s calendar marks it medium impact, USD.\n\nOil cross-assets from the prior close:\n- Brent \u22124.0% to 90.84\n- $USO \u22121.5% to 137.77\n\nThe session is after the Thanksgiving-shortened U.S. week.\n\nWhat output-related detail do you usually watch first from OPEC weeks?",
+        "body": "Brent crude (the global oil benchmark many countries use to price imports) settled the session at $90.84, down $3.77 or 4.0%.\n\nCoverage links the backdrop to the Iran conflict and whether fighting could disrupt exports through key shipping lanes, even as November\u2019s price action has reflected expectations of a supply surplus as Middle East flows recover.\n\nThe U.S.-listed oil fund proxy in the feed:\n- $USO -1.5% to $137.77\n\nGeopolitics and physical supply are two different levers on the same barrel price.\n\nDo you watch Brent, WTI, or neither when oil hits the news?",
         "skip_reason": "",
         "supporting_data": [
-          "Event: OPEC Meeting \u2014 2026-11-29 10:00:00 \u2014 [source: FMP economic_calendar]",
-          "Impact: Medium \u2014 [source: FMP economic_calendar]",
-          "Brent price: 90.84 \u2014 [source: FMP cross_asset BZUSD]",
-          "Brent changesPercentage: \u22124.0% \u2014 [source: FMP cross_asset BZUSD]",
-          "USO price: 137.77 \u2014 [source: FMP cross_asset USO]",
-          "USO changesPercentage: \u22121.5% \u2014 [source: FMP cross_asset USO]"
+          "Brent price: $90.84 \u2014 source: FMP cross_asset BZUSD",
+          "Brent change: -$3.77 \u2014 source: FMP cross_asset BZUSD",
+          "Brent changesPercentage: -4.0% \u2014 source: FMP cross_asset BZUSD",
+          "USO price: $137.77 \u2014 source: FMP cross_asset USO",
+          "USO changesPercentage: -1.5% \u2014 source: FMP cross_asset USO"
         ],
-        "source_url": "https://financialmodelingprep.com/",
-        "source_notes": "https://financialmodelingprep.com/"
+        "source_url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+        "source_notes": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
       },
       {
-        "title": "S&P +1.6% in shortened holiday week",
+        "title": "Chicago PMI Monday: 54.6 expected",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$SPX closed at 7,297.49, +114.71 (+1.6%).\n\nFox Business: Wall Street\u2019s comeback left the S&P 500 with its largest weekly gain in more than a year.\n\nPrior close benchmarks:\n:\n- $IXIC +2.3% to 24,129.50\n- $DJI +1.2% to 50,774.90\n- $RUT +1.7% to 2,750.30\n\n$VIX \u221211.2% to 23.81.\n\nBarron\u2019s framed Friday as part of the strongest week for indexes since 2008.\n\nDid you treat this week as a one-day print or a full-week story?",
+        "body": "Chicago PMI (a monthly survey of factory orders and employment in the Midwest \u2014 a preview tone for national manufacturing data) is scheduled for Nov. 30 at 2:45 p.m.\nET.\n\nConsensus estimate: 54.6  \nPrior month: 55.3  \nImpact tag in the calendar: medium\n\nA number above 50 still means expansion; the question in the calendar is whether the print comes in a touch below October\u2019s level.\n\nTreasury yields in the feed (Nov. 27 snapshot) put the 10-year U.S. government bond at 4.9%, with the gap between 2-year and 10-year yields at 0.25 percentage points \u2014 context some readers use when data like this lands.\n\nWhat regional or national manufacturing print do you usually check first?",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC price: 7,297.49 \u2014 [source: FMP indexes ^GSPC]",
-          "^GSPC change: 114.71 \u2014 [source: FMP indexes ^GSPC]",
-          "^GSPC changesPercentage: 1.6% \u2014 [source: FMP indexes ^GSPC]",
-          "^IXIC price: 24,129.50 \u2014 [source: FMP indexes ^IXIC]",
-          "^IXIC changesPercentage: 2.3% \u2014 [source: FMP indexes ^IXIC]",
-          "^DJI price: 50,774.90 \u2014 [source: FMP indexes ^DJI]",
-          "^DJI changesPercentage: 1.2% \u2014 [source: FMP indexes ^DJI]",
-          "^RUT price: 2,750.30 \u2014 [source: FMP indexes ^RUT]",
-          "^RUT changesPercentage: 1.7% \u2014 [source: FMP indexes ^RUT]",
-          "^VIX price: 23.81 \u2014 [source: FMP indexes ^VIX]",
-          "^VIX changesPercentage: \u221211.2% \u2014 [source: FMP indexes ^VIX]"
+          "Chicago PMI estimate: 54.6 \u2014 source: FMP economic_calendar",
+          "Chicago PMI previous: 55.3 \u2014 source: FMP economic_calendar",
+          "Event date/time: 2026-11-30 14:45:00 ET \u2014 source: FMP economic_calendar",
+          "10-year Treasury yield: 4.9% \u2014 source: FMP treasury year10",
+          "2s10s spread: 0.25 \u2014 source: FMP treasury spread_2s10s"
         ],
-        "source_url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
-        "source_notes": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
+        "source_url": "https://financialmodelingprep.com",
+        "source_notes": "https://financialmodelingprep.com"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-11-28",
-    "generated_at": "2026-11-28T01:18:44-05:00",
-    "draft_path": "drafts/2026-11-28.md",
+    "session_date": "2026-11-29",
+    "generated_at": "2026-11-29T00:38:16-05:00",
+    "draft_path": "drafts/2026-11-29.md",
     "errors": [],
     "slots": [
       {
-        "title": "Nasdaq up 2.3% into best week in months",
+        "title": "Amazon closes up 4.0% at 254.12",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$^IXIC +2.3% to 24,129.50 (+543.70).\n\n$^GSPC +1.6% to 7,297.49 (+114.71).\n\n$^DJI +1.2% to 50,774.90 (+592.00).\n\nCoverage described Wall Street\u2019s comeback during a Thanksgiving-shortened week, with the Nasdaq called out for its strongest week in about seven months as tech names participated in the advance.\n\nWhich index move stood out most to you on the close?",
+        "body": "$AMZN +4.0% to 254.12.\n\nThe stock added 9.69 from the prior close of 244.43.\n\nVolume on the session was 27,263,135 shares.\n\nThe Nasdaq Composite finished up 2.3% at 24,129.50 on the same day.\n\nThe Wall Street Journal noted Americans have more riding on the stock market than ever, with the Nasdaq logging a strong weekly gain after weeks of turbulence tied in part to artificial intelligence.\n\nWhich megacap retail name are you tracking into the holiday shopping stretch?",
         "skip_reason": "",
         "supporting_data": [
-          "Nasdaq Composite close: 24,129.50, +2.3% \u2014 FMP quote ^IXIC",
-          "Nasdaq point change: +543.70 \u2014 FMP quote ^IXIC",
-          "S&P 500 close: 7,297.49, +1.6% \u2014 FMP quote ^GSPC",
-          "S&P 500 point change: +114.71 \u2014 FMP quote ^GSPC",
-          "Dow Jones close: 50,774.90, +1.2% \u2014 FMP quote ^DJI",
-          "Dow point change: +592.00 \u2014 FMP quote ^DJI"
+          "AMZN change: +4.0% \u2014 FMP mega_caps / EOD",
+          "AMZN price: 254.12 \u2014 FMP mega_caps",
+          "AMZN change (points): +9.69 \u2014 FMP mega_caps",
+          "AMZN previous close: 244.43 \u2014 FMP mega_caps",
+          "AMZN volume: 27,263,135 \u2014 FMP mega_caps",
+          "^IXIC change: +2.3% \u2014 FMP indexes",
+          "^IXIC price: 24,129.50 \u2014 FMP indexes"
         ],
-        "source_url": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/",
-        "source_notes": "https://nypost.com/2026/11/27/business/nasdaq-marks-best-week-in-seven-months-as-tech-stocks-rebound/"
+        "source_url": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861",
+        "source_notes": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861"
       },
       {
-        "title": "Tesla finishes at 400.00, up 5.2%",
+        "title": "Brent crude down 4.0% near 90.84",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$TSLA +5.2% to 400.00 (+19.86).\n\nSession range: 384.66\u2013401.18.\n\nVolume: 26,634,592 shares.\n\nThe stock was among the larger megacap dollar moves on a day when the S&P 500 rose 1.6% and the Nasdaq rose 2.3%.\n\nWhere does $TSLA sit on your watchlist after this close?",
+        "body": "Brent crude \u22124.0% to 90.84.\n\nThe United States Oil Fund, an ETF that tracks WTI exposure, closed at 137.77, down 1.5% on the session.\n\nCNBC reported that crude sold off sharply in November as investors weigh a recovery in Middle East exports and a market tipping toward surplus, with policy headlines around Iran in the background.\n\nA U.S. OPEC meeting was on the calendar for Nov. 29 at 10:00 a.m.\nEastern.\n\nHow are you reading oil versus the equity rally on the same week?",
         "skip_reason": "",
         "supporting_data": [
-          "TSLA close: 400.00 \u2014 FMP quote TSLA",
-          "TSLA change: +19.86 \u2014 FMP quote TSLA",
-          "TSLA changesPercentage: +5.2% \u2014 FMP quote TSLA",
-          "TSLA day low: 384.66 \u2014 FMP quote TSLA",
-          "TSLA day high: 401.18 \u2014 FMP quote TSLA",
-          "TSLA volume: 26,634,592 \u2014 FMP quote TSLA"
+          "BZUSD (Brent) change: \u22124.0% \u2014 FMP cross_asset",
+          "Brent price: 90.84 \u2014 FMP cross_asset",
+          "Brent point change: \u22123.77 \u2014 FMP cross_asset",
+          "Brent previous close: 94.61 \u2014 FMP cross_asset",
+          "USO change: \u22121.5% \u2014 FMP cross_asset",
+          "USO price: 137.77 \u2014 FMP cross_asset"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/TSLA",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/TSLA"
+        "source_url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+        "source_notes": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
       },
       {
-        "title": "Semiconductors up 14.2% on SOXL close",
+        "title": "Gold futures up 3.8% at 3668.50",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$SOXL +14.2% to 36.57 (+4.55).\n\n- $AMD +4.6% to 424.54\n- $AVGO +3.8% to 312.34\n- $NVDA +0.8% to 150.49\n\n$NVDA volume: 185,759,641 shares.\n\nFox Business framed the day around an AI chip shortage and memory squeeze lifting tech prices ahead of the holiday shopping season, naming large platform and hardware companies in that context.\n\nAre you tracking chips through the ETFs or the individual names?",
+        "body": "Gold futures +3.8% to 3,668.50.\n\nThe session ranged between 3,578.80 and 3,712.80.\n\nKitco published commentary on Federal Reserve inflation policy and gold markets in the same stretch as the move.\n\nThe S&P 500 still closed up 1.6% at 7,297.49, so equities and gold both advanced on this session.\n\nDo you treat gold as a separate tape from stocks on days like this?",
         "skip_reason": "",
         "supporting_data": [
-          "SOXL close: 36.57, +14.2% \u2014 FMP actives",
-          "SOXL change: +4.55 \u2014 FMP actives",
-          "AMD close: 424.54, +4.6% \u2014 FMP quote AMD",
-          "AVGO close: 312.34, +3.8% \u2014 FMP quote AVGO",
-          "NVDA close: 150.49, +0.8% \u2014 FMP quote NVDA",
-          "NVDA volume: 185,759,641 \u2014 FMP quote NVDA"
+          "GCUSD change: +3.8% \u2014 FMP cross_asset",
+          "Gold price: 3,668.50 \u2014 FMP cross_asset",
+          "Gold point change: +132.70 \u2014 FMP cross_asset",
+          "Gold day low: 3,578.80 \u2014 FMP cross_asset",
+          "Gold day high: 3,712.80 \u2014 FMP cross_asset",
+          "^GSPC change: +1.6% \u2014 FMP indexes",
+          "^GSPC price: 7,297.49 \u2014 FMP indexes"
         ],
-        "source_url": "https://www.youtube.com/watch?v=jR3YUzm_YrY",
-        "source_notes": "https://www.youtube.com/watch?v=jR3YUzm_YrY"
+        "source_url": "https://www.kitco.com/news/article/2026-11-27/fed-fighting-wrong-inflation-battle",
+        "source_notes": "https://www.kitco.com/news/article/2026-11-27/fed-fighting-wrong-inflation-battle"
       },
       {
-        "title": "U.S. cash session \u2014 Nov. 28, 2026",
+        "title": "U.S. cash session \u2014 Nov 29, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The Nasdaq Composite led U.S. benchmarks, closing at 24,129.50, up 543.70 points or 2.3%.\nThe S&P 500 finished at 7,297.49, up 114.71 points or 1.6%, with an intraday span of 7,211.46 to 7,304.10.\nThe Dow Jones Industrial Average rose 592.00 points to 50,774.90, a 1.2% gain.\n\nThe Russell 2000 added 46.24 points to 2,750.30, up 1.7%.\nCoverage characterized the stretch as a strong comeback week for Wall Street, with the S&P 500 described as posting its largest weekly gain in more than a year and investors returning toward AI-linked equities.\n\nNo major U.S. economic releases or earnings entries appeared in the session calendar payload for this close.\nSector-level performance breakdowns were not included in the injected data set.\n\nMegacap technology and consumer names advanced in line with the Nasdaq move.\nAmazon closed at 254.12, up 9.69 or 4.0%.\nMeta Platforms finished at 628.96, up 19.07 or 3.1%.\nApple rose 2.96 to 358.54, up 0.8%, near a 52-week high of 360.83.\nNetflix gained 1.52 to 60.93, up 2.6%.\nOracle rose 3.25 to 107.13, up 3.1%.\n\nTesla closed at 400.00, up 19.86 or 5.2%, on volume of 26,634,592 shares.\nAdvanced Micro Devices rose 18.51 to 424.54, up 4.6%.\nBroadcom added 11.48 to 312.34, up 3.8%.\nNVIDIA edged up 1.19 to 150.49, up 0.8%, on 185,759,641 shares.\nASML gained 22.74 to 1,325.82, up 1.7%.\nThe Direxion Daily Semiconductor Bull 3X ETF, SOXL, surged 14.2% to 36.57.\n\nFinancial and healthcare large caps moved modestly higher.\nVisa rose 5.17 to 429.56, up 1.2%.\nMastercard gained 6.99 to 666.96, up 1.1%.\nBank of America added 0.53 to 49.07, up 1.1%.\nUnitedHealth rose 5.22 to 351.41, up 1.5%.\nAbbVie slipped 2.60 to 291.88, down 0.9%.\nEli Lilly was flat at 1,392.38.\nExxon Mobil rose 2.10 to 160.18, up 1.3% while Brent crude fell 4.0%.\n\nThe CBOE Volatility Index fell 2.99 to 23.81, down 11.2%, with a session low matching the close at 23.81 versus a prior close of 26.80.\n\nGold futures rose 132.70 to 3,668.50, up 3.8%.\nBrent crude settled at 90.84, down 3.77 or 4.0%.\nThe United States Oil Fund closed at 137.77, down 2.12 or 1.5%.\nThe Invesco DB US Dollar Index Bullish Fund, UUP, ticked up 0.12 to 29.72, up 0.4%.\nBitcoin traded near 59,715.12, down 0.3%.\n\nTreasury yields in the injected snapshot dated 2026-11-27 showed the 10-year at 4.9% and the 2-year at 4.7%, for a 2s10s spread of 0.25 percentage points.\n\nOverseas benchmarks from the same data window included the Hang Seng up 3.3% to 22,694.80, the Nikkei 225 up 2.1% to 58,711.11, the FTSE 100 up 0.8% to 10,698.81, and the iShares MSCI Germany ETF proxy up 1.1% to 40.52.\n\nAmong active symbols, Anthropic-related exposure showed ANT up 11.0% to 91.88 while several listed inverse Anthropic products were down roughly 22%.\nSandisk rose 16.0% to 85.36.\nBanco Bradesco gained 15.2% to 2.80.",
+        "body": "The S&P 500 closed up 1.6% at 7,297.49, a gain of 114.71 points from a prior close of 7,182.78.\nThe index traded between 7,211.46 and 7,304.10.\n\nThe Nasdaq Composite led among major U.S. benchmarks, up 2.3% at 24,129.50 (+543.70).\nThe Dow Jones Industrial Average rose 1.2% to 50,774.90 (+592.00).\nThe Russell 2000 gained 1.7% to 2,750.30 (+46.24).\n\nThe CBOE Volatility Index fell 11.2% to 23.81, down 2.99 from 26.80, with an intraday high of 27.52 and low of 23.81.\n\nAmong megacaps, Tesla closed up 5.2% at 400.00 (+19.86).\nAmazon rose 4.0% to 254.12.\nAdvanced Micro Devices gained 4.6% to 424.54.\nBroadcom added 3.8% to 312.34.\nOracle finished up 3.1% at 107.13.\nApple closed up 0.8% at 358.54, with a 52-week high in the data at 360.83.\nNVIDIA ended up 0.8% at 150.49.\n\nSemiconductor-linked trading showed up in active names: the Direxion Daily Semiconductor Bull 3X ETF closed up 14.2% at 36.57.\nSandisk rose 16.0% to 85.36.\nAnthropic-related exposure in actives included ANT up 11.0% at 91.88, while several inverse Anthropic ETFs logged declines in the high teens to low twenties percent range.\n\nGold futures rose 3.8% to 3,668.50.\nBrent crude fell 4.0% to 90.84; the USO ETF closed at 137.77, down 1.5%.\nBitcoin was little changed, up 0.1% at 59,381.89.\nThe Invesco DB US Dollar Index Bullish Fund ticked up 0.4% to 29.72.\n\nOverseas indexes in the dataset were higher: the Hang Seng up 3.3%, the Nikkei 225 up 2.1%, the FTSE 100 up 0.8%, and the Germany proxy EWG up 1.1%.\n\nTreasury yields in the snapshot dated 2026-11-27 showed the 10-year at 4.9% and the 2-year at 4.7%, for a 2s10s spread of 0.25.\n\nSector breakdown arrays were empty in the feed; earnings calendar entries were empty for this pull.\n\nHeadline flow included Wall Street\u2019s holiday-week comeback and Nasdaq weekly strength in the Wall Street Journal, oil surplus expectations in CNBC coverage, retail and AI-shopping commentary around Black Friday spending, and a scheduled U.S. OPEC meeting on Nov. 29 at 10:00 a.m.\nEastern marked medium impact on the economic calendar.\n\nFox Business and Seeking Alpha pieces in the feed described the S&P 500 rebounding from a deep drawdown and finishing a strong week, aligned with the index levels above.\n\nNo new U.S. earnings actuals were listed in the injected earnings calendar for this session bundle.",
         "skip_reason": "",
         "supporting_data": [
-          "^IXIC: 24,129.50, +2.3% \u2014 FMP quote ^IXIC",
-          "^GSPC: 7,297.49, +1.6% \u2014 FMP quote ^GSPC",
-          "^DJI: 50,774.90, +1.2% \u2014 FMP quote ^DJI",
-          "^RUT: 2,750.30, +1.7% \u2014 FMP quote ^RUT",
-          "^VIX: 23.81, -11.2% \u2014 FMP quote ^VIX",
-          "GCUSD gold: 3,668.50, +3.8% \u2014 FMP cross_asset gold",
-          "BZUSD Brent: 90.84, -4.0% \u2014 FMP cross_asset brent",
-          "USO: 137.77, -1.5% \u2014 FMP cross_asset wti",
-          "UUP: 29.72, +0.4% \u2014 FMP cross_asset dxy",
-          "BTCUSD: 59,715.12, -0.3% \u2014 FMP cross_asset btc",
-          "Treasury 10y / 2s10s: 4.9% / 0.25 \u2014 FMP treasury",
-          "TSLA, AMZN, META, SOXL figures \u2014 FMP mega_caps / actives"
+          "^GSPC: +1.6%, 7,297.49 \u2014 FMP indexes",
+          "^IXIC: +2.3%, 24,129.50 \u2014 FMP indexes",
+          "^DJI: +1.2%, 50,774.90 \u2014 FMP indexes",
+          "^RUT: +1.7%, 2,750.30 \u2014 FMP indexes",
+          "^VIX: \u221211.2%, 23.81 \u2014 FMP indexes",
+          "TSLA: +5.2%, 400.00 \u2014 FMP mega_caps",
+          "AMZN: +4.0%, 254.12 \u2014 FMP mega_caps",
+          "AMD: +4.6%, 424.54 \u2014 FMP mega_caps",
+          "AVGO: +3.8%, 312.34 \u2014 FMP mega_caps",
+          "ORCL: +3.1%, 107.13 \u2014 FMP mega_caps",
+          "AAPL: +0.8%, 358.54 \u2014 FMP mega_caps",
+          "NVDA: +0.8%, 150.49 \u2014 FMP actives/mega_caps",
+          "SOXL: +14.2%, 36.57 \u2014 FMP actives",
+          "GCUSD: +3.8%, 3,668.50 \u2014 FMP cross_asset",
+          "BZUSD: \u22124.0%, 90.84 \u2014 FMP cross_asset",
+          "USO: \u22121.5%, 137.77 \u2014 FMP cross_asset",
+          "year10 / spread_2s10s: 4.94 / 0.25 \u2014 FMP treasury"
         ],
         "source_url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
         "source_notes": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week"
@@ -146,70 +147,58 @@
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-11-28",
-    "generated_at": "2026-11-28T01:19:16-05:00",
-    "draft_path": "drafts/2026-11-28-week-ahead.md",
+    "session_date": "2026-11-29",
+    "generated_at": "2026-11-29T00:38:43-05:00",
+    "draft_path": "drafts/2026-11-29-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "November payrolls due with 90K jobs estimate",
+        "title": "ADP jobs print Tuesday with 80K view",
         "status": "ready",
         "kind": "x_idea",
-        "body": "November\u2019s official jobs count prints Friday, December 4, at 8:30 a.m.\nET.\n\nNonfarm payrolls\u2014the headline measure of hiring across the economy\u2014carry a consensus estimate of 90,000 jobs added versus 165,000 in October.\n\nThe unemployment rate (share of the labor force actively looking for work) is expected at 4.1%, unchanged from the prior month.\n\nAverage hourly earnings are on the calendar twice: up 3.1% year over year and 0.3% month over month, gauges of wage pressure in consumer prices.\n\nPrivate payrolls alone are estimated at 85,000; manufacturing payrolls at 11,000.\n\nThe broader U-6 rate, which includes part-time workers who want full-time work, is estimated at 7.9%.\n\nThe same release window resolves Michigan consumer sentiment for December (estimate 52.6 versus 51.5 prior), a survey of household confidence separate from the payroll report.\n\nWeek window: November 30 through December 4.\n\nWhich line on the jobs report do you track first\u2014headline hiring, unemployment, or wages?",
+        "body": "ADP Employment Change (Nov) is on the calendar for Tuesday, Dec. 2, at 8:15 a.m.\nET.\n\nConsensus: 80K new private-sector jobs.\n\nPrior reading: 86K.\n\nThe release counts payrolls at private employers only \u2014 not government \u2014 and is one of the first hard November labor numbers of the week.\n\nFriday\u2019s Non Farm Payrolls carry a separate 90K headline estimate; ADP resolves first.\n\n#Jobs #Economy\n\nWhich labor print do you watch first \u2014 ADP or Friday payrolls?",
         "skip_reason": "",
         "supporting_data": [
-          "Non Farm Payrolls (Nov) estimate: 90 K \u2014 source: FMP economic_calendar",
-          "Non Farm Payrolls (Nov) previous: 165 K \u2014 source: FMP economic_calendar",
-          "Unemployment Rate (Nov) estimate: 4.1% \u2014 source: FMP economic_calendar",
-          "Average Hourly Earnings YoY (Nov) estimate: 3.1% \u2014 source: FMP economic_calendar",
-          "Average Hourly Earnings MoM (Nov) estimate: 0.3% \u2014 source: FMP economic_calendar",
-          "Nonfarm Payrolls Private (Nov) estimate: 85 K \u2014 source: FMP economic_calendar",
-          "Michigan Consumer Sentiment (Dec) estimate: 52.6 \u2014 source: FMP economic_calendar",
-          "Michigan Consumer Sentiment (Dec) previous: 51.5 \u2014 source: FMP economic_calendar",
-          "Release date/time: 2026-12-04 13:30:00 ET (payrolls bundle); 2026-12-04 15:00:00 ET (Michigan) \u2014 source: FMP economic_calendar"
+          "ADP Employment Change (Nov) estimate: 80K \u2014 [source: FMP economic_calendar]",
+          "ADP Employment Change prior: 86K \u2014 [source: FMP economic_calendar]",
+          "Release time: 2026-12-02 13:15:00 (ET 8:15) \u2014 [source: FMP economic_calendar]",
+          "Non Farm Payrolls (Nov) estimate: 90K \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/developer/docs#economics-calendar",
-        "source_notes": "https://financialmodelingprep.com/developer/docs#economics-calendar"
+        "source_url": "https://site.financialmodelingprep.com/developer/docs/stable#economics-calendar",
+        "source_notes": "https://site.financialmodelingprep.com/developer/docs/stable#economics-calendar"
       },
       {
-        "title": "$CRM reports Tuesday on $3.45 EPS view",
+        "title": "ISM Services PMI lands Wednesday at 54.5",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Several large software and semiconductor names report in the first half of the week.\n\nMonday, December 1:\n\n- $MRVL \u2014 EPS estimate $1.10; revenue estimate about $3.15B (Marvell Technology)\n\nTuesday, December 2:\n\n- $CRM \u2014 EPS estimate $3.45; revenue estimate about $11.46B (Salesforce)\n- $SNOW \u2014 EPS estimate $0.60; revenue estimate about $1.65B (Snowflake)\n\nThose prints measure cloud subscriptions, enterprise demand, and chip-related revenue for the latest quarter\u2014numbers only, not guidance until companies release.\n\nOther scheduled reports in the same window include $OKTA, $NTAP, $MDB, and $CPRT on December 1 and $FIVE on December 2 per the earnings calendar.\n\nWhich ticker\u2019s revenue line matters most for how you read enterprise tech this week?",
+        "body": "ISM Services PMI (Nov) posts Wednesday, Dec. 3, at 3:00 p.m.\nET.\n\nEstimate: 54.5.\n\nPrevious: 54.5.\n\nAbove 50 = expansion in services; below 50 = contraction.\n\nThe same release bundle includes services prices (est. 72 vs prior 73), new orders (est. 55.2), and employment (est. 51.1).\n\nManufacturing ISM is scheduled earlier in the week (Monday) at est. 55.0.\n\n#Economy\n\nDo you treat services PMI or manufacturing PMI as the louder signal for your week?",
         "skip_reason": "",
         "supporting_data": [
-          "$CRM EPS estimate: 3.45 \u2014 source: FMP earnings_calendar",
-          "$CRM revenue estimate: $11.46B (11463730000) \u2014 source: FMP earnings_calendar",
-          "$CRM report date: 2026-12-02 \u2014 source: FMP earnings_calendar",
-          "$SNOW EPS estimate: 0.60 (0.598 rounded) \u2014 source: FMP earnings_calendar",
-          "$SNOW revenue estimate: $1.65B (1654756000) \u2014 source: FMP earnings_calendar",
-          "$SNOW report date: 2026-12-02 \u2014 source: FMP earnings_calendar",
-          "$MRVL EPS estimate: 1.10 \u2014 source: FMP earnings_calendar",
-          "$MRVL revenue estimate: $3.15B (3154115000) \u2014 source: FMP earnings_calendar",
-          "$MRVL report date: 2026-12-01 \u2014 source: FMP earnings_calendar"
+          "ISM Services PMI (Nov) estimate: 54.5 \u2014 [source: FMP economic_calendar]",
+          "ISM Services PMI prior: 54.5 \u2014 [source: FMP economic_calendar]",
+          "Release: 2026-12-03 15:00:00 ET \u2014 [source: FMP economic_calendar]",
+          "ISM Services Prices estimate: 72 (prior 73) \u2014 [source: FMP economic_calendar]",
+          "ISM Manufacturing PMI (Nov) estimate: 55.0 (prior 55.5) \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/developer/docs#earnings-calendar",
-        "source_notes": "https://financialmodelingprep.com/developer/docs#earnings-calendar"
+        "source_url": "https://site.financialmodelingprep.com/developer/docs/stable#economics-calendar",
+        "source_notes": "https://site.financialmodelingprep.com/developer/docs/stable#economics-calendar"
       },
       {
-        "title": "ISM surveys bookend the week at 55 and 54.5",
+        "title": "Marvell reports Monday on $1.10 EPS view",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Factory and services activity surveys land before the November jobs print.\n\nMonday, December 1, 10:00 a.m.\nET: ISM Manufacturing PMI for November.\n\nEstimate 55.0 (prior 55.5).\n\nA PMI above 50 means more managers report expansion than contraction in manufacturing.\n\nThe same release includes JOLTs job openings for October (estimate 7.46M openings) and Chicago-area factory conditions via November Chicago PMI Monday at 9:45 a.m.\nET (estimate 54.6).\n\nTuesday, December 2, 8:15 a.m.\nET: ADP National Employment Change for November\u2014private payrolls from the payroll processor, estimate 80,000 jobs versus 86,000 prior.\n\nWednesday, December 3, 8:30 a.m.\nET: weekly initial jobless claims (estimate 195,000) and continuing claims (estimate 1,705,000).\n\nWednesday, 10:00 a.m.\nET: ISM Services PMI for November, estimate 54.5 (prior 54.5)\u2014the services-side counterpart to Monday\u2019s factory survey.\n\nTogether these dates mark what measures activity and labor demand before Friday\u2019s government payrolls.\n\nDo you weight the manufacturing or services ISM more for your read of the week?",
+        "body": "$MRVL (Marvell Technology) reports Monday, Dec. 1.\n\nEPS estimate: $1.10.\n\nRevenue estimate: ~$3.15B.\n\nSame session, other names with numbers on the calendar include:\n\n- $NTAP \u2014 EPS est. $2.61\n- $OKTA \u2014 EPS est. $0.93\n- $MDB \u2014 EPS est. $1.61\n- $CPRT \u2014 EPS est. $0.39\n\nResults land after the prior holiday-shortened week that left the Nasdaq Composite up 2.3% at 24,129.50.\n\n#Earnings\n\nAny of Monday\u2019s reporters on your watchlist?",
         "skip_reason": "",
         "supporting_data": [
-          "ISM Manufacturing PMI (Nov) estimate: 55.0 \u2014 source: FMP economic_calendar",
-          "ISM Manufacturing PMI (Nov) previous: 55.5 \u2014 source: FMP economic_calendar",
-          "ISM Services PMI (Nov) estimate: 54.5 \u2014 source: FMP economic_calendar",
-          "ADP Employment Change (Nov) estimate: 80 K \u2014 source: FMP economic_calendar",
-          "ADP Employment Change (Nov) previous: 86 K \u2014 source: FMP economic_calendar",
-          "Initial Jobless Claims (Nov/28) estimate: 195 K \u2014 source: FMP economic_calendar",
-          "JOLTs Job Openings (Oct) estimate: 7.46 M \u2014 source: FMP economic_calendar",
-          "Chicago PMI (Nov) estimate: 54.6 \u2014 source: FMP economic_calendar",
-          "week_start: 2026-11-30; week_end: 2026-12-04 \u2014 source: FMP_DATA mode week-ahead"
+          "$MRVL EPS estimate: $1.10 \u2014 [source: FMP earnings_calendar]",
+          "$MRVL revenue estimate: $3,154,115,000 (~$3.15B) \u2014 [source: FMP earnings_calendar]",
+          "$MRVL report date: 2026-12-01 \u2014 [source: FMP earnings_calendar]",
+          "^IXIC price: 24,129.50 \u2014 [source: FMP indexes]",
+          "^IXIC changesPercentage: 2.3% \u2014 [source: FMP indexes]",
+          "$NTAP EPS estimate: $2.61 \u2014 [source: FMP earnings_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/developer/docs#economics-calendar",
-        "source_notes": "https://financialmodelingprep.com/developer/docs#economics-calendar"
+        "source_url": "https://site.financialmodelingprep.com/developer/docs/stable#earnings-calendar",
+        "source_notes": "https://site.financialmodelingprep.com/developer/docs/stable#earnings-calendar"
       }
     ]
   }

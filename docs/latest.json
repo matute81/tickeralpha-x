@@ -1,221 +1,206 @@
 {
-  "updated_at": "2026-12-02T15:05:46-05:00",
+  "updated_at": "2026-12-04T07:57:54-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-02",
-    "generated_at": "2026-12-02T15:05:05-05:00",
-    "draft_path": "drafts/2026-12-02-am.md",
+    "session_date": "2026-12-04",
+    "generated_at": "2026-12-04T07:57:04-05:00",
+    "draft_path": "drafts/2026-12-04-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "ADP adds 76K jobs, misses 80K view",
+        "title": "November payrolls due at 1:30 p.m. ET",
         "status": "ready",
         "kind": "x_idea",
-        "body": "ADP November employment change: **76K** actual vs **80K** estimate (prior **67K**).\n\nThe report counts hiring outside government and often lines up with, but does not replace, Friday\u2019s official jobs report from the Labor Department.\n\nInitial jobless claims and the ISM services index (a survey of non-factory business activity) are on the calendar for **Dec 3**.\n\nWhat do you watch first after a sub-consensus ADP print?",
+        "body": "November nonfarm payrolls are scheduled for 1:30 p.m.\nET today.\n\nConsensus is 90,000 jobs added, down from 165,000 in October.\n\nPrivate payrolls: estimate 86,000 vs 159,000 prior.\n\nUnemployment rate: estimate 4.1%, same as October.\n\nAverage hourly earnings: +0.3% month over month (estimate) vs +0.4% prior; +3.0% year over year vs +3.1% prior.\n\nU-6 underemployment: estimate 7.9%, unchanged.\n\nMichigan consumer sentiment (December) follows at 3:00 p.m.\nET \u2014 estimate 53.0 vs 51.5 in November.\n\nWhich line in the jobs report do you watch first?",
         "skip_reason": "",
         "supporting_data": [
-          "ADP Employment Change (Nov) actual: 76K \u2014 source: FMP economic_calendar",
-          "ADP Employment Change (Nov) estimate: 80K \u2014 source: FMP economic_calendar",
-          "ADP Employment Change prior: 67K \u2014 source: FMP economic_calendar",
-          "Release timing: 2026-12-02 13:15:00 US \u2014 source: FMP economic_calendar"
+          "Non Farm Payrolls (Nov) estimate: 90K \u2014 source: FMP economic_calendar",
+          "Non Farm Payrolls (Nov) previous: 165K \u2014 source: FMP economic_calendar",
+          "Unemployment Rate (Nov) estimate: 4.1% \u2014 source: FMP economic_calendar",
+          "Nonfarm Payrolls Private (Nov) estimate: 86K vs previous 159K \u2014 source: FMP economic_calendar",
+          "Average Hourly Earnings MoM (Nov) estimate: 0.3% vs previous 0.4% \u2014 source: FMP economic_calendar",
+          "Average Hourly Earnings YoY (Nov) estimate: 3% vs previous 3.1% \u2014 source: FMP economic_calendar",
+          "Michigan Consumer Sentiment (Dec) estimate: 53 vs previous 51.5 \u2014 source: FMP economic_calendar"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-        "source_notes": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+        "source_url": "https://financialmodelingprep.com/developer/docs#economic-calendar",
+        "source_notes": "https://financialmodelingprep.com/developer/docs#economic-calendar"
       },
       {
-        "title": "Fed repo attention at $99B, $42B peak",
+        "title": "Money funds see inflows at 6\u00bd-year high",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Seeking Alpha sums three days of overnight repo activity under a **$99 billion** headline; the piece flags a **~$42 billion** peak as the more informative figure and ties month-end pressure to the story.\n\nSOFR above interest paid on bank reserves at the Fed is framed as a tightening in short-term funding conditions, not a routine blip.\n\nThe 2-year Treasury yield at **4.8%** and the 10-year at **5.1%** leave the 2s10s spread at **0.22** (data as of **2026-12-01**).\n\nHow do you separate month-end plumbing from a sustained liquidity squeeze?",
+        "body": "U.S. money market funds logged a surge in inflows in the week to December 2.\n\nReuters described it as a 6\u00bd-year high for weekly inflows.\n\nThe piece links that flow to investors weighing higher Federal Reserve interest rates and renewed volatility in artificial-intelligence-related technology names.\n\nCoverage also notes the Fed is widely expected to raise rates again at its final 2026 meeting next week.\n\nThe 10-year Treasury yield finished the prior session at 5.1%; the 2-year at 4.9% \u2014 a 2s\u201310s spread of 0.22 percentage point.\n\nWhat do you track when cash piles up in money funds?",
         "skip_reason": "",
         "supporting_data": [
-          "Repo headline reference: $99 billion \u2014 source: FMP news (Seeking Alpha article text)",
-          "Repo peak reference: ~$42 billion \u2014 source: FMP news (Seeking Alpha article text)",
-          "Treasury 2-year: 4.8% \u2014 source: FMP treasury",
-          "Treasury 10-year: 5.1% \u2014 source: FMP treasury",
-          "2s10s spread: 0.22 \u2014 source: FMP treasury",
-          "Treasury date: 2026-12-01 \u2014 source: FMP treasury"
+          "year10 Treasury: 5.1% \u2014 source: FMP treasury",
+          "year2 Treasury: 4.9% \u2014 source: FMP treasury",
+          "spread_2s10s: 0.22 \u2014 source: FMP treasury",
+          "treasury date: 2026-12-03 \u2014 source: FMP treasury"
         ],
-        "source_url": "https://seekingalpha.com/article/4974064-the-feds-99-billion-warning-something-is-breaking",
-        "source_notes": "https://seekingalpha.com/article/4974064-the-feds-99-billion-warning-something-is-breaking"
+        "source_url": "https://www.reuters.com/business/us-money-market-fund-inflows-hit-6-12-year-high-expectations-fed-rate-hikes-2026-12-04/",
+        "source_notes": "https://www.reuters.com/business/us-money-market-fund-inflows-hit-6-12-year-high-expectations-fed-rate-hikes-2026-12-04/"
       },
       {
-        "title": "VIX at 18.42 after rare six-day slide",
+        "title": "November gas averaged $3.82 a gallon",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$VIX **-4.4%** to **18.42** (prior close **19.26**).\n\nCNBC frames the move as a rare path: from around **40** down toward **19** in just six sessions \u2014 a pattern that has only shown up once before in roughly four decades of history.\n\nSame session, broad indexes split: $SPX **+0.2%** to **7,418.88**, Nasdaq **-0.1%** to **24,772.93**, Dow **+0.8%** to **51,340.71**.\n\nWhen volatility collapses this fast, do you look at the index level or sector dispersion first?",
+        "body": "U.S. gasoline averaged $3.82 a gallon in November \u2014 the highest November average on record in the coverage.\n\nThe national average has fallen every week since October.\n\nIt stood at $3.50 on December 3.\n\nSeparately, the Wall Street Journal reported small importers raising concerns about a customs crackdown, and that U.S. lawmakers are seeking to restrict Chinese cars through 2042.\n\nOil benchmarks in the data: Brent crude at $90.63, down 2.5% on the session; the U.S. oil fund ($USO) at $140.18, down 3.6%.\n\nDo you treat pump prices as a household data point or a macro one?",
         "skip_reason": "",
         "supporting_data": [
-          "VIX price: 18.42 \u2014 source: FMP indexes (^VIX)",
-          "VIX change: -0.84 \u2014 source: FMP indexes (^VIX)",
-          "VIX changesPercentage: -4.4% \u2014 source: FMP indexes (^VIX)",
-          "VIX previousClose: 19.26 \u2014 source: FMP indexes (^VIX)",
-          "S&P 500 (^GSPC) price: 7,418.88 \u2014 source: FMP indexes",
-          "S&P 500 changesPercentage: 0.2% \u2014 source: FMP indexes",
-          "NASDAQ (^IXIC) price: 24,772.93, changesPercentage: -0.1% \u2014 source: FMP indexes",
-          "Dow (^DJI) price: 51,340.71, changesPercentage: 0.8% \u2014 source: FMP indexes"
+          "November U.S. gasoline average: $3.82/gal \u2014 source: StockAnalysis news (FMP news feed)",
+          "National average on 2026-12-03: $3.50 \u2014 source: StockAnalysis news (FMP news feed)",
+          "Brent (BZUSD): $90.63, changesPercentage -2.5% \u2014 source: FMP cross_asset",
+          "USO: $140.18, changesPercentage -3.6% \u2014 source: FMP cross_asset"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-        "source_notes": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+        "source_url": "https://stockanalysis.com/news/us-gas-prices-record-november-2026/",
+        "source_notes": "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-02",
-    "generated_at": "2026-12-02T15:05:25-05:00",
-    "draft_path": "drafts/2026-12-02.md",
+    "session_date": "2026-12-04",
+    "generated_at": "2026-12-04T07:57:26-05:00",
+    "draft_path": "drafts/2026-12-04.md",
     "errors": [],
     "slots": [
       {
-        "title": "Macy\u2019s down 14.9% after Q3 print",
+        "title": "AMD up 7.1% at 490.43",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$M closed -14.9% at $21.10.\n\nThe department-store operator posted EPS of -$0.06 versus a -$0.17 consensus view and revenue of about $4.93B versus roughly $4.69B expected.\n\nVolume was about 23.8M shares for the session.\n\nHow much of today\u2019s move came from the headline numbers versus what was said on the call?",
+        "body": "$AMD +7.1% to $490.43.\n\nSession high $492.69 on heavy volume.\n\nSemiconductor bull ETF $SOXL +13.1% to $47.62 in the same tape.\n\n$AVGO +1.1% to $344.08.\n\n$NVDA -0.8% to $150.57.\n\nWhich chip name mattered most to you today?",
         "skip_reason": "",
         "supporting_data": [
-          "$M change: -14.9% \u2014 mega_caps / EOD",
-          "$M price: $21.10 \u2014 mega_caps",
-          "EPS actual: -0.06 \u2014 earnings_calendar",
-          "EPS estimate: -0.17 \u2014 earnings_calendar",
-          "Revenue actual: 4,927,000,000 \u2014 earnings_calendar",
-          "Revenue estimate: 4,689,609,000 \u2014 earnings_calendar",
-          "Volume: 23,819,018 \u2014 mega_caps"
+          "AMD change: +7.1% \u2014 FMP mega_caps / quote",
+          "AMD price: 490.43 \u2014 FMP mega_caps",
+          "AMD day high: 492.69 \u2014 FMP mega_caps",
+          "SOXL change: +13.1% \u2014 FMP actives",
+          "SOXL price: 47.62 \u2014 FMP actives",
+          "AVGO change: +1.1%, price 344.08 \u2014 FMP mega_caps",
+          "NVDA change: -0.8%, price 150.57 \u2014 FMP actives"
         ],
         "source_url": "https://tickeralpha.ai",
         "source_notes": "https://tickeralpha.ai"
       },
       {
-        "title": "Donaldson up 7.1% on earnings beat",
+        "title": "Salesforce down 4.9% at 182.88",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$DCI +7.1% to $91.57.\n\nEPS came in at $1.07 against a $0.97 view.\n\nRevenue was about $1.03B versus roughly $1.02B expected.\n\nWhat stood out to you in industrials today alongside this name?",
+        "body": "$CRM -4.9% to $182.88.\n\nPrior close $192.37.\n\nIntraday low $167.88 vs high $183.14.\n\nNasdaq Technology sector still averaged +1.3% for the session.\n\nCommunication Services averaged -0.3%.\n\nWas software the weak spot in your watchlist?",
         "skip_reason": "",
         "supporting_data": [
-          "$DCI changesPercentage: 7.1% \u2014 mega_caps",
-          "$DCI price: 91.57 \u2014 mega_caps",
-          "EPS actual: 1.07 \u2014 earnings_calendar",
-          "EPS estimate: 0.974 \u2014 earnings_calendar",
-          "Revenue actual: 1,028,700,000 \u2014 earnings_calendar",
-          "Revenue estimate: 1,015,806,000 \u2014 earnings_calendar"
+          "CRM changesPercentage: -4.9% \u2014 FMP mega_caps",
+          "CRM price: 182.88 \u2014 FMP mega_caps",
+          "CRM previousClose: 192.37 \u2014 FMP mega_caps",
+          "CRM dayLow: 167.88 \u2014 FMP mega_caps",
+          "CRM dayHigh: 183.14 \u2014 FMP mega_caps",
+          "Technology sector averageChange: +1.3% \u2014 FMP sectors",
+          "Communication Services averageChange: -0.3% \u2014 FMP sectors"
         ],
         "source_url": "https://tickeralpha.ai",
         "source_notes": "https://tickeralpha.ai"
       },
       {
-        "title": "Alphabet off 2.4% as comm lagged",
+        "title": "Bitcoin near 51,860 after 1.7% drop",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$GOOGL -2.4% to $292.70.\n\nOther large communication and platform names were mixed to lower for the close:\n\n- $META -0.7% to $643.67\n- $NFLX -1.5% to $60.09\n\nThe communication services sector\u2019s average change was about -1.4% on Nasdaq.\n\nDid you expect megacap tech to diverge this much from the Dow\u2019s +0.8% day?",
+        "body": "$BTCUSD -1.7% to $51,860.18.\n\nSession low $50,093.69.\n\n$IBIT -12.0% to $29.67.\n\nCoverage described Thursday as a heavy loss-realization day for holders, with the coin hovering near the $50,000 level.\n\nGold futures $GCUSD -2.6% to $3,671.60 on the same cross-asset tape.\n\nHow are you tracking crypto vs gold right now?",
         "skip_reason": "",
         "supporting_data": [
-          "$GOOGL changesPercentage: -2.4% \u2014 mega_caps",
-          "$GOOGL price: 292.70 \u2014 mega_caps",
-          "$META changesPercentage: -0.7% \u2014 mega_caps",
-          "$META price: 643.67 \u2014 mega_caps",
-          "$NFLX changesPercentage: -1.5% \u2014 mega_caps",
-          "$NFLX price: 60.09 \u2014 mega_caps",
-          "Communication Services averageChange: -1.4% (rounded from -1.393) \u2014 sectors"
+          "BTCUSD price: 51,860.18 \u2014 FMP cross_asset btc",
+          "BTCUSD changesPercentage: -1.7% \u2014 FMP cross_asset btc",
+          "BTCUSD dayLow: 50,093.69 \u2014 FMP cross_asset btc",
+          "IBIT changesPercentage: -12.0% \u2014 FMP actives",
+          "IBIT price: 29.67 \u2014 FMP actives",
+          "GCUSD changesPercentage: -2.6% \u2014 FMP cross_asset gold",
+          "GCUSD price: 3,671.60 \u2014 FMP cross_asset gold"
         ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
+        "source_url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "source_notes": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
       },
       {
-        "title": "U.S. cash session \u2014 Dec 2, 2026",
+        "title": "US session recap \u2014 Dec 4, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The Dow Jones Industrial Average rose 0.8% to 51,348.40, a gain of 413.07 points, while the S&P 500 added 0.2% to 7,419.95 and the Nasdaq Composite eased 0.1% to 24,777.16.\nThe Russell 2000 was up 0.8% at 2,787.29.\nThe session paired blue-chip strength with a flat-to-down growth index.\n\nPrivate-sector hiring data landed in the afternoon: ADP\u2019s November employment change printed at 76K jobs, below the 80K estimate and above October\u2019s revised 67K reading.\nThe report is a precursor to the government\u2019s broader jobs release later in the week.\n\nSector leadership sat in defensive and cyclical pockets on Nasdaq.\nUtilities averaged about +2.8%, industrials about +2.2%, and healthcare about +1.7%.\nCommunication services averaged about -1.4%, and energy about -0.4%.\nTechnology was roughly flat to up, around +0.5% on average.\n\nAlphabet closed down 2.4% at $292.70, among the heavier megacap drags.\nNVIDIA fell 2.3% to $152.82 on elevated volume, and Taiwan Semiconductor was down 1.1% at $374.19.\nMicrosoft and Apple were little changed, up 0.1% and 0.2% respectively.\nUnitedHealth rose 2.6% to $359.81, and Visa gained 1.9% to $433.10.\n\nMacy\u2019s tumbled 14.9% to $21.10 after reporting a third-quarter loss of $0.06 per share, narrower than the roughly $0.17 loss analysts expected, on revenue of about $4.93B versus near $4.69B expected.\nDonaldson gained 7.1% to $91.57 after EPS of $1.07 on about $1.03B in revenue, both above estimates.\nFive Below fell 4.2% on its report day; Snowflake and Salesforce were down 1.1% and 0.5% with estimates on the calendar and no final actuals in the close feed.\n\nThe CBOE Volatility Index dropped 4.5% to 18.40, continuing a sharp retreat from recent highs.\nCNBC noted it was only the second time in roughly 40 years the VIX fell from about 40 to near 19 in six trading days.\n\nGold futures rose 1.7% to $3,687.70.\nBrent crude added 0.7% to $95.46.\nThe oil fund USO was up 1.1% at $145.07.\nThe dollar proxy UUP edged up 0.2% to $29.97.\nBitcoin was roughly flat, up 0.1% near $59,695.86.\n\nTreasury yields in the prior-day snapshot showed the 10-year at 5.1% and the 2-year at 4.8%, for a 2s10s spread of 0.22 percentage points.\n\nOverseas, the FTSE 100 rose 1.4%, the Nikkei 0.5%, and the Hang Seng slipped 0.6%.",
+        "body": "The S&P 500 finished at 7,405.98, up 0.1% (+4.72 points).\nThe Nasdaq Composite rose 0.3% to 24,773.02.\nThe Dow Jones Industrial Average closed down 0.2% at 51,156.87.\nThe Russell 2000 slipped 0.1% to 2,778.70.\nIndexes split even as the CBOE Volatility Index climbed 8.1% to 19.96, with an intraday high of 21.53.\n\nNovember US labor data was on the calendar for the session (nonfarm payrolls estimate 90K vs prior 165K, unemployment rate estimate 4.1%).\nThe injected bundle lists estimates and priors only, not released actuals for those line items.\n\nNasdaq sector averages showed Technology up 1.3%, Basic Materials up 1.8%, and Utilities up 1.8%.\nReal Estate averaged +1.0%, Industrials +0.7%, Consumer Defensive +0.8%.\nEnergy lagged at -0.3%.\nCommunication Services averaged -0.3%.\n\n$AMD led megacap attention at +7.1% ($490.43).\nThe Direxion 3x semiconductor bull ETF $SOXL rose 13.1% to $47.62.\n$AVGO gained 1.1% to $344.08.\n$NVDA closed -0.8% at $150.57 on active volume.\n\n$CRM fell 4.9% to $182.88, from a $192.37 prior close, with a session low of $167.88.\nLarge banks slid:\n- $JPM -1.3%\n- $BAC -2.1%\n- $AMZN -1.4%\n- $LLY -1.4%\n\nto $1,390.83.\n\nEnergy majors tracked softer crude: Brent -2.5% to $90.64, US oil fund proxy:\n- $USO -3.6%\n- $XOM -1.0%\n- $CVX -1.5%\n\nto $212.35.\nThe Energy sector average was -0.3%.\n\nGold futures fell 2.6% to $3,671.60.\nBitcoin dropped 1.7% to $51,860.18 (low $50,093.69).\n$IBIT ended -12.0% at $29.67.\nThe dollar proxy $UUP rose 0.3% to $30.04.\n\nOverseas equity snapshots in the feed: Nikkei 225 -2.7% to 59,944.73, Hang Seng -1.2% to 22,272.52, FTSE 100 +0.6% to 10,994.45.\n\nTreasury snapshot dated 2026-12-03: 10-year yield 5.1%, 2-year 4.9%, 2s10s spread 0.22 percentage point.\nMichigan Consumer Sentiment (Dec) was also scheduled for the afternoon on the economic calendar.",
         "skip_reason": "",
         "supporting_data": [
-          "^DJI: +0.8%, 51,348.40 \u2014 indexes",
-          "^GSPC: +0.2%, 7,419.95 \u2014 indexes",
-          "^IXIC: -0.1%, 24,777.16 \u2014 indexes",
-          "^RUT: +0.8%, 2,787.29 \u2014 indexes",
-          "ADP actual 76K, estimate 80K, previous 67K \u2014 economic_calendar",
-          "Utilities sector: +2.8% (rounded) \u2014 sectors",
-          "Industrials: +2.2% \u2014 sectors",
-          "Communication Services: -1.4% \u2014 sectors",
-          "$GOOGL: -2.4%, 292.70 \u2014 mega_caps",
-          "$NVDA: -2.3%, 152.82 \u2014 mega_caps",
-          "$M: -14.9%, 21.10 \u2014 mega_caps",
-          "$DCI: +7.1%, 91.57 \u2014 mega_caps",
-          "^VIX: -4.5%, 18.40 \u2014 indexes",
-          "GCUSD gold: +1.7%, 3,687.70 \u2014 cross_asset",
-          "BZUSD: +0.7%, 95.46 \u2014 cross_asset",
-          "year10: 5.06, spread_2s10s: 0.22 \u2014 treasury"
+          "^GSPC: 7,405.98, +0.1% \u2014 FMP indexes",
+          "^IXIC: 24,773.02, +0.3% \u2014 FMP indexes",
+          "^DJI: 51,156.87, -0.2% \u2014 FMP indexes",
+          "^RUT: 2,778.70, -0.1% \u2014 FMP indexes",
+          "^VIX: 19.96, +8.1% \u2014 FMP indexes",
+          "NFP estimate 90K, previous 165K \u2014 FMP economic_calendar",
+          "Sector averages \u2014 FMP sectors",
+          "AMD, CRM, JPM, BAC, AMZN, LLY, XOM, CVX \u2014 FMP mega_caps",
+          "SOXL, NVDA, IBIT \u2014 FMP actives",
+          "Brent 90.64, USO 140.18, gold 3,671.60, BTC 51,860.18 \u2014 FMP cross_asset",
+          "^N225, ^HSI, ^FTSE \u2014 FMP overseas",
+          "Treasury year10 5.08, spread_2s10s 0.22 \u2014 FMP treasury"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-        "source_notes": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+        "source_url": "https://tickeralpha.ai",
+        "source_notes": "https://tickeralpha.ai"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-02",
-    "generated_at": "2026-12-02T15:05:46-05:00",
-    "draft_path": "drafts/2026-12-02-week-ahead.md",
+    "session_date": "2026-12-04",
+    "generated_at": "2026-12-04T07:57:54-05:00",
+    "draft_path": "drafts/2026-12-04-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Thursday jobs: 90K payroll view",
+        "title": "November jobs report: 90K payroll est.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Thursday, Dec. 4, 8:30 a.m.\nET \u2014 U.S. November employment.\n\nConsensus: 90K nonfarm payrolls (prior month: 165K).\n\nSame release:\n- Unemployment rate \u2014 4.1% view (unchanged from prior 4.1%)\n- Average hourly earnings YoY \u2014 3.0% view (prior 3.1%)\n- Average hourly earnings MoM \u2014 0.3% view (prior 0.4%)\n- Private payrolls \u2014 86K view (prior 159K)\n\nThe report counts hiring across the economy and ties directly to wage growth and the jobless rate.\n\nAt 10:00 a.m.\nET that day, the Michigan consumer sentiment reading for December is due (53.0 view vs 51.5 prior) \u2014 a separate gauge of household mood.\n\nWhat part of the jobs bundle do you watch first \u2014 the headline payroll number or wages?",
+        "body": "November nonfarm payrolls \u2014 consensus 90K, prior month 165K.\n\nRelease window: Friday, Dec. 4, 8:30 a.m.\nET (U.S. jobs report).\n\nSame print also carries the unemployment rate (consensus 4.1%, prior 4.1%) and average hourly earnings year over year (consensus 3.0%, prior 3.1%).\n\nPrivate payrolls are estimated at 86K vs. 159K last month; manufacturing payrolls at 15K vs. 19K.\n\nThe report counts hiring across the economy and is one input markets use ahead of the Fed\u2019s policy meeting week.\n\nWhich line on the jobs sheet are you watching first \u2014 headline payrolls, unemployment, or wages?",
         "skip_reason": "",
         "supporting_data": [
-          "Non Farm Payrolls (Nov) estimate: 90K \u2014 source: FMP economic calendar",
-          "Non Farm Payrolls (Nov) previous: 165K \u2014 source: FMP economic calendar",
-          "Unemployment Rate (Nov) estimate: 4.1% \u2014 source: FMP economic calendar",
-          "Unemployment Rate (Nov) previous: 4.1% \u2014 source: FMP economic calendar",
-          "Average Hourly Earnings YoY (Nov) estimate: 3% \u2014 source: FMP economic calendar",
-          "Average Hourly Earnings MoM (Nov) estimate: 0.3% \u2014 source: FMP economic calendar",
-          "Nonfarm Payrolls Private (Nov) estimate: 86K \u2014 source: FMP economic calendar",
-          "Michigan Consumer Sentiment (Dec) estimate: 53 \u2014 source: FMP economic calendar",
-          "Michigan Consumer Sentiment (Dec) previous: 51.5 \u2014 source: FMP economic calendar"
+          "Nonfarm payrolls estimate: 90K \u2014 [source: FMP economic_calendar]",
+          "Nonfarm payrolls previous: 165K \u2014 [source: FMP economic_calendar]",
+          "Unemployment rate estimate: 4.1% \u2014 [source: FMP economic_calendar]",
+          "Unemployment rate previous: 4.1% \u2014 [source: FMP economic_calendar]",
+          "Average hourly earnings YoY estimate: 3.0% \u2014 [source: FMP economic_calendar]",
+          "Average hourly earnings YoY previous: 3.1% \u2014 [source: FMP economic_calendar]",
+          "Nonfarm private payrolls estimate: 86K \u2014 [source: FMP economic_calendar]",
+          "Nonfarm private payrolls previous: 159K \u2014 [source: FMP economic_calendar]",
+          "Manufacturing payrolls estimate: 15K \u2014 [source: FMP economic_calendar]",
+          "Manufacturing payrolls previous: 19K \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
+        "source_url": "https://financialmodelingprep.com/developer/docs#economics-calendar-api",
+        "source_notes": "https://financialmodelingprep.com/developer/docs#economics-calendar-api"
       },
       {
-        "title": "Wednesday claims at 195K view",
+        "title": "Michigan sentiment Dec: 53 est.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Wednesday, Dec. 3, 8:30 a.m.\nET \u2014 weekly unemployment filings.\n\nInitial jobless claims (week ended Nov. 28): 195K view.\nPrior print: 189K.\n\nAlso at 8:30 a.m.\nET:\n- Continuing claims \u2014 1,720K view (prior 1,697K)\n- Four-week average for initial claims \u2014 197K view (prior 196K)\n\nWednesday, 10:00 a.m.\nET \u2014 ISM Services PMI for November.\n\nHeadline services PMI: 54.5 view (prior 54.5).\nReadings above 50 mean more firms reporting expansion than contraction in services.\n\nSub-indexes in the same release include new orders (55.2 view), employment (51.1 view), and prices paid (72.0 view).\n\nDo you treat claims as a weekly pulse check or wait for the monthly payroll report?",
+        "body": "Michigan Consumer Sentiment (December preliminary) \u2014 consensus 53.0, prior 51.5.\n\nScheduled: Friday, Dec. 4, 10:00 a.m.\nET.\n\nThe survey asks households how they view their finances and the broader economy; it is separate from Friday morning\u2019s jobs data.\n\nIt resolves the same day, after the employment report.\n\nDo you treat sentiment as a check on the jobs numbers, or as its own read?",
         "skip_reason": "",
         "supporting_data": [
-          "Initial Jobless Claims estimate: 195K \u2014 source: FMP economic calendar",
-          "Initial Jobless Claims previous: 189K \u2014 source: FMP economic calendar",
-          "Continuing Jobless Claims estimate: 1,720K \u2014 source: FMP economic calendar",
-          "Continuing Jobless Claims previous: 1,697K \u2014 source: FMP economic calendar",
-          "Jobless Claims 4-Week Average estimate: 197K \u2014 source: FMP economic calendar",
-          "ISM Services PMI (Nov) estimate: 54.5 \u2014 source: FMP economic calendar",
-          "ISM Services PMI (Nov) previous: 54.5 \u2014 source: FMP economic calendar",
-          "ISM Services New Orders estimate: 55.2 \u2014 source: FMP economic calendar",
-          "ISM Services Employment estimate: 51.1 \u2014 source: FMP economic calendar"
+          "Michigan Consumer Sentiment (Dec) estimate: 53.0 \u2014 [source: FMP economic_calendar]",
+          "Michigan Consumer Sentiment (Dec) previous: 51.5 \u2014 [source: FMP economic_calendar]",
+          "Event date/time: 2026-12-04 15:00:00 (calendar timestamp) \u2014 [source: FMP economic_calendar]",
+          "Impact: High \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
+        "source_url": "https://financialmodelingprep.com/developer/docs#economics-calendar-api",
+        "source_notes": "https://financialmodelingprep.com/developer/docs#economics-calendar-api"
       },
       {
-        "title": "Wednesday software and staples reports",
+        "title": "Fed-led rate week on the calendar.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Wednesday, Dec. 3 \u2014 earnings still on the calendar before the week ends.\n\nSoftware and IT names:\n- $DOCU \u2014 EPS view $1.18; revenue view about $889M\n- $PATH \u2014 EPS view $0.19; revenue view about $443M\n- $SAIC \u2014 EPS view $2.35; revenue view about $1.82B\n- $IOT \u2014 EPS view $0.19; revenue view about $515M\n\nConsumer and staples:\n- $HRL \u2014 EPS view $0.37; revenue view about $3.13B\n\nReports spell out quarterly profit and sales versus those estimates.\n\nWhich sector\u2019s prints are you lining up for \u2014 software or food staples?",
+        "body": "Reuters flags a wave of interest-rate decisions in the week ahead, led by the U.S. Federal Reserve, with central banks from Australia to Brazil also on the calendar.\n\nThe New York Times reports the Fed is expected to meet at its last gathering of 2026 next week, with labor-market data cited as context for how policymakers weigh inflation.\n\nFriday\u2019s session left the S&P 500 at 7,405.98 (+0.1%) and the VIX at 19.92 (+7.9%) \u2014 levels heading into that decision window.\n\nThis is schedule and context from the newswire, not a read on where policy lands.\n\nAre you tracking the U.S. decision first, or the other global central banks in the same week?",
         "skip_reason": "",
         "supporting_data": [
-          "DOCU epsEstimated: 1.18 \u2014 source: FMP earnings calendar",
-          "DOCU revenueEstimated: 889020700 \u2014 source: FMP earnings calendar",
-          "PATH epsEstimated: 0.19 \u2014 source: FMP earnings calendar",
-          "PATH revenueEstimated: 442997600 \u2014 source: FMP earnings calendar",
-          "SAIC epsEstimated: 2.35 \u2014 source: FMP earnings calendar",
-          "SAIC revenueEstimated: 1817700000 \u2014 source: FMP earnings calendar",
-          "IOT epsEstimated: 0.19 \u2014 source: FMP earnings calendar",
-          "IOT revenueEstimated: 515221700 \u2014 source: FMP earnings calendar",
-          "HRL epsEstimated: 0.37 \u2014 source: FMP earnings calendar",
-          "HRL revenueEstimated: 3128066000 \u2014 source: FMP earnings calendar"
+          "S&P 500 (^GSPC) close: 7,405.98 \u2014 [source: FMP indexes]",
+          "S&P 500 change: +0.1% \u2014 [source: FMP indexes changesPercentage]",
+          "VIX (^VIX) level: 19.92 \u2014 [source: FMP indexes]",
+          "VIX change: +7.9% \u2014 [source: FMP indexes changesPercentage]",
+          "Session date: 2026-12-04 \u2014 [source: FMP session_date]"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
+        "source_url": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-04/",
+        "source_notes": "https://www.reuters.com/business/take-five/global-markets-themes-graphic-2026-12-04/"
       }
     ]
   }

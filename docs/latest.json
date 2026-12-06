@@ -1,202 +1,211 @@
 {
-  "updated_at": "2026-12-05T01:00:55-05:00",
+  "updated_at": "2026-12-06T00:49:52-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-05",
-    "generated_at": "2026-12-05T01:00:04-05:00",
-    "draft_path": "drafts/2026-12-05-am.md",
+    "session_date": "2026-12-06",
+    "generated_at": "2026-12-06T00:49:11-05:00",
+    "draft_path": "drafts/2026-12-06-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "U.S. lost 6,000 jobs in November",
+        "title": "Trump signs law to speed energy permitting",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The U.S. economy lost 6,000 jobs in November.\n\nEconomists had widely expected thousands of new payrolls; the print instead showed a small net loss, with weakness concentrated in key service industries.\n\nAfter the release, commentary tied the number to how the Federal Reserve might read labor slack versus inflation.\n\nThe S&P 500 finished the prior session down 1.5% at 7,297.07.\n\nThe Nasdaq Composite was down 2.4% at 24,186.78.\n\nThe CBOE volatility index rose 17.4% to 21.67.\n\nWhat part of the November jobs breakdown stood out to you?",
+        "body": "President Trump signed the Bipartisan American Affordability and Jobs Act into law.\n\nThe measure is aimed at speeding the federal permitting timeline for energy projects.\n\nCoverage ties the timing to surging demand for power from artificial intelligence, factory reshoring, and broader electrification.\n\nIt is a federal policy change, not a market print.\n\nWhat part of the permitting timeline matters most for your read on infrastructure and utilities?",
         "skip_reason": "",
         "supporting_data": [
-          "November payroll change: -6,000 jobs \u2014 [source: FMP news feed, Market Watch]",
-          "S&P 500: -1.5% to 7,297.07 \u2014 [source: FMP indexes ^GSPC]",
-          "Nasdaq Composite: -2.4% to 24,186.78 \u2014 [source: FMP indexes ^IXIC]",
-          "VIX: +17.4% to 21.67 \u2014 [source: FMP indexes ^VIX]"
+          "Law enacted: Bipartisan American Affordability and Jobs Act \u2014 [source: FMP news / CNBC]",
+          "Report date: 2026-12-05 \u2014 [source: FMP news]"
         ],
-        "source_url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5",
-        "source_notes": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5"
+        "source_url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "source_notes": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
       },
       {
-        "title": "Bipartisan push on advanced chip exports",
+        "title": "Fed rate path still in focus after soft jobs print",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Congressional hearings featuring Nvidia leadership drew fresh attention to U.S. rules on advanced chip exports.\n\nCoverage described a harder bipartisan consensus for tighter controls, alongside debate in China over how the questioning was received.\n\nRep.\nGregory Meeks said Democrats plan to call Huang and Nvidia general counsel Tim Teter back to testify in 2027 after some answers did not align.\n\nSeparate reporting tied AI spending concerns and a delayed Nvidia quarterly filing to the broader regulatory spotlight on the chip supply chain.\n\nHow closely do you follow export-policy headlines versus company earnings dates?",
+        "body": "After November payrolls, discussion of the Fed\u2019s next moves is still front and center in the headlines.\n\nOne report says the central bank has been struggling for several years to bring inflation back to its 2% annual target.\n\nAnother piece notes expectations for a 25-basis-point rate hike, with discussion that a 50-basis-point move remains on the table if energy costs surge.\n\nOn the latest Treasury snapshot in the data, the 10-year yield is 5.0%.\n\nThe spread between 2-year and 10-year yields is 0.22 percentage points.\n\nHow are you weighing jobs data against inflation when you think about rates?",
         "skip_reason": "",
         "supporting_data": [
-          "Headline: sympathy in China and bipartisan consensus for tougher advanced chip export controls \u2014 [source: FMP news feed, NYTimes]",
-          "Headline: Democrats to call Huang and Teter back to testify in 2027 \u2014 [source: FMP news feed, Bloomberg Markets and Finance]"
+          "10-year Treasury yield: 5.0% \u2014 [source: FMP treasury, date 2026-12-04]",
+          "2s10s spread: 0.22 \u2014 [source: FMP treasury]",
+          "November payrolls context: loss of 8,000 jobs vs 80,000 expected \u2014 [source: FMP news / Seeking Alpha]"
         ],
-        "source_url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-        "source_notes": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
+        "source_url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808",
+        "source_notes": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808"
       },
       {
-        "title": "Jobs print feeds Fed-path discussion",
+        "title": "Hormuz disruption tied to billions in Qatar costs",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The November jobs release\u2014showing a 6,000-job loss\u2014moved conversation toward what the Federal Reserve does next on interest rates.\n\nRichard Fisher, former president of the Dallas Fed, said on CNBC that the FOMC should still hike by 25 basis points after the report.\n\nOther Friday takeaways linked the payroll loss to more questions around the Fed\u2019s interest-rate path.\n\nOn the prior close, the 10-year Treasury yield stood at 5.0% and the 2-year at 4.8%, with the 2s\u201310s spread at 0.22 percentage points.\n\nDo you watch Fed speakers more after a jobs print or after inflation data?",
+        "body": "Qatar\u2019s energy minister said disruption in the Strait of Hormuz has cost the country \u201cbillions and billions\u201d of dollars.\n\nHe described 2026 as an \u201cunprecedented\u201d year for the Gulf state\u2019s energy sector.\n\nCoverage notes Iranian strikes on Ras Laffan in March knocked around 17% of Qatar\u2019s energy production offline.\n\nFull LNG production is not expected to return until 2029, according to the report.\n\nBrent crude in the data finished at 91.63, down 1.4% on the session.\n\nWhere does Middle East supply risk show up first in the numbers you follow?",
         "skip_reason": "",
         "supporting_data": [
-          "November payroll change: -6,000 jobs \u2014 [source: FMP news feed, Schwab Network / Market Watch context in FMP news]",
-          "10-year Treasury yield: 5.0% \u2014 [source: FMP treasury]",
-          "2-year Treasury yield: 4.8% \u2014 [source: FMP treasury]",
-          "2s\u201310s spread: 0.22 \u2014 [source: FMP treasury spread_2s10s]"
+          "Brent crude: 91.63, change -1.4% \u2014 [source: FMP cross_asset BZUSD]",
+          "Qatar LNG production impact: ~17% offline after Ras Laffan strikes \u2014 [source: FMP news / CNBC]",
+          "Full LNG production recovery: not expected until 2029 \u2014 [source: FMP news / CNBC]"
         ],
-        "source_url": "https://www.youtube.com/watch?v=KYOJC2Gu8VI",
-        "source_notes": "https://www.youtube.com/watch?v=KYOJC2Gu8VI"
+        "source_url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
+        "source_notes": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-05",
-    "generated_at": "2026-12-05T01:00:36-05:00",
-    "draft_path": "drafts/2026-12-05.md",
+    "session_date": "2026-12-06",
+    "generated_at": "2026-12-06T00:49:33-05:00",
+    "draft_path": "drafts/2026-12-06.md",
     "errors": [],
     "slots": [
       {
-        "title": "Nvidia down 7.8% after filing delay report",
+        "title": "Taiwan Semi down 4.7% at 358.41",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$NVDA closed down 7.8% at 138.81.\n\nThe session low was 136.51; prior close was 150.57.\n\nVolume on the name was heavy relative to the mega-cap group.\n\nCoverage framed the move around AI spending fears and Nvidia\u2019s delayed quarterly filing.\n\n- $NVDA -7.8% to 138.81\n\nWhat part of the chip complex are you tracking closest after this session?",
+        "body": "$TSM closed down 4.7% at 358.41, off 17.64 from the prior session.\n\nThe Nasdaq Composite fell 2.4% to 24,186.78 on the same day.\n\nMarketWatch highlighted TSMC among chokepoint names tied to the physical AI buildout\u2014not the headline software names alone.\n\nOther large semiconductor-related moves from the close:\n:\n- $NVDA -7.8% to 138.81\n- $AVGO -7.8% to 317.18\n- $MSFT -3.7% to 450.00\n\nWhich part of the chip supply chain do you watch first when the Nasdaq is down more than 2%?",
         "skip_reason": "",
         "supporting_data": [
-          "NVDA change: -7.8% \u2014 FMP mega_caps / EOD",
-          "NVDA price: 138.81 \u2014 FMP mega_caps",
-          "NVDA day low: 136.51 \u2014 FMP mega_caps",
-          "NVDA previous close: 150.57 \u2014 FMP mega_caps",
-          "NVDA volume: 334,956,173 \u2014 FMP mega_caps"
+          "TSM price: 358.41 \u2014 mega_caps",
+          "TSM change: -17.64 \u2014 mega_caps",
+          "TSM changesPercentage: -4.7% \u2014 mega_caps",
+          "^IXIC price: 24,186.78 \u2014 indexes",
+          "^IXIC changesPercentage: -2.4% \u2014 indexes",
+          "NVDA changesPercentage: -7.8% \u2014 mega_caps / actives",
+          "AVGO changesPercentage: -7.8% \u2014 mega_caps",
+          "MSFT changesPercentage: -3.7% \u2014 mega_caps"
         ],
-        "source_url": "https://seekingalpha.com/article/4975028-market-gets-one-two-punch",
-        "source_notes": "https://seekingalpha.com/article/4975028-market-gets-one-two-punch"
+        "source_url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298",
+        "source_notes": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298"
       },
       {
-        "title": "Oracle falls 9.5% to 97.43",
+        "title": "VIX up 17.4% to 21.67",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$ORCL lost 9.5% and closed at 97.43.\n\nThe stock touched 96.66 intraday.\n\nThat level is also the year low in the data set.\n\nPrior close was 107.69.\n\nVolume was 55,795,718 shares.\n\n- $ORCL -9.5% to 97.43\n\nHow often do you map a single-day low against the year-low print on your screen?",
+        "body": "The VIX closed at 21.67, up 3.21 points (+17.4%) from 18.46.\n\nU.S. indexes finished lower on the session:\n- S&P 500 -1.5% to 7,297.07\n- Nasdaq Composite -2.4% to 24,186.78\n- Dow Jones Industrial Average -0.8% to 50,760.79\n- Russell 2000 -0.2% to 2,772.90\n\nSeeking Alpha\u2019s session note pointed to wide dispersion between winners and losers\u2014rotation, not a single uniform dump across every sector.\n\nWhere on your dashboard does a VIX above 20 change how you read the rest of the tape?",
         "skip_reason": "",
         "supporting_data": [
-          "ORCL changesPercentage: -9.5% \u2014 FMP mega_caps",
-          "ORCL price: 97.43 \u2014 FMP mega_caps",
-          "ORCL dayLow: 96.66 \u2014 FMP mega_caps",
-          "ORCL yearLow: 96.66 \u2014 FMP mega_caps",
-          "ORCL previousClose: 107.69 \u2014 FMP mega_caps",
-          "ORCL volume: 55,795,718 \u2014 FMP mega_caps"
+          "^VIX price: 21.67 \u2014 indexes",
+          "^VIX change: 3.21 \u2014 indexes",
+          "^VIX changesPercentage: 17.4% \u2014 indexes",
+          "^VIX previousClose: 18.46 \u2014 indexes",
+          "^GSPC price: 7,297.07 \u2014 indexes",
+          "^GSPC changesPercentage: -1.5% \u2014 indexes",
+          "^IXIC changesPercentage: -2.4% \u2014 indexes",
+          "^DJI changesPercentage: -0.8% \u2014 indexes",
+          "^RUT changesPercentage: -0.2% \u2014 indexes"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/ORCL",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/ORCL"
+        "source_url": "https://seekingalpha.com/article/4975089-the-1-minute-market-report-december-5-2026",
+        "source_notes": "https://seekingalpha.com/article/4975089-the-1-minute-market-report-december-5-2026"
       },
       {
-        "title": "Nasdaq off 2.4% as semis slide",
+        "title": "Eli Lilly up 2.4% to 1,424.07",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Nasdaq Composite closed down 2.4% at 24,186.78.\n\nThe S&P 500 was down 1.5% at 7,297.07 on the same close.\n\nChip-heavy large caps led the tech pressure in the tape:\n\n- $AMD -8.0% to 451.14\n- $AVGO -7.8% to 317.18\n- $MSFT -3.7% to 450.00\n\nThe Direxion Daily Semiconductor Bull 3X ETF ($SOXL) was down 19.8% at 38.20 among active symbols.\n\nWhich index level are you watching first after a 2.4% Nasdaq close?",
+        "body": "$LLY closed up 2.4% at 1,424.07, gaining 33.12 on the day.\n\nThe session range ran from 1,397.11 to 1,436.99.\n\nFor context on the same close, several trillion-dollar tech names finished in the red:\n:\n- $GOOGL -2.2% to 285.39\n- $AMZN -1.6% to 254.52\n- $AAPL -0.3% to 345.87\n\nAbbVie also finished higher: $ABBV +1.4% to 289.55.\n\nWhen mega-cap tech is red, do you scan healthcare leaders or stick to the index weights?",
         "skip_reason": "",
         "supporting_data": [
-          "^IXIC changesPercentage: -2.4% \u2014 FMP indexes",
-          "^IXIC price: 24,186.78 \u2014 FMP indexes",
-          "^GSPC changesPercentage: -1.5% \u2014 FMP indexes",
-          "^GSPC price: 7,297.07 \u2014 FMP indexes",
-          "AMD changesPercentage: -8.0% \u2014 FMP mega_caps",
-          "AMD price: 451.14 \u2014 FMP mega_caps",
-          "AVGO changesPercentage: -7.8% \u2014 FMP mega_caps",
-          "AVGO price: 317.18 \u2014 FMP mega_caps",
-          "MSFT changesPercentage: -3.7% \u2014 FMP mega_caps",
-          "MSFT price: 450.00 \u2014 FMP mega_caps",
-          "SOXL changesPercentage: -19.8% \u2014 FMP actives",
-          "SOXL price: 38.20 \u2014 FMP actives"
+          "LLY price: 1,424.07 \u2014 mega_caps",
+          "LLY change: 33.12 \u2014 mega_caps",
+          "LLY changesPercentage: 2.4% \u2014 mega_caps",
+          "LLY dayLow: 1,397.11 \u2014 mega_caps",
+          "LLY dayHigh: 1,436.99 \u2014 mega_caps",
+          "GOOGL changesPercentage: -2.2% \u2014 mega_caps",
+          "AMZN changesPercentage: -1.6% \u2014 mega_caps",
+          "AAPL changesPercentage: -0.3% \u2014 mega_caps",
+          "ABBV changesPercentage: 1.4% \u2014 mega_caps"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/%5EIXIC",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/%5EIXIC"
+        "source_url": "https://seekingalpha.com/article/4975089-the-1-minute-market-report-december-5-2026",
+        "source_notes": "https://seekingalpha.com/article/4975089-the-1-minute-market-report-december-5-2026"
       },
       {
-        "title": "US session recap \u2014 Dec 5, 2026",
+        "title": "US session recap \u2014 December 5, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The S&P 500 finished down 1.5% at 7,297.07, a 108.91-point drop from the prior close of 7,405.98.\n\nThe Nasdaq Composite was weaker on a percentage basis, down 2.4% at 24,186.78 after falling 586.24 points from 24,773.02.\n\nThe Dow Jones Industrial Average declined 0.8% to 50,760.79.\n\nThe Russell 2000 was nearly flat by comparison, down 0.2% at 2,772.90.\n\nThe VIX rose 17.4% to 21.67, up 3.21 points from 18.46, as equity indexes sold off into the close.\n\nNVIDIA closed down 7.8% at 138.81 with a session low of 136.51; coverage in the injected feed linked AI spending concerns and a delayed quarterly filing to pressure on the name.\n\nAdvanced Micro Devices fell 8.0% to 451.14, and Broadcom fell 7.8% to 317.18, extending the semiconductor weakness alongside Microsoft down 3.7% at 450.00 and Alphabet down 2.2% at 285.39.\n\nOracle was among the steepest megacap percentage decliners, down 9.5% at 97.43, with an intraday low of 96.66 matching the year low in the data.\n\nOn the upside in large caps, AbbVie rose 1.4% to 289.55 and Walmart rose 0.6% to 126.76; Visa and Mastercard were roughly flat, up 0.1% and 0.2% respectively.\n\nBitcoin USD in the cross-asset block was down 2.6% at 44,250.12; the iShares Bitcoin Trust ETF ($IBIT) was down 7.1% at 27.55 among active symbols.\n\nGold futures rose 0.3% to 3,783.30.\n\nOil proxies and crude quotes were lower: United States Oil Fund ($USO) down 1.1% at 138.58 and Brent crude down 1.4% at 91.63.\n\nThe Invesco DB US Dollar Index Bullish Fund ($UUP) was down 0.1% at 30.01.\n\nTreasury yields in the injected snapshot (dated 2026-12-04) showed the 10-year at 5.0% and the 2s10s spread at 0.22 percentage points.\n\nOverseas indexes in the feed were mixed relative to the U.S.: the FTSE 100 rose 0.5% while the Nikkei 225 fell 2.7% and the Hang Seng fell 1.7%.\n\nNews items in the feed also highlighted November labor-market coverage describing job losses and Friday commentary tying jobs data to Fed rate debates; no structured economic print object appeared in the economic calendar array for this payload.",
+        "body": "The Nasdaq Composite took the hardest hit among major U.S. benchmarks, closing down 2.4% at 24,186.78 after a 586.22-point drop from the prior close.\n\nThe S&P 500 fell 1.5% to 7,297.07, shedding 108.91 points, while the Dow Jones Industrial Average slipped 0.8% to 50,760.79.\n\nThe Russell 2000 was comparatively steady, down 0.2% to 2,772.90.\n\nThe CBOE Volatility Index rose 17.4% to 21.67, up from 18.46 at the previous close.\n\nSession commentary cited a November payrolls miss: a loss of 8,000 jobs versus roughly 80,000 expected, feeding growth and Fed-path discussion in headlines that day.\n\nNVIDIA closed down 7.8% at 138.81; Broadcom fell 7.8% to 317.18; Taiwan Semiconductor lost 4.7% to 358.41\u2014the semiconductor complex carried much of the Nasdaq\u2019s weight.\n\nMicrosoft finished down 3.7% at 450.00; Alphabet Class A shares fell 2.2% to 285.39; Netflix dropped 3.0% to 57.98; Salesforce declined 1.4% to 180.23.\n\nEli Lilly bucked the megacap tech slide, rising 2.4% to 1,424.07; AbbVie gained 1.4% to 289.55; Costco added 0.9% to 1,105.04.\n\nThe Direxion Daily Semiconductor Bull 3X ETF ($SOXL) closed down 19.8% at 38.20, amplifying the chip selloff in leveraged form.\n\nAmong most-active names, the iShares Bitcoin Trust ETF ($IBIT) fell 7.1% to 27.55 while spot Bitcoin (BTCUSD) finished up 2.0% at 43,884.23 in the cross-asset feed.\n\nGold futures edged up 0.3% to 3,783.30; Brent crude fell 1.4% to 91.63; the Invesco DB US Dollar Index Bullish Fund ($UUP) slipped 0.1% to 30.01.\n\nOverseas, the Nikkei 225 fell 2.7% to 59,944.73; the Hang Seng lost 1.2% to 22,272.52; the FTSE 100 rose 0.5% to 10,976.26.\n\nTreasury yields in the injected snapshot (dated 2026-12-04) showed the 10-year at 5.0% and the 2s10s spread at 0.22 percentage points.\n\nCoverage also flagged congressional and White House attention to semiconductors as a national-security priority, alongside investor debate over Nvidia, OpenAI, and semiconductor valuations after a volatile week.",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC: 7,297.07, -1.5% \u2014 FMP indexes",
-          "^IXIC: 24,186.78, -2.4% \u2014 FMP indexes",
-          "^DJI: 50,760.79, -0.8% \u2014 FMP indexes",
-          "^RUT: 2,772.90, -0.2% \u2014 FMP indexes",
-          "^VIX: 21.67, +17.4% \u2014 FMP indexes",
-          "NVDA: 138.81, -7.8% \u2014 FMP mega_caps",
-          "AMD: 451.14, -8.0% \u2014 FMP mega_caps",
-          "AVGO: 317.18, -7.8% \u2014 FMP mega_caps",
-          "ORCL: 97.43, -9.5% \u2014 FMP mega_caps",
-          "BTCUSD: 44,250.12, -2.6% \u2014 FMP cross_asset",
-          "GCUSD: 3,783.30, +0.3% \u2014 FMP cross_asset",
-          "treasury year10: 5.01 \u2014 FMP treasury",
-          "treasury spread_2s10s: 0.22 \u2014 FMP treasury"
+          "^IXIC: 24,186.78, -2.4% \u2014 indexes",
+          "^GSPC: 7,297.07, -1.5% \u2014 indexes",
+          "^DJI: 50,760.79, -0.8% \u2014 indexes",
+          "^RUT: 2,772.90, -0.2% \u2014 indexes",
+          "^VIX: 21.67, +17.4% \u2014 indexes",
+          "NVDA: 138.81, -7.8% \u2014 mega_caps / actives",
+          "AVGO: 317.18, -7.8% \u2014 mega_caps",
+          "TSM: 358.41, -4.7% \u2014 mega_caps",
+          "MSFT: 450.00, -3.7% \u2014 mega_caps",
+          "LLY: 1,424.07, +2.4% \u2014 mega_caps",
+          "SOXL: 38.20, -19.8% \u2014 actives",
+          "IBIT: 27.55, -7.1% \u2014 actives",
+          "BTCUSD: 43,884.23, +2.0% \u2014 cross_asset",
+          "GCUSD: 3,783.30, +0.3% \u2014 cross_asset",
+          "BZUSD: 91.63, -1.4% \u2014 cross_asset",
+          "UUP: 30.01, -0.1% \u2014 cross_asset",
+          "^N225: 59,944.73, -2.7% \u2014 overseas",
+          "year10: 5.0% \u2014 treasury",
+          "spread_2s10s: 0.22 \u2014 treasury"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/%5EGSPC",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/%5EGSPC"
+        "source_url": "https://seekingalpha.com/article/4975089-the-1-minute-market-report-december-5-2026",
+        "source_notes": "https://seekingalpha.com/article/4975089-the-1-minute-market-report-december-5-2026"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-05",
-    "generated_at": "2026-12-05T01:00:55-05:00",
-    "draft_path": "drafts/2026-12-05-week-ahead.md",
+    "session_date": "2026-12-06",
+    "generated_at": "2026-12-06T00:49:52-05:00",
+    "draft_path": "drafts/2026-12-06-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Fed decision Dec 9: 4.2% on the wire",
+        "title": "November home resales print Tuesday 3 p.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Tuesday, Dec 9, 7:00 p.m.\nET: Fed interest-rate decision.\n\nConsensus estimate: 4.2% \u2014 prior level 4.0%.\n\nSame window: FOMC statement, updated economic projections, then a press conference at 7:30 p.m.\nET.\n\nThat stack is the formal read on how the committee is weighing inflation vs. labor after the recent data.\n\nWhich piece do you usually read first \u2014 the statement, the dots, or the Q&A?",
+        "body": "Existing home sales (Nov) \u2014 Tuesday, Dec. 9, 3:00 p.m.\nET.\n\nConsensus level: 3.68M units.\n\nPrior month: 3.75M.\n\nMonth-over-month change estimate: +4.0%.\n\nPrior MoM: -5.5%.\n\nThe release tallies closed sales of existing houses and condos \u2014 a read on mortgage rates, inventory, and buyer demand.\n\nWhat do you track first on housing data \u2014 volume or price?",
         "skip_reason": "",
         "supporting_data": [
-          "Fed Interest Rate Decision estimate: 4.2% \u2014 source: FMP economic calendar",
-          "Fed Interest Rate Decision previous: 4.0% \u2014 source: FMP economic calendar",
-          "Event date/time: 2026-12-09 19:00:00 America/New_York \u2014 source: FMP economic calendar",
-          "Press Conference: 2026-12-09 19:30:00 \u2014 source: FMP economic calendar"
+          "Existing Home Sales (Nov) estimate: 3.68M \u2014 [source: FMP economic_calendar]",
+          "Existing Home Sales prior: 3.75M \u2014 [source: FMP economic_calendar]",
+          "Existing Home Sales MoM (Nov) estimate: +4.0% \u2014 [source: FMP economic_calendar]",
+          "Existing Home Sales MoM prior: -5.5% \u2014 [source: FMP economic_calendar]",
+          "Release date/time: 2026-12-09 15:00:00 US \u2014 [source: FMP economic_calendar]"
         ],
         "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
         "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       },
       {
-        "title": "November CPI lands Thursday 8:30 ET",
+        "title": "Three large-cap earnings Monday Dec. 8",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Thursday, Dec 10, 8:30 a.m.\nET: November CPI bundle.\n\nHeadline inflation (year over year): estimate 3.7% \u2014 unchanged from 3.7% prior.\n\nCore inflation (year over year, ex food & energy): estimate 2.9% vs 2.6% prior.\n\nMonth over month: headline estimate 0.0% (prior 0.4%); core estimate 0.2% (prior 0.3%).\n\nSame release slot: CPI index level estimate 336.4 (prior 337.51).\n\nThe print answers whether sticker-price pressure held steady into late fall.\n\nDo you watch headline or core first when the report drops?",
+        "body": "Monday, Dec. 8 \u2014 earnings before the Fed-heavy midweek.\n\n- $SNPS \u2014 EPS estimate $4.12; revenue estimate ~$2.56B\n\n- $AZO \u2014 EPS estimate $35.24; revenue estimate ~$4.94B\n\n- $GME \u2014 EPS estimate $0.30; revenue estimate ~$772M\n\nEach report covers the prior quarter\u2019s profit and sales \u2014 the numbers that set the post-release comparison bar.\n\nWhich of these three do you read for sector tone vs. one-off story?",
         "skip_reason": "",
         "supporting_data": [
-          "Inflation Rate YoY (Nov) estimate: 3.7% \u2014 source: FMP economic calendar",
-          "Inflation Rate YoY (Nov) previous: 3.7% \u2014 source: FMP economic calendar",
-          "Core Inflation Rate YoY (Nov) estimate: 2.9% \u2014 source: FMP economic calendar",
-          "Core Inflation Rate YoY (Nov) previous: 2.6% \u2014 source: FMP economic calendar",
-          "Inflation Rate MoM (Nov) estimate: 0.0% \u2014 source: FMP economic calendar",
-          "Core Inflation Rate MoM (Nov) estimate: 0.2% \u2014 source: FMP economic calendar",
-          "CPI (Nov) estimate: 336.4 \u2014 source: FMP economic calendar"
-        ],
-        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
-      },
-      {
-        "title": "$AVGO earns Tuesday, $COST Thursday",
-        "status": "ready",
-        "kind": "x_idea",
-        "body": "Earnings on deck for Dec 8\u201311:\n\n- $AVGO \u2014 Tuesday Dec 9 \u2014 EPS estimate $3.83 \u2014 revenue estimate ~$34.9B\n- $COST \u2014 Thursday Dec 10 \u2014 EPS estimate $4.89 \u2014 revenue estimate ~$74.7B\n\n$AVGO prints first; $COST follows after the CPI morning.\n\nReports show what companies actually booked vs. those Street estimates \u2014 no numbers until they file.\n\nWhich of the two are you lining up on the calendar?",
-        "skip_reason": "",
-        "supporting_data": [
-          "AVGO date: 2026-12-09 \u2014 source: FMP earnings calendar",
-          "AVGO epsEstimated: 3.83 \u2014 source: FMP earnings calendar",
-          "AVGO revenueEstimated: 34882840000 (~$34.9B) \u2014 source: FMP earnings calendar",
-          "COST date: 2026-12-10 \u2014 source: FMP earnings calendar",
-          "COST epsEstimated: 4.89 \u2014 source: FMP earnings calendar",
-          "COST revenueEstimated: 74734260000 (~$74.7B) \u2014 source: FMP earnings calendar"
+          "$SNPS EPS estimate: $4.12 \u2014 [source: FMP earnings_calendar]",
+          "$SNPS revenue estimate: $2,558,425,000 (~$2.56B) \u2014 [source: FMP earnings_calendar]",
+          "$AZO EPS estimate: $35.24 \u2014 [source: FMP earnings_calendar]",
+          "$AZO revenue estimate: $4,939,021,000 (~$4.94B) \u2014 [source: FMP earnings_calendar]",
+          "$GME EPS estimate: $0.30 (from 0.295) \u2014 [source: FMP earnings_calendar]",
+          "$GME revenue estimate: $771,616,700 (~$772M) \u2014 [source: FMP earnings_calendar]",
+          "Report date: 2026-12-08 \u2014 [source: FMP earnings_calendar]"
         ],
         "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
         "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
+      },
+      {
+        "title": "Jobless claims due Thursday at 8:30 a.m.",
+        "status": "ready",
+        "kind": "x_idea",
+        "body": "Thursday, Dec. 10, 8:30 a.m.\nET \u2014 weekly labor filings.\n\nInitial jobless claims (week of Dec. 5):\n\n- Estimate: 189K\n\n- Prior: 181K\n\n4-week average:\n\n- Estimate: 191K\n\n- Prior: 194K\n\nContinuing claims (Nov. 28):\n\n- Estimate: 1,732K\n\n- Prior: 1,730K\n\nInitial claims count new unemployment benefit applications; continuing claims track people still on benefits \u2014 both resolve in the same print as the November CPI bundle that morning.\n\nDo you pair claims with CPI in one read, or treat labor and inflation separately?",
+        "skip_reason": "",
+        "supporting_data": [
+          "Initial Jobless Claims (Dec/05) estimate: 189K \u2014 [source: FMP economic_calendar]",
+          "Initial Jobless Claims prior: 181K \u2014 [source: FMP economic_calendar]",
+          "Jobless Claims 4-Week Average estimate: 191K \u2014 [source: FMP economic_calendar]",
+          "Jobless Claims 4-Week Average prior: 194K \u2014 [source: FMP economic_calendar]",
+          "Continuing Jobless Claims (Nov/28) estimate: 1,732K \u2014 [source: FMP economic_calendar]",
+          "Continuing Jobless Claims prior: 1,730K \u2014 [source: FMP economic_calendar]",
+          "Release date/time: 2026-12-10 13:30:00 US \u2014 [source: FMP economic_calendar]"
+        ],
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       }
     ]
   }

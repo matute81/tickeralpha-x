@@ -1,207 +1,202 @@
 {
-  "updated_at": "2026-12-08T04:50:07-05:00",
+  "updated_at": "2026-12-09T04:41:03-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-08",
-    "generated_at": "2026-12-08T04:49:23-05:00",
-    "draft_path": "drafts/2026-12-08-am.md",
+    "session_date": "2026-12-09",
+    "generated_at": "2026-12-09T04:39:30-05:00",
+    "draft_path": "drafts/2026-12-09-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "Fed rate call set for Dec. 9",
+        "title": "Trump emailed Fed board on rates",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The U.S. rate decision is on the calendar for Dec. 9 at 7:00 p.m.\nET.\n\nThe estimate on the wire for the Fed funds target is 4.2%.\n\nThe prior reading in the calendar is 4%.\n\nThe same window includes the FOMC statement, economic projections, and a press conference at 7:30 p.m.\nET.\n\nExisting home sales for November are also due tomorrow at 3:00 p.m., with a month-over-month estimate of 4% after a prior print of -5.5%.\n\nWhat part of tomorrow\u2019s Fed bundle do you plan to read first \u2014 the statement, the dots, or the press conference?",
+        "body": "President Trump reportedly emailed Federal Reserve board members to press his views on interest rates, according to overnight reporting.\n\nThe Fed rate announcement, statement, projections, and press conference are on the calendar for later today.\n\nThe decision carries a 4.2% estimate on the wire, versus 4% at the last setting.\n\nAhead of that, the policy-sensitive 10-year Treasury yield sat at 5.0% on the latest daily snapshot.\n\n$^GSPC closed up 0.5% at 7,257.08 in the prior session.\n\n$^VIX rose 4.7% to 22.85 on that same close.\n\nHow much does direct White House contact with Fed governors change how you read today\u2019s policy day?",
         "skip_reason": "",
         "supporting_data": [
-          "Fed Interest Rate Decision estimate: 4.2% \u2014 [source: FMP economic_calendar]",
-          "Fed Interest Rate Decision previous: 4% \u2014 [source: FMP economic_calendar]",
-          "Existing Home Sales MoM (Nov) estimate: 4% \u2014 [source: FMP economic_calendar]",
-          "Existing Home Sales MoM (Nov) previous: -5.5% \u2014 [source: FMP economic_calendar]"
+          "Fed Interest Rate Decision estimate: 4.2% \u2014 economic_calendar (FMP)",
+          "Fed Interest Rate Decision previous: 4% \u2014 economic_calendar (FMP)",
+          "10-year Treasury yield: 5.0% \u2014 treasury.year10 (FMP)",
+          "S&P 500 change: +0.5% \u2014 indexes.^GSPC.changesPercentage (FMP)",
+          "S&P 500 close: 7,257.08 \u2014 indexes.^GSPC.price (FMP)",
+          "VIX change: +4.7% \u2014 indexes.^VIX.changesPercentage (FMP)",
+          "VIX level: 22.85 \u2014 indexes.^VIX.price (FMP)"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-        "source_notes": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+        "source_url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab",
+        "source_notes": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab"
       },
       {
-        "title": "China imports up 41.8% in November",
+        "title": "November home resales at 3:00 p.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "China\u2019s November import tally rose 41.8% from a year earlier.\n\nThat is the sharpest import growth since May 2021, per the trade report coverage.\n\nExports increased 30.2% year over year.\n\nThe export pace came in below the 30.5% growth figure markets had been looking for.\n\nImports outpaced exports for a second straight month in that framing.\n\nHang Seng finished up 0.9% at 22,552.78 in the regional session snapshot in the data set.\n\nHow much of your macro read this week hinges on Chinese demand vs. U.S. Fed news?",
+        "body": "U.S. existing home sales for November print today at 3:00 p.m.\nET.\n\nThe consensus looks for 3.65 million units sold at an annual rate.\n\nOctober\u2019s pace was 3.75 million.\n\nMonth-over-month change is estimated at +4.0%.\n\nThe prior month was \u22125.5%.\n\nThe release measures closed deals on previously owned homes \u2014 a read on mortgage rates, inventory, and household mobility, not new construction alone.\n\nWhat monthly swing in this report would surprise you most?",
         "skip_reason": "",
         "supporting_data": [
-          "China November imports (YoY): 41.8% \u2014 [source: CNBC news feed, FMP news]",
-          "China November exports (YoY): 30.2% \u2014 [source: CNBC news feed, FMP news]",
-          "China export forecast cited in coverage: 30.5% \u2014 [source: CNBC news feed, FMP news]",
-          "Hang Seng (^HSI): 22,552.78, +0.9% \u2014 [source: FMP overseas indexes]"
+          "Existing Home Sales (Nov) estimate: 3.65 M \u2014 economic_calendar (FMP)",
+          "Existing Home Sales (Nov) previous: 3.75 M \u2014 economic_calendar (FMP)",
+          "Existing Home Sales MoM (Nov) estimate: 4.0% \u2014 economic_calendar (FMP)",
+          "Existing Home Sales MoM (Nov) previous: \u22125.5% \u2014 economic_calendar (FMP)",
+          "Release time: 2026-12-09 15:00:00 \u2014 economic_calendar (FMP)"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-        "source_notes": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
+        "source_url": "https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/",
+        "source_notes": "https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/"
       },
       {
-        "title": "10-year Treasury at 5.0%",
+        "title": "Jobless claims est. 191K Thursday",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The 10-year Treasury yield was 5.0% on the Dec. 7 dated curve in the data.\n\nThe 2-year was 4.8%.\n\nThe 2s\u201310s spread was 0.22 percentage point.\n\nCoverage on the day described Treasury yields as little changed ahead of the Fed\u2019s December meeting.\n\nThe S&P 500 closed down 1.0% at 7,222.54 in the prior U.S. session in the same data snapshot.\n\nThe Nasdaq Composite closed down 1.5% at 23,826.03.\n\nWhere are you tracking the long end this week \u2014 the 10-year print or the Fed\u2019s projections?",
+        "body": "Thursday at 8:30 a.m.\nET, the Labor Department posts initial jobless claims for the week ended December 5.\n\nThe estimate on the wire is 191,000 claims.\n\nThe prior week printed at 181,000.\n\nThe four-week average is estimated at 191,000 versus 194,000 previously.\n\nContinuing claims for the week of November 28 carry a 1,720,000 estimate against 1,730,000 last time.\n\nThose filings run in the same release window as November consumer inflation figures \u2014 the report that tracks the basket of prices households pay for goods and services.\n\nContinuing claims stretch the labor-market picture beyond the first week after a layoff.\n\nWhich number do you watch first when claims and inflation land together?",
         "skip_reason": "",
         "supporting_data": [
-          "10-year Treasury (year10): 5.0% \u2014 [source: FMP treasury, date 2026-12-07]",
-          "2-year Treasury (year2): 4.8% \u2014 [source: FMP treasury, date 2026-12-07]",
-          "2s10s spread (spread_2s10s): 0.22 \u2014 [source: FMP treasury, date 2026-12-07]",
-          "S&P 500 (^GSPC): 7,222.54, -1.0% \u2014 [source: FMP indexes]",
-          "Nasdaq Composite (^IXIC): 23,826.03, -1.5% \u2014 [source: FMP indexes]"
+          "Initial Jobless Claims (Dec/05) estimate: 191 K \u2014 economic_calendar (FMP)",
+          "Initial Jobless Claims (Dec/05) previous: 181 K \u2014 economic_calendar (FMP)",
+          "Jobless Claims 4-Week Average estimate: 191 K \u2014 economic_calendar (FMP)",
+          "Jobless Claims 4-Week Average previous: 194 K \u2014 economic_calendar (FMP)",
+          "Continuing Jobless Claims (Nov/28) estimate: 1,720 K \u2014 economic_calendar (FMP)",
+          "Continuing Jobless Claims (Nov/28) previous: 1,730 K \u2014 economic_calendar (FMP)",
+          "Release date/time: 2026-12-10 13:30:00 \u2014 economic_calendar (FMP)"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
-        "source_notes": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
+        "source_url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0",
+        "source_notes": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-08",
-    "generated_at": "2026-12-08T04:49:48-05:00",
-    "draft_path": "drafts/2026-12-08.md",
+    "session_date": "2026-12-09",
+    "generated_at": "2026-12-09T04:40:28-05:00",
+    "draft_path": "drafts/2026-12-09.md",
     "errors": [],
     "slots": [
       {
-        "title": "Tesla down 10.4% in one session",
+        "title": "Microsoft closes up 4.0% in one session",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$TSLA fell 10.4% to 368.12.\n\nThe session low was 357.69; prior close was 410.65.\n\nVolume was about 73.1 million shares.\n\nThe Nasdaq Composite closed down 1.5% on the same day.\n\nWhich large-cap move caught your attention at the close?",
+        "body": "$MSFT closed up 4.0% at 476.88, up 18.31 points from the prior close of 458.57.\n\nThe stock traded between 460.69 and 477.83 on the day.\n\nThe Nasdaq Composite finished up 0.8% at 24,026.10.\n\nThe S&P 500 rose 0.5% to 7,257.08.\n\nWhat stood out to you in large-cap tech on this close?",
         "skip_reason": "",
         "supporting_data": [
-          "TSLA change: -10.4% \u2014 mega_caps, session 2026-12-08",
-          "TSLA price: 368.12 \u2014 mega_caps",
-          "TSLA prior close: 410.65 \u2014 mega_caps",
-          "TSLA day low: 357.69 \u2014 mega_caps",
-          "TSLA volume: 73,140,997 \u2014 mega_caps",
-          "^IXIC: -1.5% to 23,826.03 \u2014 indexes"
+          "MSFT change: +4.0% \u2014 FMP quote / mega_caps",
+          "MSFT price: 476.88 \u2014 FMP quote / mega_caps",
+          "MSFT prior close: 458.57 \u2014 FMP quote / mega_caps",
+          "^IXIC: +0.8% at 24,026.10 \u2014 FMP indexes",
+          "^GSPC: +0.5% at 7,257.08 \u2014 FMP indexes"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/TSLA",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/TSLA"
+        "source_url": "https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/",
+        "source_notes": "https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/"
       },
       {
-        "title": "Nvidia and AMD both down about 5%",
+        "title": "Industrials up 3.1% led Nasdaq sectors",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Semiconductor-linked names led a softer tech tape.\n\n- $NVDA -5.7% to 130.87\n- $AMD -5.0% to 428.69\n- $SOXL -12.7% to 33.36\n\n$NVDA traded about 327.4 million shares.\n\nThe Nasdaq technology sector average change was flat (0.0%) while the broad Nasdaq was -1.5%.\n\n$ORCL, another large software name, was -2.8% to 94.77; its session low matched its 52-week low at 92.28.\n\nWere you tracking chips or the broader index at the close?",
+        "body": "Industrials led the Nasdaq sector averages with +3.1% for the session.\n\nConsumer Cyclical was next at +1.3%.\n\nTechnology averaged +0.8%.\n\nAt the other end:\n\n- Real Estate -1.5%\n- Utilities -1.2%\n- Basic Materials -1.0%\n\nThe Russell 2000 closed down 0.3% at 2,716.49 while the S&P 500 still rose 0.5%.\n\nDoes sector dispersion like this change how you read a green headline index day?",
         "skip_reason": "",
         "supporting_data": [
-          "NVDA: -5.7%, 130.87, volume 327,375,715 \u2014 mega_caps",
-          "AMD: -5.0%, 428.69 \u2014 mega_caps",
-          "SOXL: -12.7%, 33.36 \u2014 actives",
-          "ORCL: -2.8%, 94.77, yearLow 92.28, dayLow 92.28 \u2014 mega_caps",
-          "Technology sector averageChange: 0.0% \u2014 sectors",
-          "^IXIC: -1.5% \u2014 indexes"
+          "Industrials averageChange: +3.1% \u2014 FMP sectors (2026-12-09, NASDAQ)",
+          "Consumer Cyclical: +1.3% \u2014 FMP sectors",
+          "Technology: +0.8% \u2014 FMP sectors",
+          "Real Estate: -1.5% \u2014 FMP sectors",
+          "Utilities: -1.2% \u2014 FMP sectors",
+          "Basic Materials: -1.0% \u2014 FMP sectors",
+          "^RUT: -0.3% at 2,716.49 \u2014 FMP indexes",
+          "^GSPC: +0.5% at 7,257.08 \u2014 FMP indexes"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/NVDA",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/NVDA"
+        "source_url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0",
+        "source_notes": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0"
       },
       {
-        "title": "AutoZone up 2.9% at a 52-week high",
+        "title": "Campbell Soup down 4.0% into earnings",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$AZO gained 2.9% to 3,237.06.\n\nThe stock\u2019s high for the day was 3,237.06, matching its 52-week high in the quote data.\n\nPrior close was 3,145.99.\n\nThe calendar listed AutoZone for December 8 with an EPS estimate of 35.14 and revenue estimate of about $4.94 billion.\n\nThe S&P 500 finished -1.0% while this name moved the other way.\n\nWhat stood out to you among Monday\u2019s earnings-related movers?",
+        "body": "$CPB closed down 4.0% at 22.81.\n\nThe session low was 22.66; the prior close was 23.77.\n\nCampbell is on the Dec. 9 earnings calendar with an EPS estimate of 0.42 and revenue estimate of about $2.56B in the feed.\n\nOther names on that calendar that also traded Dec. 9:\n\n- $ADBE +2.6% to 220.58\n- $ORCL +2.5% to 97.20\n- $CHWY +0.8% to 20.57\n- $AVGO +0.6% to 312.04\n\nWere you tracking any of these prints after the bell?",
         "skip_reason": "",
         "supporting_data": [
-          "AZO: +2.9%, 3,237.06 \u2014 mega_caps",
-          "AZO dayHigh / yearHigh: 3,237.06 \u2014 mega_caps",
-          "AZO previousClose: 3,145.99 \u2014 mega_caps",
-          "EPS estimate: 35.14 \u2014 earnings_calendar",
-          "Revenue estimate: 4,937,354,000 \u2014 earnings_calendar",
-          "^GSPC: -1.0% to 7,222.54 \u2014 indexes"
+          "CPB: -4.0% at 22.81 \u2014 FMP mega_caps",
+          "CPB previousClose: 23.77 \u2014 FMP mega_caps",
+          "CPB epsEstimated: 0.42 \u2014 FMP earnings_calendar",
+          "CPB revenueEstimated: 2,562,477,000 \u2014 FMP earnings_calendar",
+          "ADBE: +2.6% at 220.58 \u2014 FMP mega_caps",
+          "ORCL: +2.5% at 97.20 \u2014 FMP mega_caps",
+          "CHWY: +0.8% at 20.57 \u2014 FMP mega_caps",
+          "AVGO: +0.6% at 312.04 \u2014 FMP mega_caps"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/AZO",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/AZO"
+        "source_url": "https://www.bloomberg.com/",
+        "source_notes": "https://www.bloomberg.com/"
       },
       {
-        "title": "US session recap \u2014 December 8, 2026",
+        "title": "Industrials up 3.1% led Nasdaq sectors",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The S&P 500 closed at 7,222.54, down 1.0% (-74.53 points), with an intraday range between 7,200.67 and 7,265.63.\n\nThe Nasdaq Composite fell 1.5% to 23,826.03; the Dow Jones Industrial Average was off 0.7% at 50,420.61.\n\nSmall caps lagged: the Russell 2000 was down 1.7% to 2,725.26.\n\nThe VIX settled at 21.98, down 5.5% from the prior close of 23.26, despite the equity decline.\n\n$TSLA was the standout megacap move, -10.4% to 368.12 from a 410.65 prior close, on volume near 73.1 million shares.\n\nChip and AI-linked names weakened:\n- $NVDA -5.7% to 130.87\n- $AMD -5.0% to 428.69\n- $SOXL -12.7% to 33.36\n\n$ORCL closed -2.8% at 94.77; the day\u2019s low touched 92.28, the 52-week low in the data.\n\nAmong gainers in large liquid names, $AZO rose 2.9% to 3,237.06 at a session high that matched its 52-week high; $AAPL was +1.0% to 349.46 and $NFLX +1.7% to 58.98.\n\nSector averages on Nasdaq showed industrials weakest (-2.0%) and consumer defensive down (-1.7%), while communication services averaged +0.5% and healthcare +0.2%.\n\nEnergy names softened with the energy sector average -1.2%; $USO (oil fund proxy in the tape) was -2.2% to 135.47 while Brent crude futures were +0.2% to 90.04.\n\nGold futures rose 0.5% to 3,802.90; Bitcoin was +0.6% to 47,685.90.\n\nThe dollar proxy $UUP was -0.3% to 29.93; EUR/USD was -0.2% at 1.08.\n\nTreasury yields in the snapshot (dated 2026-12-07) showed the 10-year at 5.0% and the 2s10s spread at 0.22 percentage points.\n\nThe calendar carried low-impact US releases Monday, including NFIB Business Optimism for November (estimate 98.5, prior 97.8) and Q3 nonfarm productivity (estimate 4.5%, prior 2.1%); the injected feed does not include those actuals.\n\nEarnings were scheduled for multiple names including $SNPS, $AZO, $GME, $SAIL, and $AVAV; $SAIL closed -10.3% to 23.57 and $GME +2.0% to 25.70, with estimates on file but no reported EPS in this dataset.\n\nOverseas, the Nikkei 225 was +0.7% to 60,012.33 and the Hang Seng +0.9% to 22,552.78 ahead of the US cash session.",
+        "body": "Industrials led Nasdaq sector averages at +3.1% for the session.\n\nConsumer Cyclical followed at +1.3%.\n\nTechnology averaged +0.8%.\n\nWeaker groups on the same screen:\n\n- Real Estate -1.5%\n- Utilities -1.2%\n- Basic Materials -1.0%\n\nThe Russell 2000 slipped 0.3% to 2,716.49 while the S&P 500 still closed up 0.5% at 7,257.08.\n\nDoes sector dispersion like this change how you read a green headline index day?",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC: 7,222.54, -1.0% \u2014 indexes",
-          "^IXIC: 23,826.03, -1.5% \u2014 indexes",
-          "^DJI: 50,420.61, -0.7% \u2014 indexes",
-          "^RUT: 2,725.26, -1.7% \u2014 indexes",
-          "^VIX: 21.98, -5.5% \u2014 indexes",
-          "TSLA, NVDA, AMD, SOXL, ORCL, AZO, AAPL, NFLX \u2014 mega_caps / actives",
-          "Sectors: Industrials -2.0%, Communication Services +0.5% \u2014 sectors",
-          "USO: -2.2%, Brent: +0.2% \u2014 cross_asset",
-          "Gold: +0.5%, BTC: +0.6% \u2014 cross_asset",
-          "UUP: -0.3% \u2014 cross_asset",
-          "Treasury year10: 5.0%, spread_2s10s: 0.22 \u2014 treasury",
-          "Economic calendar events \u2014 economic_calendar",
-          "SAIL: -10.3%, GME: +2.0% \u2014 mega_caps",
-          "^N225, ^HSI \u2014 overseas"
+          "Industrials averageChange: +3.1% \u2014 FMP sectors (2026-12-09, NASDAQ)",
+          "Consumer Cyclical averageChange: +1.3% \u2014 FMP sectors",
+          "Technology averageChange: +0.8% \u2014 FMP sectors",
+          "Real Estate averageChange: -1.5% \u2014 FMP sectors",
+          "Utilities averageChange: -1.2% \u2014 FMP sectors",
+          "Basic Materials averageChange: -1.0% \u2014 FMP sectors",
+          "^RUT: -0.3% at 2,716.49 \u2014 FMP indexes",
+          "^GSPC: +0.5% at 7,257.08 \u2014 FMP indexes"
         ],
-        "source_url": "https://seekingalpha.com/article/4975686-cumberland-monday-memo",
-        "source_notes": "https://seekingalpha.com/article/4975686-cumberland-monday-memo"
+        "source_url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0",
+        "source_notes": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-08",
-    "generated_at": "2026-12-08T04:50:07-05:00",
-    "draft_path": "drafts/2026-12-08-week-ahead.md",
+    "session_date": "2026-12-09",
+    "generated_at": "2026-12-09T04:41:03-05:00",
+    "draft_path": "drafts/2026-12-09-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Fed decision Dec. 9 with 4.2% on the wire",
+        "title": "Ciena reports Thursday, EPS $2.08 on wire",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Fed day lands Wednesday, Dec. 9.\n\nThe rate decision is scheduled for 7:00 p.m.\nET, with the midpoint estimate at 4.2% \u2014 prior setting was 4%.\n\nThe FOMC statement and quarterly economic projections release at the same time.\n\nThe chair\u2019s press conference follows at 7:30 p.m.\nET.\n\nThat block sets the official rate path and how the committee sees growth and inflation into next year.\n\n#FOMC #Markets\n\nWhat do you usually watch first \u2014 the statement, the dots, or the press conference?",
+        "body": "$COST\u2019s mega-cap peer week isn\u2019t the only name on the calendar.\n\n$CIEN \u2014 Ciena Corporation \u2014 reports **Thursday, December 10**.\n\nWall Street models: **EPS estimate $2.08**.\n\nRevenue estimate: **about $17.58 billion**.\n\nThe print is the quarterly read on optical networking and telecom infrastructure demand.\n\nWhen does earnings season matter most to you \u2014 day of the report or the guide?",
         "skip_reason": "",
         "supporting_data": [
-          "Fed Interest Rate Decision estimate: 4.2% \u2014 source: FMP economic_calendar",
-          "Fed Interest Rate Decision previous: 4% \u2014 source: FMP economic_calendar",
-          "Fed Interest Rate Decision date: 2026-12-09 19:00:00 \u2014 source: FMP economic_calendar",
-          "Press Conference date: 2026-12-09 19:30:00 \u2014 source: FMP economic_calendar"
+          "EPS estimate: 2.08 \u2014 [source: FMP earning_calendar]",
+          "Revenue estimate: 17,581,030,000 USD (~$17.58B) \u2014 [source: FMP earning_calendar]",
+          "Report date: 2026-12-10 \u2014 [source: FMP earning_calendar]",
+          "Market cap: $374.01B \u2192 data says 37400580384, that's ~$37.4B not 374B. 37400580384 = 37.4 billion.\nRound $37.40B if mentioned - I won't mention market cap unless in body.\nI didn't."
         ],
-        "source_url": "https://financialmodelingprep.com/stable/economic-calendar",
-        "source_notes": "https://financialmodelingprep.com/stable/economic-calendar"
+        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
       },
       {
-        "title": "November CPI prints Dec. 10 with 3.7% YoY est.",
+        "title": "Ciena reports Thursday, EPS $2.08 on wire",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Thursday, Dec. 10, brings November U.S. inflation data \u2014 the Consumer Price Index (CPI), which tracks what households pay for a broad basket of goods and services.\n\nHeadline inflation year over year: estimate 3.7%, unchanged from the prior 3.7% reading.\n\nCore inflation year over year (excluding food and energy): estimate 2.9%, prior 2.6%.\n\nMonth over month, headline CPI is estimated at -0.1%, prior 0.4%.\n\nCore month over month is estimated at 0.2%, prior 0.3%.\n\nThe CPI index level (Nov) carries an estimate of 335.96, prior 337.51.\n\nCore CPI index: estimate 340.6, prior 339.9.\n\nSame release window also includes initial and continuing jobless claims for early December.\n\n#CPI #Economy\n\nWhich line do you treat as the headline \u2014 core YoY or the all-items MoM print?",
+        "body": "$CIEN reports **Thursday, December 10**.\n\nAnalyst EPS estimate: **$2.08**.\n\nRevenue estimate: **about $1.76 billion**.\n\nThe release is the quarterly check on optical networking and carrier spending.\n\nWhat do you usually look at first on a networking name \u2014 revenue, margins, or backlog commentary?",
         "skip_reason": "",
         "supporting_data": [
-          "Inflation Rate YoY (Nov) estimate: 3.7% \u2014 source: FMP economic_calendar",
-          "Inflation Rate YoY (Nov) previous: 3.7% \u2014 source: FMP economic_calendar",
-          "Core Inflation Rate YoY (Nov) estimate: 2.9% \u2014 source: FMP economic_calendar",
-          "Core Inflation Rate YoY (Nov) previous: 2.6% \u2014 source: FMP economic_calendar",
-          "Inflation Rate MoM (Nov) estimate: -0.1% \u2014 source: FMP economic_calendar",
-          "Inflation Rate MoM (Nov) previous: 0.4% \u2014 source: FMP economic_calendar",
-          "Core Inflation Rate MoM (Nov) estimate: 0.2% \u2014 source: FMP economic_calendar",
-          "Core Inflation Rate MoM (Nov) previous: 0.3% \u2014 source: FMP economic_calendar",
-          "CPI (Nov) estimate: 335.96 \u2014 source: FMP economic_calendar",
-          "CPI (Nov) previous: 337.51 \u2014 source: FMP economic_calendar",
-          "Core CPI (Nov) estimate: 340.6 \u2014 source: FMP economic_calendar",
-          "Core CPI (Nov) previous: 339.9 \u2014 source: FMP economic_calendar",
-          "Release date: 2026-12-10 13:30:00 \u2014 source: FMP economic_calendar"
+          "EPS estimate: 2.08 \u2014 [source: FMP earning_calendar]",
+          "Revenue estimate: 1,758,103,000 USD (~$1.76B) \u2014 [source: FMP earning_calendar]",
+          "Report date: 2026-12-10 \u2014 [source: FMP earning_calendar]",
+          "Company: Ciena Corporation \u2014 [source: FMP earning_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/stable/economic-calendar",
-        "source_notes": "https://financialmodelingprep.com/stable/economic-calendar"
+        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
       },
       {
-        "title": "$AVGO reports Dec. 9, EPS est. $3.83",
+        "title": "Thursday 8:30: jobless claims near 191K",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$AVGO (Broadcom Inc.) reports earnings Tuesday, Dec. 9.\n\nEPS estimate: $3.83.\n\nRevenue estimate: $34.89 billion.\n\nThe print covers semiconductor and infrastructure software demand \u2014 the figures update what the market was already pricing in for AI and networking-related revenue.\n\nSame week, $COST (Costco) is scheduled for Thursday, Dec. 10 \u2014 EPS estimate $4.89, revenue estimate $74.73 billion.\n\n$COST\u2019s report is a read on membership warehouses and consumer bulk spending into the holiday stretch.\n\n#earnings\n\nDo you pair mega-cap chip earnings with big-box retail in the same week, or track them separately?",
+        "body": "Thursday, December 10, 8:30 a.m.\nET** \u2014 U.S. jobless claims.\n\nInitial jobless claims (new filings last week):\n\nEstimate: **191K**\n\nPrior week: **181K**\n\n4-week average:\n\nEstimate: **191K**\n\nPrior: **194K**\n\nContinuing claims (people still on benefits):\n\nEstimate: **1,720K**\n\nPrior: **1,730K**\n\nThe figures track how fast layoffs are showing up in the labor market, separate from the monthly jobs report.\n\nDo you treat weekly claims as noise or as an early labor signal?",
         "skip_reason": "",
         "supporting_data": [
-          "AVGO earnings date: 2026-12-09 \u2014 source: FMP earnings_calendar",
-          "AVGO epsEstimated: 3.83 \u2014 source: FMP earnings_calendar",
-          "AVGO revenueEstimated: 34889470000 ($34.89B) \u2014 source: FMP earnings_calendar",
-          "COST earnings date: 2026-12-10 \u2014 source: FMP earnings_calendar",
-          "COST epsEstimated: 4.89 \u2014 source: FMP earnings_calendar",
-          "COST revenueEstimated: 74734260000 ($74.73B) \u2014 source: FMP earnings_calendar"
+          "Initial jobless claims estimate: 191K \u2014 [source: FMP economic_calendar]",
+          "Initial jobless claims previous: 181K \u2014 [source: FMP economic_calendar]",
+          "4-week average estimate: 191K \u2014 [source: FMP economic_calendar]",
+          "4-week average previous: 194K \u2014 [source: FMP economic_calendar]",
+          "Continuing claims estimate: 1,720K \u2014 [source: FMP economic_calendar]",
+          "Continuing claims previous: 1,730K \u2014 [source: FMP economic_calendar]",
+          "Release time: 2026-12-10 13:30:00 ET \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/stable/earnings-calendar",
-        "source_notes": "https://financialmodelingprep.com/stable/earnings-calendar"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       }
     ]
   }

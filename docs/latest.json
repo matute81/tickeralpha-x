@@ -1,200 +1,195 @@
 {
-  "updated_at": "2026-12-14T07:28:54-05:00",
+  "updated_at": "2026-12-15T13:20:56-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-14",
-    "generated_at": "2026-12-14T07:27:34-05:00",
-    "draft_path": "drafts/2026-12-14-am.md",
+    "session_date": "2026-12-15",
+    "generated_at": "2026-12-15T13:19:44-05:00",
+    "draft_path": "drafts/2026-12-15-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "White House panel on Fed\u2019s Cook Monday",
+        "title": "November wholesale inflation eased on the month",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Kevin Hassett, on the White House panel reviewing Fed governors, told Lisa Cook\u2019s lawyers the Justice Department is not running an active criminal investigation into her.\n\nThat hearing is set for Monday.\n\nIt lands in a week when markets are also watching central-bank decisions abroad and U.S. wholesale inflation data on the calendar.\n\nWhat do you want to see from that Fed governance process first\u2014clarity on the probe, or the outcome of the hearing?",
+        "body": "November U.S. producer price inflation (PPI measures what businesses pay suppliers, often before consumer prices move) printed Monday at 8:30 a.m.\nET.\n\nHeadline PPI month-over-month: -0.1% vs -0.2% expected (prior +0.1%).\n\nHeadline PPI year-over-year: 5.7% vs 5.9% expected (prior 6.3%).\n\nCore PPI month-over-month (ex food and energy): +0.4% vs +0.2% expected.\n\nCore PPI year-over-year: 4.9% vs 5.1% expected.\n\nThe mixed read: softer headline monthly and yearly wholesale inflation, with core monthly pressure still above the forecast.\n\nWhat part of the PPI breakdown do you watch first \u2014 headline, core, or trade-services?",
         "skip_reason": "",
         "supporting_data": [
-          "Hearing timing: Monday \u2014 [source: FMP news feed / StockAnalysis headline, 2026-12-14]",
-          "DOJ status: no active criminal investigation cited \u2014 [source: https://stockanalysis.com/news/hassett-no-doj-case-against-fed-cook/]"
+          "PPI MoM (Nov) actual: -0.1% \u2014 source: FMP economic_calendar",
+          "PPI MoM estimate: -0.2% \u2014 source: FMP economic_calendar",
+          "PPI YoY actual: 5.7% \u2014 source: FMP economic_calendar",
+          "PPI YoY estimate: 5.9% \u2014 source: FMP economic_calendar",
+          "Core PPI MoM actual: 0.4% \u2014 source: FMP economic_calendar",
+          "Core PPI MoM estimate: 0.2% \u2014 source: FMP economic_calendar",
+          "Core PPI YoY actual: 4.9% \u2014 source: FMP economic_calendar",
+          "Core PPI YoY estimate: 5.1% \u2014 source: FMP economic_calendar"
         ],
-        "source_url": "https://stockanalysis.com/news/hassett-no-doj-case-against-fed-cook/",
-        "source_notes": "https://stockanalysis.com/news/hassett-no-doj-case-against-fed-cook/"
+        "source_url": "https://tickeralpha.ai",
+        "source_notes": "https://tickeralpha.ai"
       },
       {
-        "title": "Nov wholesale prices print Tuesday 1:30 p.m.",
+        "title": "NY factory survey jumped to 15.9 in December",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Tuesday at 1:30 p.m.\nET: November Producer Price Index data\u2014the measure of wholesale inflation at the factory gate.\n\nStreet estimates in the calendar:\n\n- PPI month-over-month (Nov): -0.2% (prior: +0.3%)\n- PPI year-over-year (Nov): 6.5% (prior: 6.5%)\n- Core PPI month-over-month (Nov): +0.2% (prior: +0.3%)\n- NY Empire State Manufacturing (Dec): 9.5 (prior: 7.8)\n\nThat factory survey carries a high-impact tag in the release slate.\n\nU.S. stock futures were pointed higher into the week with central-bank decisions and inflation prints on the schedule.\n\nWhich number are you watching first\u2014headline PPI or the Empire State read?",
+        "body": "The NY Empire State Manufacturing Index is a monthly survey of factories in New York State \u2014 readings above zero mean more firms report improving conditions than worsening.\n\nDecember print: 15.9\n\nEconomist consensus: 9.5\n\nNovember prior: 7.8\n\nThat is the highest level in this release set since the prior month\u2019s 7.8, with the gap vs expectations at +6.4 points on the headline number.\n\nThe report landed the same morning as November wholesale inflation (PPI) data at 8:30 a.m.\nET.\n\nDo you treat regional Fed surveys as a useful lead for national manufacturing data?",
         "skip_reason": "",
         "supporting_data": [
-          "PPI MoM (Nov) estimate: -0.2% \u2014 [source: FMP economic_calendar]",
-          "PPI MoM (Nov) previous: 0.3% \u2014 [source: FMP economic_calendar]",
-          "PPI YoY (Nov) estimate: 6.5% \u2014 [source: FMP economic_calendar]",
-          "Core PPI MoM (Nov) estimate: 0.2% \u2014 [source: FMP economic_calendar]",
-          "Core PPI MoM (Nov) previous: 0.3% \u2014 [source: FMP economic_calendar]",
-          "NY Empire State Manufacturing (Dec) estimate: 9.5 \u2014 [source: FMP economic_calendar]",
-          "NY Empire State Manufacturing (Dec) previous: 7.8 \u2014 [source: FMP economic_calendar]",
-          "Release time: 2026-12-15 13:30:00 US \u2014 [source: FMP economic_calendar]"
+          "NY Empire State Manufacturing Index (Dec) actual: 15.9 \u2014 source: FMP economic_calendar",
+          "NY Empire State estimate: 9.5 \u2014 source: FMP economic_calendar",
+          "NY Empire State previous: 7.8 \u2014 source: FMP economic_calendar"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38",
-        "source_notes": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38"
+        "source_url": "https://tickeralpha.ai",
+        "source_notes": "https://tickeralpha.ai"
       },
       {
-        "title": "Japan business mood at 35-year high",
+        "title": "Trump flagged AI guardrails talk with Xi at G20",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Japan\u2019s business-sentiment gauge hit a 35-year high\u2014the strongest reading since 1991.\n\nThat print lands the same week markets are pricing action from three major central banks: the ECB, the Bank of England, and the Bank of Japan.\n\nIn the prior U.S. close, the Nasdaq Composite finished up 1.1% at 23,587.96 while the Dow Jones Industrial Average slipped 0.3% to 48,993.88.\n\nAsia\u2019s Nikkei 225 was up 1.9% at 58,683.56 in the latest overseas snapshot in the data feed.\n\nDoes a 1991-era high in Japan\u2019s business survey change how you read the BOJ meeting this week\u2014or is it one line in a packed central-bank week?",
+        "body": "The U.S. economic calendar also lists a G20 Meeting on December 15 with high impact tagging in the release feed.\n\nPresident Trump said the U.S. would talk with China and other countries about guardrails or potential guardrails on AI.\n\nThe comments came during a G20 summit session in Florida, with Chinese President Xi Jinping present.\n\nSeparately, Reuters reported Mexico left the G20 without a new U.S. trade deal, with tariffs still weighing on manufacturers \u2014 another trade-policy headline from the same summit window.\n\nWhich G20 thread matters more for your macro read \u2014 tech rules, or North American trade?\n\n#G20",
         "skip_reason": "",
         "supporting_data": [
-          "Nasdaq Composite (^IXIC) change: +1.1% \u2014 [source: FMP indexes]",
-          "Nasdaq Composite (^IXIC) price: 23,587.96 \u2014 [source: FMP indexes]",
-          "Dow Jones (^DJI) change: -0.3% \u2014 [source: FMP indexes]",
-          "Dow Jones (^DJI) price: 48,993.88 \u2014 [source: FMP indexes]",
-          "Nikkei 225 (^N225) change: +1.9% \u2014 [source: FMP overseas]",
-          "Nikkei 225 (^N225) price: 58,683.56 \u2014 [source: FMP overseas]",
-          "Business sentiment: highest since 1991 \u2014 [source: https://www.wsj.com/economy/central-banking/japan-business-optimism-hits-35-year-high-in-boost-for-boj-hikes-beb7981d]"
+          "G20 Meeting date (calendar): 2026-12-16 00:00:00 listed; session context December 15 per news timing \u2014 source: FMP economic_calendar",
+          "G20 impact: High \u2014 source: FMP economic_calendar",
+          "Headline: Trump to Discuss AI Guardrails With China's Xi at G20 Summit \u2014 source: FMP news (Bloomberg Markets and Finance)"
         ],
-        "source_url": "https://www.wsj.com/economy/central-banking/japan-business-optimism-hits-35-year-high-in-boost-for-boj-hikes-beb7981d",
-        "source_notes": "https://www.wsj.com/economy/central-banking/japan-business-optimism-hits-35-year-high-in-boost-for-boj-hikes-beb7981d"
+        "source_url": "https://www.youtube.com/watch?v=ptzfD3ABzdU",
+        "source_notes": "https://www.youtube.com/watch?v=ptzfD3ABzdU"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-14",
-    "generated_at": "2026-12-14T07:28:23-05:00",
-    "draft_path": "drafts/2026-12-14.md",
+    "session_date": "2026-12-15",
+    "generated_at": "2026-12-15T13:20:18-05:00",
+    "draft_path": "drafts/2026-12-15.md",
     "errors": [],
     "slots": [
       {
-        "title": "ASML closes up 5.3% in chip session",
+        "title": "Dow off 586 points on PPI day",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$ASML +5.3% to 1,313.11.\n\nThe move was among the largest in mega-cap chip equipment on a session when Nasdaq Industrials averaged +3.2% and Technology averaged +1.7%.\n\nSame day, chip-adjacent actives included the 3x semiconductor bull ETF up double digits on volume.\n\nWhich chip name stood out to you on the close?",
+        "body": "The Dow closed down 586.31 points, or 1.2%, at 47,913.24.\n\nThe S&P 500 slipped 0.6% to 6,942.65.\n\nThe Nasdaq Composite was essentially flat at 23,304.19 (\u22120.0%).\n\nAt 1:30 p.m.\nET, November producer prices (PPI) fell 0.1% month over month versus a \u22120.2% estimate.\n\nCore PPI, which strips out food and energy, rose 0.4% versus a 0.2% estimate.\n\nThe NY Empire State manufacturing index for December printed at 15.9 versus 9.5 expected.\n\nWhich index felt more like your Monday \u2014 the Dow or the Nasdaq?",
         "skip_reason": "",
         "supporting_data": [
-          "ASML close: 1,313.11 \u2014 FMP quote / mega_caps",
-          "ASML change: +5.3% \u2014 FMP changesPercentage",
-          "ASML dollar change: +66.10 \u2014 FMP mega_caps",
-          "Nasdaq Industrials averageChange: +3.2% \u2014 FMP sectors",
-          "Nasdaq Technology averageChange: +1.7% \u2014 FMP sectors",
-          "SOXL (3x semiconductor bull ETF): +10.4% to 33.73 \u2014 FMP actives"
+          "Dow change: \u2212586.31 (\u22121.2%) \u2014 FMP index quote ^DJI",
+          "Dow close: 47,913.24 \u2014 FMP index quote ^DJI",
+          "S&P 500: 6,942.65 (\u22120.6%) \u2014 FMP index quote ^GSPC",
+          "Nasdaq Composite: 23,304.19 (\u22120.0%) \u2014 FMP index quote ^IXIC",
+          "PPI MoM (Nov) actual: \u22120.1% (estimate \u22120.2%) \u2014 FMP economic_calendar",
+          "Core PPI MoM (Nov) actual: 0.4% (estimate 0.2%) \u2014 FMP economic_calendar",
+          "NY Empire State (Dec) actual: 15.9 (estimate 9.5) \u2014 FMP economic_calendar"
         ],
-        "source_url": "https://seekingalpha.com/article/4977582-oracle-micron-and-anthropic-test-ai-stocks-this-week",
-        "source_notes": "https://seekingalpha.com/article/4977582-oracle-micron-and-anthropic-test-ai-stocks-this-week"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       },
       {
-        "title": "Industrials lead Nasdaq sectors at +3.2%",
+        "title": "AMD up 3.3% at the close",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Nasdaq Industrials averaged +3.2% for the session \u2014 the top sector print in the set.\n\nCommunication Services averaged +2.1%.\n\nTechnology averaged +1.7%.\n\nThe S&P 500 closed +0.3% at 7,066.17 while the Dow finished -0.3%.\n\nDo you track sectors or individual names first at the close?",
+        "body": "$AMD closed up 3.3% at $421.88.\n\n$NVDA ended down 2.2% at $120.95.\n\n$TSM fell 1.3% to $318.92.\n\nSemiconductor bull ETF $SOXL rose 3.8% to $31.88 on active volume.\n\nDoes AMD\u2019s session stand out against the rest of the chip tape for you?",
         "skip_reason": "",
         "supporting_data": [
-          "Industrials averageChange: +3.2% \u2014 FMP sectors (2026-12-14)",
-          "Communication Services averageChange: +2.1% \u2014 FMP sectors",
-          "Technology averageChange: +1.7% \u2014 FMP sectors",
-          "S&P 500 (^GSPC): +0.3% to 7,066.17 \u2014 FMP indexes",
-          "Dow (^DJI): -0.3% to 48,993.88 \u2014 FMP indexes"
+          "AMD: $421.88 (+3.3%) \u2014 FMP mega_caps / quote AMD",
+          "NVDA: $120.95 (\u22122.2%) \u2014 FMP actives / quote NVDA",
+          "TSM: $318.92 (\u22121.3%) \u2014 FMP mega_caps TSM",
+          "SOXL: $31.88 (+3.8%) \u2014 FMP actives SOXL"
         ],
-        "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026",
-        "source_notes": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026"
+        "source_url": "https://tickeralpha.ai",
+        "source_notes": "https://tickeralpha.ai"
       },
       {
-        "title": "Utilities lag Nasdaq sectors at \u22123.4%",
+        "title": "Absci down 29.1% on trial readout",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Nasdaq Utilities averaged -3.4% \u2014 the deepest sector decline in the batch.\n\nConsumer Defensive averaged -1.7%.\n\nBasic Materials averaged -0.9%.\n\nEnergy averaged -0.9%.\n\nMeanwhile mega-cap oil names still showed large single-stock drops at the cash close.\n\nWhat sector print surprised you most?",
+        "body": "$ABSI closed down 29.1% at $7.29.\n\nBarron\u2019s reported that Absci\u2019s experimental hair-loss treatment showed results after six months, with the findings based on nine patients.\n\nThe name was among the most active Nasdaq issues in the session.\n\nHow do you weigh single-digit patient counts in early biotech headlines?",
         "skip_reason": "",
         "supporting_data": [
-          "Utilities averageChange: -3.4% \u2014 FMP sectors (2026-12-14)",
-          "Consumer Defensive averageChange: -1.7% \u2014 FMP sectors",
-          "Basic Materials averageChange: -0.9% \u2014 FMP sectors",
-          "Energy averageChange: -0.9% \u2014 FMP sectors",
-          "CVX: -5.5% to 198.47 \u2014 FMP mega_caps",
-          "XOM: -5.3% to 152.54 \u2014 FMP mega_caps"
+          "ABSI: $7.29 (\u221229.1%) \u2014 FMP actives ABSI",
+          "ABSI change: \u22123.0 \u2014 FMP actives ABSI"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38",
-        "source_notes": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38"
+        "source_url": "https://www.barrons.com/articles/absci-stock-hair-loss-drug-trial-results-875ebe5c",
+        "source_notes": "https://www.barrons.com/articles/absci-stock-hair-loss-drug-trial-results-875ebe5c"
       },
       {
-        "title": "U.S. session recap \u2014 December 14, 2026",
+        "title": "U.S. session recap \u2014 December 15, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The Nasdaq Composite closed +1.1% at 23,587.96, a gain of 253.66 points from the prior session, while the S&P 500 added +0.3% to 7,066.17 and the Russell 2000 eased -0.3% to 2,646.16.\n\nThe Dow Jones Industrial Average finished -0.3% at 48,993.88, so large-cap industrials in that price-weighted index did not match the Nasdaq\u2019s advance.\n\nSector averages on Nasdaq showed Industrials up +3.2% and Communication Services up +2.1%, with Technology up +1.7% and Healthcare roughly flat at +0.1%.\n\nUtilities led declines at -3.4%, with Consumer Defensive -1.7%, Energy -0.9%, Basic Materials -0.9%, and Financial Services -0.5%.\n\nIn mega-cap energy, Chevron fell -5.5% to 198.47 and Exxon Mobil fell -5.3% to 152.54, among the largest dollar-weighted stock moves in the set.\n\nOil-linked exposure in the cross-asset block showed the United States Oil Fund down -5.5% at 128.87, while Brent crude futures settled +1.0% at 85.61.\n\nChip and AI-linked names mixed to higher: ASML +5.3% to 1,313.11, AMD +3.1% to 420.28, Taiwan Semi +2.1% to 330.97, and NVIDIA +1.6% to 127.53; Netflix +3.2% to 61.89 helped the communication sector print.\n\nAlphabet Class A traded as low as 262.07, matching its 52-week low in the quote, before closing -1.2% at 268.85; Salesforce closed -2.9% at 164.55, and UnitedHealth -1.3% at 341.69.\n\nOracle was on the session earnings calendar with estimates of $1.89 EPS and about $21.3 billion in revenue; the stock finished +0.4% at 97.18 ahead of those figures in the feed.\n\nThe VIX rose +1.6% to 23.63, gold futures slipped -0.6% to 3,720.80, and Bitcoin was -1.6% at 46,842.03.\n\nThe latest Treasury snapshot in the bundle (dated 2026-12-11) carried a 10-year yield of 4.9% and a 2s10s spread of 0.14 percentage points.\n\nOverseas indexes in the tape included the Nikkei 225 +1.9% and the Hang Seng +0.5%, while the calendar listed a U.S. OPEC Monthly Report and a Fed policy speech among items for the day.",
+        "body": "The Dow Jones Industrial Average closed down 586.31 points, or 1.2%, at 47,913.24, after trading between 47,816.62 and 48,714.05.\nThe S&P 500 lost 41.93 points (\u22120.6%) to finish at 6,942.65, with an intraday range of 6,928.26 to 7,025.14.\nThe Nasdaq Composite eased 4.56 points to 23,304.19 (\u22120.0%).\nThe Russell 2000 slipped 0.3% to 2,611.91.\n\nNovember PPI data hit at 1:30 p.m.\nET: headline producer prices fell 0.1% month over month (estimate \u22120.2%), while core PPI rose 0.4% versus a 0.2% estimate.\nProducer prices were up 5.7% year over year versus a 5.9% estimate.\nPPI excluding food, energy, and trade rose 0.4% month over month and 4.9% year over year.\nThe NY Empire State manufacturing index for December came in at 15.9 compared with 9.5 expected, from 7.8 prior.\n\nOn Nasdaq sector averages, utilities led at +1.9%, followed by real estate at +1.4%.\nIndustrials rose 0.2% and technology edged up 0.1%.\nConsumer defensive names averaged \u22121.7%, basic materials \u22121.6%, consumer cyclical \u22121.4%, healthcare \u22121.2%, financial services \u22120.9%, communication services \u22120.8%, and energy \u22120.6%.\n\n$AMD closed up 3.3% at $421.88.\n$META gained 1.3% to $667.73.\n$ASML rose 1.5% to $1,290.64.\n$AMZN finished up 0.2% at $253.89.\n$GOOGL and $GOOG fell 0.8% and 0.9%, respectively, to $264.39 and $260.69.\n$NVDA dropped 2.2% to $120.95.\n$LLY lost 1.4% to $1,343.70.\n$XOM and $CVX declined 2.1% and 2.0%, to $148.04 and $192.86.\n$HD fell 2.0% to $332.72.\n$COST and $NFLX each slid 1.9%.\n$ABSI plunged 29.1% to $7.29 amid Barron\u2019s coverage of hair-loss trial data from nine patients.\n\nOverseas benchmarks were lower ahead of or alongside the U.S. close: FTSE 100 \u22121.2%, Nikkei 225 \u22120.8%, Hang Seng \u22120.9%.\nGermany exposure via $EWG slipped 0.2% to $39.09.\n\nGold futures rose 1.6% to $3,747.00.\nBrent crude fell 1.8% to $83.23.\nThe oil ETF $USO was down 1.4% at $127.74.\nBitcoin traded around $45,637.51 (\u22120.1%).\nThe dollar ETF $UUP eased 0.2% to $30.25; EUR/USD was up 0.4% at 1.08.\n\nTreasury yields on the prior curve date (2026-12-14) showed the 10-year at 4.9% and the 2s10s spread at 0.14 percentage point.\nThe VIX closed up 1.2% at 24.90.\n\nHEICO ($HEI) and Nordson ($NDSN) were on the earnings calendar with estimates on the tape; session closes were $360.70 (\u22121.2%) and $323.41 (\u22120.3%), respectively, without reported actuals in this data set.",
         "skip_reason": "",
         "supporting_data": [
-          "^IXIC: +1.1% / 23,587.96 \u2014 FMP indexes",
-          "^GSPC: +0.3% / 7,066.17 \u2014 FMP indexes",
-          "^DJI: -0.3% / 48,993.88 \u2014 FMP indexes",
-          "^RUT: -0.3% / 2,646.16 \u2014 FMP indexes",
-          "Sector averages: Industrials +3.2%, Utilities -3.4%, etc. \u2014 FMP sectors",
-          "CVX / XOM / ASML / AMD / TSM / NVDA / NFLX / GOOGL / CRM / UNH / ORCL \u2014 FMP mega_caps",
-          "USO: -5.5% / 128.87; BZUSD: +1.0% / 85.61 \u2014 FMP cross_asset",
-          "^VIX: +1.6% / 23.63 \u2014 FMP indexes",
-          "GCUSD: -0.6% / 3,720.80; BTCUSD: -1.6% / 46,842.03 \u2014 FMP cross_asset",
-          "Treasury year10: 4.9%; spread_2s10s: 0.14 \u2014 FMP treasury",
-          "ORCL epsEstimated: 1.89; revenueEstimated: 21,318,850,000 \u2014 FMP earnings_calendar",
-          "^N225: +1.9%; ^HSI: +0.5% \u2014 FMP overseas"
+          "^DJI: 47,913.24 (\u22121.2%) \u2014 FMP indexes ^DJI",
+          "^GSPC: 6,942.65 (\u22120.6%) \u2014 FMP indexes ^GSPC",
+          "^IXIC: 23,304.19 (\u22120.0%) \u2014 FMP indexes ^IXIC",
+          "^RUT: 2,611.91 (\u22120.3%) \u2014 FMP indexes ^RUT",
+          "PPI MoM / Core PPI / Empire State \u2014 FMP economic_calendar",
+          "Sector averageChange values \u2014 FMP sectors",
+          "Mega_cap and cross_asset figures as cited \u2014 FMP mega_caps, cross_asset, treasury, ^VIX",
+          "ABSI headline context \u2014 Barrons news url in FMP news"
         ],
-        "source_url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026",
-        "source_notes": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026"
+        "source_url": "https://tickeralpha.ai",
+        "source_notes": "https://tickeralpha.ai"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-14",
-    "generated_at": "2026-12-14T07:28:54-05:00",
-    "draft_path": "drafts/2026-12-14-week-ahead.md",
+    "session_date": "2026-12-15",
+    "generated_at": "2026-12-15T13:20:56-05:00",
+    "draft_path": "drafts/2026-12-15-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Nike reports Wednesday with $0.39 EPS on the card",
+        "title": "November retail sales land Tuesday at 1:30 p.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$NKE reports on Wednesday, 2026-12-17.\n\nThe calendar lists an EPS estimate of $0.39 and revenue expected near $11.15 billion.\n\nThat print is a look at how much consumers spent on shoes and sportswear in the quarter\u2014not a live price quote.\n\nResults land when the company files; the estimate is what analysts averaged ahead of the release.\n\nWhich part of a Nike report do you usually check first\u2014revenue, margins, or regional sales?",
+        "body": "November U.S. retail sales resolve Tuesday, Dec 16, at 1:30 p.m.\nET.\n\nThe print tracks how much households spent at stores and online; a \u201ccontrol group\u201d slice strips out volatile categories to show underlying demand.\n\nConsensus (month over month):\n- Headline: 0.0% (prior +0.2%)\n- Ex autos: \u22120.1% (prior +0.6%)\n- Control group: +0.4% (prior +0.6%)\n\nYear-over-year spending is estimated at +6.7% vs +6.8% in the prior month.\n\nWhich line item\u2014headline, ex autos, or control group\u2014do you watch first?",
         "skip_reason": "",
         "supporting_data": [
-          "EPS estimate: 0.39 \u2014 source: FMP earnings calendar",
-          "Revenue estimate: $11.15 billion (from 11,145,200,000) \u2014 source: FMP earnings calendar",
-          "Report date: 2026-12-17 \u2014 source: FMP earnings calendar",
-          "Company: NIKE, Inc. ($NKE) \u2014 source: FMP earnings calendar"
-        ],
-        "source_url": "https://financialmodelingprep.com/stable/earnings-calendar",
-        "source_notes": "https://financialmodelingprep.com/stable/earnings-calendar"
-      },
-      {
-        "title": "Jabil earnings Tuesday, EPS estimate $4.05",
-        "status": "ready",
-        "kind": "x_idea",
-        "body": "$JBL reports on Tuesday, 2026-12-16.\n\nEPS estimate: $4.05.\n\nRevenue estimate: about $11.01 billion.\n\nJabil builds and assembles hardware for other brands, so the numbers trace demand across electronics and industrial supply chains.\n\nThe release resolves when the company posts; estimates are pre-report consensus.\n\nDo you treat contract manufacturers as a lead indicator for big tech, or mainly as their own story?",
-        "skip_reason": "",
-        "supporting_data": [
-          "EPS estimate: 4.05 \u2014 source: FMP earnings calendar",
-          "Revenue estimate: $11.01 billion (from 11,011,940,000) \u2014 source: FMP earnings calendar",
-          "Report date: 2026-12-16 \u2014 source: FMP earnings calendar",
-          "Company: Jabil Inc. ($JBL) \u2014 source: FMP earnings calendar"
-        ],
-        "source_url": "https://financialmodelingprep.com/stable/earnings-calendar",
-        "source_notes": "https://financialmodelingprep.com/stable/earnings-calendar"
-      },
-      {
-        "title": "Jobless claims Thursday, initial print est. 194K",
-        "status": "ready",
-        "kind": "x_idea",
-        "body": "Thursday 2026-12-17, 1:30 p.m.\nET: weekly U.S. jobless claims.\n\nInitial jobless claims (new applications for unemployment benefits)\u2014estimate 194K.\n\nPrior week: 193K.\n\nFour-week average\u2014estimate 189K (prior 191.8K).\n\nContinuing claims (people still on benefits, week of Dec 5)\u2014estimate 1,673K; prior 1,661K.\n\nThe report is a frequent pulse on layoffs and hiring friction; it prints once that morning.\n\nDo you watch the headline initial number or the four-week average?",
-        "skip_reason": "",
-        "supporting_data": [
-          "Event date/time: 2026-12-17 13:30:00 ET \u2014 source: FMP economic calendar",
-          "Initial Jobless Claims estimate: 194K \u2014 source: FMP economic calendar",
-          "Initial Jobless Claims previous: 193K \u2014 source: FMP economic calendar",
-          "Jobless Claims 4-Week Average estimate: 189K \u2014 source: FMP economic calendar",
-          "Jobless Claims 4-Week Average previous: 191.8K (from 191.75) \u2014 source: FMP economic calendar",
-          "Continuing Jobless Claims estimate: 1,673K \u2014 source: FMP economic calendar",
-          "Continuing Jobless Claims previous: 1,661K \u2014 source: FMP economic calendar"
+          "Retail Sales MoM (Nov) estimate: 0% \u2014 source: FMP economic_calendar",
+          "Retail Sales MoM (Nov) previous: 0.2% \u2014 source: FMP economic_calendar",
+          "Retail Sales YoY (Nov) estimate: 6.7% \u2014 source: FMP economic_calendar",
+          "Retail Sales YoY (Nov) previous: 6.8% \u2014 source: FMP economic_calendar",
+          "Retail Sales Ex Autos MoM estimate: \u22120.1% \u2014 source: FMP economic_calendar",
+          "Retail Sales Control Group MoM estimate: 0.4% \u2014 source: FMP economic_calendar",
+          "Release date/time: 2026-12-16 13:30:00 US \u2014 source: FMP economic_calendar"
         ],
         "source_url": "https://financialmodelingprep.com/stable/economic-calendar",
         "source_notes": "https://financialmodelingprep.com/stable/economic-calendar"
+      },
+      {
+        "title": "Lennar reports Tuesday as housing data follows",
+        "status": "ready",
+        "kind": "x_idea",
+        "body": "$LEN reports earnings Tuesday, Dec 16, with Wall Street at $1.42 EPS on about $8.71B in revenue.\n\nLennar is one of the largest U.S. homebuilders; the report covers orders, pricing, and backlog\u2014demand for new homes.\n\nOne day later, Wednesday Dec 17 at 1:30 p.m.\nET:\n- Housing starts (Nov): est. 1.26M units (prior 1.31M)\n- Housing starts MoM: est. \u22122.2% (prior +9.9%)\n\nThe starts data counts new residential construction begun in November; it does not move with the earnings release but lands in the same midweek window.\n\nDo you tend to read the builder report, the starts print, or both?",
+        "skip_reason": "",
+        "supporting_data": [
+          "$LEN EPS estimate: 1.42 \u2014 source: FMP earnings_calendar",
+          "$LEN revenue estimate: $8,713,304,000 \u2014 source: FMP earnings_calendar",
+          "$LEN earnings date: 2026-12-16 \u2014 source: FMP earnings_calendar",
+          "Housing Starts (Nov) estimate: 1.255M \u2014 source: FMP economic_calendar",
+          "Housing Starts (Nov) previous: 1.309M \u2014 source: FMP economic_calendar",
+          "Housing Starts MoM estimate: \u22122.2% \u2014 source: FMP economic_calendar",
+          "Housing Starts release: 2026-12-17 13:30:00 US \u2014 source: FMP economic_calendar"
+        ],
+        "source_url": "https://financialmodelingprep.com/stable/earnings-calendar",
+        "source_notes": "https://financialmodelingprep.com/stable/earnings-calendar"
+      },
+      {
+        "title": "Carnival and Darden close the week Friday",
+        "status": "ready",
+        "kind": "x_idea",
+        "body": "Friday, Dec 18, brings back-to-back leisure earnings.\n\n$CCL (Carnival):\n- EPS estimate: $0.22\n- Revenue estimate: ~$6.47B\n\nCarnival reports cruise bookings, occupancy, and pricing\u2014spending on multi-day vacation travel.\n\n$DRI (Darden Restaurants):\n- EPS estimate: $2.26\n- Revenue estimate: ~$3.27B\n\nDarden owns brands such as Olive Garden and LongHorn; the release reflects sit-down dining traffic and menu pricing.\n\nBoth companies report the same day; neither figure is out until the releases hit.\n\nWhich sector print do you scan first\u2014cruises or restaurants?",
+        "skip_reason": "",
+        "supporting_data": [
+          "$CCL EPS estimate: 0.22 (rounded 0.22) \u2014 source: FMP earnings_calendar",
+          "$CCL revenue estimate: $6,471,441,000 \u2014 source: FMP earnings_calendar",
+          "$CCL earnings date: 2026-12-18 \u2014 source: FMP earnings_calendar",
+          "$DRI EPS estimate: 2.26 \u2014 source: FMP earnings_calendar",
+          "$DRI revenue estimate: $3,272,908,000 \u2014 source: FMP earnings_calendar",
+          "$DRI earnings date: 2026-12-18 \u2014 source: FMP earnings_calendar",
+          "Week window: 2026-12-14 through 2026-12-18 \u2014 source: FMP_DATA mode week-ahead"
+        ],
+        "source_url": "https://financialmodelingprep.com/stable/earnings-calendar",
+        "source_notes": "https://financialmodelingprep.com/stable/earnings-calendar"
       }
     ]
   }

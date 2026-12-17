@@ -1,207 +1,207 @@
 {
-  "updated_at": "2026-12-16T06:01:54-05:00",
+  "updated_at": "2026-12-16T23:42:00-05:00",
   "morning": {
     "mode": "morning",
     "session_date": "2026-12-16",
-    "generated_at": "2026-12-16T06:00:07-05:00",
+    "generated_at": "2026-12-16T23:40:24-05:00",
     "draft_path": "drafts/2026-12-16-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "November retail sales due at 1:30 p.m.",
+        "title": "November retail sales flat, core spending up 0.7%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Headline November retail sales MoM: estimate 0.0% vs October +0.2%.\n\nEx autos MoM: estimate \u22120.1% vs prior +0.6%.\n\nControl group (core spending slice): estimate +0.4% vs prior +0.6%.\n\nYear-over-year November sales: estimate +6.7% vs prior +6.8%.\n\nThe report measures what households bought at stores and online \u2014 a read on demand before the holiday stretch.\n\nS&P Global manufacturing and services PMI for December follow later today at 2:45 p.m.\nET.\n\nWhat number on the control group would surprise you most?",
+        "body": "November U.S. retail sales: 0.0% month over month.\n\nEconomists had looked for \u22120.1%; October was +0.3%.\n\n\u201cCore\u201d retail (excluding gas stations and autos) rose +0.7% on the month vs a +0.2% estimate.\n\nThe control group used in GDP tracking also printed +0.7% vs +0.4% expected.\n\nSales were up +6.2% from a year ago; the consensus had been +6.7% (prior year\u2011over\u2011year: +6.9%).\n\nAfter the release, the S&P 500 finished the session at 6,972.68, up +1.1%.\n\nWhat part of the retail breakdown do you watch first\u2014headline, ex\u2011autos, or the control group?",
         "skip_reason": "",
         "supporting_data": [
-          "Retail Sales MoM (Nov) estimate: 0.0% \u2014 source: FMP economic calendar",
-          "Retail Sales MoM (Nov) previous: 0.2% \u2014 source: FMP economic calendar",
-          "Retail Sales Ex Autos MoM estimate: \u22120.1% \u2014 source: FMP economic calendar",
-          "Retail Sales Control Group MoM estimate: 0.4% \u2014 source: FMP economic calendar",
-          "Retail Sales YoY estimate: 6.7% \u2014 source: FMP economic calendar",
-          "Release time: 2026-12-16 13:30:00 US \u2014 source: FMP economic calendar"
+          "Retail Sales MoM (Nov) actual: 0% \u2014 source: FMP economic_calendar",
+          "Retail Sales MoM estimate: \u22120.1% \u2014 source: FMP economic_calendar",
+          "Retail Sales Ex Gas/Autos MoM: +0.7% \u2014 source: FMP economic_calendar",
+          "Retail Sales Ex Gas/Autos estimate: +0.2% \u2014 source: FMP economic_calendar",
+          "Retail Sales Control Group MoM: +0.7% vs estimate +0.4% \u2014 source: FMP economic_calendar",
+          "Retail Sales YoY: +6.2% vs estimate +6.7% \u2014 source: FMP economic_calendar",
+          "S&P 500 close: 6,972.68 (+1.1%) \u2014 source: FMP indexes ^GSPC"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-        "source_notes": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+        "source_url": "https://www.barrons.com/articles/stocks-today-indexes-rise-tech-enthusaism-179fb755",
+        "source_notes": "https://www.barrons.com/articles/stocks-today-indexes-rise-tech-enthusaism-179fb755"
       },
       {
-        "title": "Dow down 786; 2026 gain gone",
+        "title": "December business surveys miss at 52.2 and 51.7",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Prior U.S. close:\n\n- $^DJI \u22121.6% to 47,713.51 (\u2212786.04 points)\n- $^IXIC \u22120.9% to 23,106.43\n- $^GSPC \u22121.3% to 6,893.46\n\nThe Dow and Nasdaq Composite were described as having erased their 2026 gains into that close.\n\nThe S&P 500 was still up 0.7% for 2026 in that same framing.\n\nOverseas at local closes:\n\n- $^N225 \u22120.3% to 58,033.11\n- $^FTSE \u22120.7% to 10,531.98\n\nGold futures \u22121.7% to 3,672.70; Brent crude +1.3% to 84.26.\n\nWhich index\u2019s year-to-date line are you tracking closest?",
+        "body": "S&P Global U.S. Manufacturing PMI (December): 52.2.\n\nThat\u2019s below the 54.0 forecast and down from 53.8 in November.\n\nServices PMI: 51.7 vs 54.5 expected; prior month 53.8.\n\nComposite PMI: 51.3 vs 53.7 previously.\n\nA PMI above 50 still signals growth; the prints were softer than the street had penciled in.\n\nThe Nasdaq Composite closed at 23,448.50, up +1.5% on the session.\n\nDo you treat these PMI misses as noise or as a read on late\u2011year demand?",
         "skip_reason": "",
         "supporting_data": [
-          "Dow close: 47,713.51 \u2014 source: FMP indexes ^DJI",
-          "Dow change: \u2212786.04 (\u22121.6%) \u2014 source: FMP indexes ^DJI",
-          "Nasdaq close: 23,106.43 (\u22120.9%) \u2014 source: FMP indexes ^IXIC",
-          "S&P 500 close: 6,893.46 (\u22121.3%) \u2014 source: FMP indexes ^GSPC",
-          "Nikkei 225: 58,033.11 (\u22120.3%) \u2014 source: FMP overseas ^N225",
-          "FTSE 100: 10,531.98 (\u22120.7%) \u2014 source: FMP overseas ^FTSE",
-          "Gold (GCUSD): 3,672.70 (\u22121.7%) \u2014 source: FMP cross_asset gold",
-          "Brent (BZUSD): 84.26 (+1.3%) \u2014 source: FMP cross_asset brent"
+          "S&P Global Manufacturing PMI (Dec) actual: 52.2 \u2014 source: FMP economic_calendar",
+          "Manufacturing PMI estimate: 54.0 \u2014 source: FMP economic_calendar",
+          "Manufacturing PMI previous: 53.8 \u2014 source: FMP economic_calendar",
+          "S&P Global Services PMI (Dec) actual: 51.7 \u2014 source: FMP economic_calendar",
+          "Services PMI estimate: 54.5 \u2014 source: FMP economic_calendar",
+          "S&P Global Composite PMI (Dec) actual: 51.3 \u2014 source: FMP economic_calendar",
+          "Composite PMI previous: 53.7 \u2014 source: FMP economic_calendar",
+          "Nasdaq Composite close: 23,448.50 (+1.5%) \u2014 source: FMP indexes ^IXIC"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "source_notes": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
+        "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c",
+        "source_notes": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c"
       },
       {
-        "title": "December PMI estimates above 54",
+        "title": "Senate passes China connected\u2011vehicle ban bill",
         "status": "ready",
         "kind": "x_idea",
-        "body": "At 2:45 p.m.\nET today: S&P Global U.S. PMI for December.\n\nManufacturing PMI: estimate 54.0 points vs November 53.8.\n\nServices PMI: estimate 54.5 vs prior 53.8.\n\nComposite PMI prior month: 53.7 points (no estimate in today\u2019s calendar).\n\nPMI readings above 50 mean more firms reported expansion than contraction \u2014 plain-language activity gauge, not a jobs or prices print.\n\nTomorrow 1:30 p.m.\nET: initial jobless claims (estimate 194K) and November housing starts (estimate 1.255M).\n\n10-year Treasury yield (Dec 15 snapshot): 4.8%; 2s\u201310s spread: 0.17 percentage point.\n\nManufacturing or services \u2014 which PMI do you watch first?",
+        "body": "The Senate passed the Connected Vehicle Security Act of 2026.\n\nThe bill restricts connected vehicles and related technology linked to China and other foreign adversaries.\n\nReporting frames it around national security and shielding the U.S. auto market from practices tied to Chinese automakers.\n\nCoverage landed the same day the Dow Jones Industrial Average closed at 47,916.42, up +0.4%.\n\nSeparately, President Trump criticized Federal Reserve rate increases in media comments described as pushing back on \u201cwrongheaded\u201d hikes.\n\nHow much do you factor auto and trade legislation into your macro read versus the data calendar?",
         "skip_reason": "",
         "supporting_data": [
-          "S&P Global Manufacturing PMI (Dec) estimate: 54.0 \u2014 source: FMP economic calendar",
-          "S&P Global Manufacturing PMI previous: 53.8 \u2014 source: FMP economic calendar",
-          "S&P Global Services PMI (Dec) estimate: 54.5 \u2014 source: FMP economic calendar",
-          "S&P Global Services PMI previous: 53.8 \u2014 source: FMP economic calendar",
-          "S&P Global Composite PMI previous: 53.7 \u2014 source: FMP economic calendar",
-          "10-year Treasury yield: 4.8% \u2014 source: FMP treasury",
-          "2s10s spread: 0.17 \u2014 source: FMP treasury spread_2s10s",
-          "Initial Jobless Claims (Dec/12) estimate Dec 17: 194K \u2014 source: FMP economic calendar"
+          "Dow Jones Industrial Average close: 47,916.42 (+0.4%) \u2014 source: FMP indexes ^DJI"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
-        "source_notes": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+        "source_url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+        "source_notes": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html"
       }
     ]
   },
   "close": {
     "mode": "close",
     "session_date": "2026-12-16",
-    "generated_at": "2026-12-16T06:01:05-05:00",
+    "generated_at": "2026-12-16T23:41:23-05:00",
     "draft_path": "drafts/2026-12-16.md",
     "errors": [],
     "slots": [
       {
-        "title": "Oracle jumps 9.9% at the close",
+        "title": "Jabil up 20.8% after EPS beat",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$ORCL +9.9% to 108.35.\n\nThe stock traded between 101.58 and 110.29 and drew about 97.1M shares.\n\nCoverage after the bell focused on how the regular session treated the name versus the after-hours read traders had already seen.\n\nAmong megacap tech, $NVDA was -3.6% and $GOOG was -1.6% the same session \u2014 the tape split between Oracle and the rest of the group.\n\nWhat stood out to you more \u2014 the size of Oracle\u2019s one-day move or the volume behind it?",
+        "body": "$JBL closed up 20.8% at $287.09.\n\nThe contract manufacturer reported EPS of $4.96 vs a $4.05 estimate.\n\nRevenue came in at about $12.55 billion vs roughly $11.01 billion estimated.\n\nThat was one of the largest one-day percentage moves among liquid NYSE names in the session.\n\nWhat stood out most in the print \u2014 EPS, revenue, or the size of the move?",
         "skip_reason": "",
         "supporting_data": [
-          "ORCL changesPercentage: 9.9% \u2014 FMP EOD / mega_caps",
-          "ORCL price: 108.35 \u2014 FMP EOD / mega_caps",
-          "ORCL day range: 101.58\u2013110.29 \u2014 FMP EOD / mega_caps",
-          "ORCL volume: 97,115,850 \u2014 FMP EOD / mega_caps",
-          "NVDA changesPercentage: -3.6% \u2014 FMP EOD / mega_caps",
-          "GOOG changesPercentage: -1.6% \u2014 FMP EOD / mega_caps"
+          "JBL change: +20.8% \u2014 FMP mega_caps / quote",
+          "JBL close: $287.09 \u2014 FMP mega_caps",
+          "EPS actual: $4.96 \u2014 FMP earnings_calendar",
+          "EPS estimate: $4.05 \u2014 FMP earnings_calendar",
+          "Revenue actual: $12,546,000,000 \u2014 FMP earnings_calendar",
+          "Revenue estimate: $11,011,940,000 \u2014 FMP earnings_calendar"
         ],
-        "source_url": "https://www.youtube.com/watch?v=M6ryYhu608A",
-        "source_notes": "https://www.youtube.com/watch?v=M6ryYhu608A"
+        "source_url": "https://financialmodelingprep.com/stable/earnings-calendar",
+        "source_notes": "https://financialmodelingprep.com/stable/earnings-calendar"
       },
       {
-        "title": "Nvidia \u22123.6%, tags 119.11 low",
+        "title": "Taiwan Semi leads chip rally at +5.0%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$NVDA -3.6% to 119.22.\n\nThe session low was 119.13; the year low in the dataset is 119.11.\n\nIt was among the most active names by flow in the injected list, with volume near 296.0M shares.\n\nThe S&P 500 was -1.3% and the Nasdaq Composite was -0.9% the same close \u2014 chip leadership moved with the broader growth tape.\n\n- $TSM -1.8% to 317.41\n- $AMD +1.8% to 415.79\n\nCommentary in the news feed tied the recent tech leg to stress around AI-related spending narratives and index levels.\n\nWhen a megacap prints a year-low area close, do you look at the stock first or the sector ETFs?",
+        "body": "Chip-related megacaps led the Nasdaq\u2019s +1.5% close (23,448.50).\n\n- $TSM +5.0% to $333.40\n- $NVDA +3.4% to $123.28\n- $AVGO +3.1% to $360.68\n- $META +3.1% to $677.91\n\nCoverage of the session tied the rebound to investors rotating back into tech and chip names after a softer stretch.\n\nThe S&P 500 finished +1.1% at 6,972.68.\n\nWhich of these names had the clearest link to the sector move for you?",
         "skip_reason": "",
         "supporting_data": [
-          "NVDA changesPercentage: -3.6% \u2014 FMP EOD / mega_caps",
-          "NVDA price: 119.22 \u2014 FMP EOD / mega_caps",
-          "NVDA yearLow: 119.11 \u2014 FMP EOD / mega_caps",
-          "NVDA volume: 296,020,776 \u2014 FMP EOD / mega_caps",
-          "^GSPC changesPercentage: -1.3% \u2014 FMP EOD / indexes",
-          "^IXIC changesPercentage: -0.9% \u2014 FMP EOD / indexes",
-          "TSM changesPercentage: -1.8% \u2014 FMP EOD / mega_caps",
-          "AMD changesPercentage: +1.8% \u2014 FMP EOD / mega_caps"
+          "^IXIC: +1.5% (23,448.50) \u2014 FMP indexes",
+          "TSM: +5.0% ($333.40) \u2014 FMP mega_caps",
+          "NVDA: +3.4% ($123.28) \u2014 FMP mega_caps",
+          "AVGO: +3.1% ($360.68) \u2014 FMP mega_caps",
+          "META: +3.1% ($677.91) \u2014 FMP mega_caps",
+          "^GSPC: +1.1% (6,972.68) \u2014 FMP indexes"
         ],
-        "source_url": "https://seekingalpha.com/article/4978218-nvidia-meltdown-cratered-the-recovery-but-this-is-not-the-end",
-        "source_notes": "https://seekingalpha.com/article/4978218-nvidia-meltdown-cratered-the-recovery-but-this-is-not-the-end"
+        "source_url": "https://www.youtube.com/watch?v=IjIgmAbAdvg",
+        "source_notes": "https://www.youtube.com/watch?v=IjIgmAbAdvg"
       },
       {
-        "title": "Dow drops 786 points, \u22121.6%",
+        "title": "Lennar \u22122.1% on EPS miss",
         "status": "ready",
         "kind": "x_idea",
-        "body": "- $^DJI -1.6% to 47,713.51 (\u2212786.04 pts)\n- $^GSPC -1.3% to 6,893.46\n- $^IXIC -0.9% to 23,106.43\n- $^RUT -1.3% to 2,585.55\n\nReporting in the feed noted the Dow and Nasdaq had turned negative for 2026 through the latest closes, while the S&P 500 was still slightly positive for the year in that same framing.\n\nDefensive pockets held up on the Nasdaq sector screen: Real Estate +1.8% and Utilities +0.6%.\n\nCyclical groups lagged harder \u2014 Basic Materials -2.7% and Consumer Cyclical -2.7%.\n\nWhich index do you use as your \u201cday finished\u201d check \u2014 Dow, S&P, or Nasdaq?",
+        "body": "$LEN closed down 2.1% at $69.93.\n\nEPS was $0.79 vs a $1.41 estimate.\n\nRevenue was about $7.65 billion vs roughly $8.71 billion estimated.\n\nThe session low was $68.74, matching the 52-week low in the quote data.\n\nHomebuilders were a pocket of weakness while broader indexes closed higher.\n\nDid the revenue shortfall or the EPS gap matter more in how you read the report?",
         "skip_reason": "",
         "supporting_data": [
-          "^DJI changesPercentage: -1.6% \u2014 FMP EOD / indexes",
-          "^DJI price: 47,713.51 \u2014 FMP EOD / indexes",
-          "^DJI change: -786.04 \u2014 FMP EOD / indexes",
-          "^GSPC changesPercentage: -1.3%, price 6,893.46 \u2014 FMP EOD / indexes",
-          "^IXIC changesPercentage: -0.9%, price 23,106.43 \u2014 FMP EOD / indexes",
-          "^RUT changesPercentage: -1.3%, price 2,585.55 \u2014 FMP EOD / indexes",
-          "Real Estate sector averageChange: +1.8% \u2014 FMP sectors",
-          "Basic Materials sector averageChange: -2.7% \u2014 FMP sectors"
+          "LEN: \u22122.1% ($69.93) \u2014 FMP mega_caps",
+          "LEN day low: $68.74 \u2014 FMP mega_caps",
+          "LEN year low: $68.74 \u2014 FMP mega_caps",
+          "EPS actual: $0.79 \u2014 FMP earnings_calendar",
+          "EPS estimate: $1.41 \u2014 FMP earnings_calendar",
+          "Revenue actual: $7,646,146,000 \u2014 FMP earnings_calendar",
+          "Revenue estimate: $8,713,304,000 \u2014 FMP earnings_calendar"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "source_notes": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
+        "source_url": "https://financialmodelingprep.com/stable/earnings-calendar",
+        "source_notes": "https://financialmodelingprep.com/stable/earnings-calendar"
       },
       {
-        "title": "U.S. session recap \u2014 December 16, 2026",
+        "title": "US close \u2014 December 16, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The Dow Jones Industrial Average finished down 1.6% at 47,713.51, a 786.04-point decline from the prior close and the deepest major-index move in the injected set.\nThe S&P 500 lost 1.3% to 6,893.46 after trading between 6,893.32 and 7,025.14.\nThe Nasdaq Composite slipped 0.9% to 23,106.43, and the Russell 2000 fell 1.3% to 2,585.55.\n\nOracle was the standout large-name mover: $ORCL closed up 9.9% at 108.35 on volume of about 97.1M shares, with an intraday span from 101.58 to 110.29.\nThat stood apart from much of megacap tech, where $NVDA fell 3.6% to 119.22 with a session low of 119.13 against a year low of 119.11, and $GOOG lost 1.6% to 258.92.\n$AAPL was -1.5% at 327.68; $AVGO was +0.5% at 349.95.\n\nSemiconductor-linked names mixed: $AMD gained 1.8% to 415.79 while $TSM declined 1.8% to 317.41.\n$TSLA closed up 1.0% at 366.18.\nEnergy weighed on the tape \u2014 $XOM fell 3.0% to 146.63.\nConsumer and payments names softened:\n- $COST -2.4% to 1,011.81\n- $HD -2.7% to 330.34\n- $V -2.7% to 417.06\n- $MA -2.6% to 639.88\n\n$CRM was -2.1% at 161.10.\n\nOn the Nasdaq sector averages for the session, Basic Materials led declines at -2.7%, alongside Communication Services -2.3% and Consumer Cyclical -2.7%.\nIndustrials were roughly flat at +0.3%, Utilities +0.6%, and Real Estate +1.8% \u2014 the strongest sector reading in the bundle.\n\nThe economic calendar in the data had U.S. retail sales and S&P Global manufacturing and services PMI on the schedule for December 16, with high-impact stamps; the injected close file does not include released figures for those prints.\n\nEarnings on the calendar for the date included Jabil, Lennar, and Toro; $JBL closed +1.9% at 237.80,:\n- $LEN -1.9%\n- $TTC -1.0%\n\nat 99.21.\nNo reported EPS or revenue actuals appear in the injected payload.\n\nOverseas indexes in the set were modestly lower: Nikkei 225 -0.3%, FTSE 100 -0.7%, Hang Seng -0.8%.\nThe Germany proxy EWG was -0.9% at 38.84.\n\nCross-asset: gold futures (GCUSD) -1.7% at 3,673.10; U.S. oil fund USO -1.7% at 127.39; Brent crude +1.3% at 84.25.\nBitcoin -1.3% at 43,658.51.\nThe dollar fund UUP edged -0.1% at 30.26.\nTreasury yields in the snapshot (dated 2026-12-15) showed the 10-year at 4.8% and the 2s10s spread at 0.17.\n\nThe VIX closed at 24.66, down 2.9% on the session despite the equity decline \u2014 down from a prior close of 25.40, with an intraday range of 24.12 to 24.70.",
+        "body": "The S&P 500 rose 1.1% to 6,972.68 (+79.22 points), with an intraday range between 6,885.91 and 6,993.77.\n\nThe Nasdaq Composite gained 1.5% to 23,448.50 (+342.07), the strongest major US index move of the session.\n\nThe Dow Jones Industrial Average added 0.4% to 47,916.42 (+202.91).\n\nThe Russell 2000 closed up 0.8% at 2,606.77.\n\nThe VIX fell 6.4% to 23.77 (\u22121.63), from a prior close of 25.40.\n\nAt 1:30 p.m.\nET, November retail sales were flat month over month (0.0%), vs a \u22120.1% estimate; retail sales excluding gas and autos rose 0.7% vs a 0.2% estimate.\n\nS&P Global December manufacturing PMI printed at 52.2 (estimate 54.0; prior 53.8); services PMI was 51.7 (estimate 54.5; prior 53.8); composite PMI was 51.3 (prior 53.7).\n\nNasdaq sector averages: healthcare +1.5%, real estate +1.5%, utilities +1.3%, communication services +1.2%, technology +0.6%, financials +0.1%, energy \u22120.0%, consumer cyclical \u22120.3%, industrials \u22121.2%.\n\n$JBL surged 20.8% to $287.09 after EPS of $4.96 (estimate $4.05) and revenue near $12.55 billion (estimate ~$11.01 billion).\n\n$TSM rose 5.0% to $333.40;:\n- $NVDA +3.4%\n- $AVGO +3.1%\n- $META +3.1%\n- $GOOGL +1.3%\n\nto $266.00.\n\n$CRM fell 2.7% to $156.77; $LEN \u22122.1% to $69.93 on EPS $0.79 vs $1.41 est; $TTC \u22123.4% to $95.81 despite EPS $1.03 vs $0.977 est.\n\nThe 10-year Treasury yield was 4.9% with a 2s10s spread of 0.19 percentage points.\n\nGold futures (GC) rose 1.7% to $3,699.60; Brent crude (BZ) +2.2% to $88.04; the USO oil ETF +3.9% to $132.34.\n\nThe UUP dollar-bull ETF +0.8% to $30.50; bitcoin (BTCUSD) +2.5% to $45,077.50.\n\nOvernight context in the bundle: Nikkei 225 +2.7%, FTSE 100 \u22121.0%, Hang Seng \u22120.3%.",
         "skip_reason": "",
         "supporting_data": [
-          "^DJI: -1.6%, 47,713.51 \u2014 FMP indexes",
-          "^GSPC: -1.3%, 6,893.46 \u2014 FMP indexes",
-          "^IXIC: -0.9%, 23,106.43 \u2014 FMP indexes",
-          "ORCL: +9.9%, 108.35 \u2014 FMP mega_caps",
-          "NVDA: -3.6%, 119.22, yearLow 119.11 \u2014 FMP mega_caps",
-          "Sector averages: Basic Materials -2.7%, Real Estate +1.8% \u2014 FMP sectors",
-          "GCUSD: -1.7%, 3,673.10 \u2014 FMP cross_asset",
-          "^VIX: 24.66, -2.9% \u2014 FMP indexes",
-          "year10: 4.8%, spread_2s10s: 0.17 \u2014 FMP treasury"
+          "^GSPC: 6,972.68 (+1.1%) \u2014 FMP indexes",
+          "^IXIC: 23,448.50 (+1.5%) \u2014 FMP indexes",
+          "^DJI: 47,916.42 (+0.4%) \u2014 FMP indexes",
+          "^RUT: 2,606.77 (+0.8%) \u2014 FMP indexes",
+          "^VIX: 23.77 (\u22126.4%) \u2014 FMP indexes",
+          "Retail Sales MoM: 0.0% \u2014 FMP economic_calendar",
+          "Retail Sales Ex Gas/Autos MoM: 0.7% \u2014 FMP economic_calendar",
+          "Manufacturing PMI: 52.2 \u2014 FMP economic_calendar",
+          "Services PMI: 51.7 \u2014 FMP economic_calendar",
+          "year10: 4.9%; spread_2s10s: 0.19 \u2014 FMP treasury",
+          "GCUSD: +1.7% ($3,699.60) \u2014 FMP cross_asset",
+          "BZUSD: +2.2% ($88.04) \u2014 FMP cross_asset",
+          "JBL, TSM, NVDA, LEN moves \u2014 FMP mega_caps / earnings_calendar",
+          "^N225: +2.7% \u2014 FMP overseas"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "source_notes": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
+        "source_url": "https://www.barrons.com/articles/stocks-today-indexes-rise-tech-enthusaism-179fb755",
+        "source_notes": "https://www.barrons.com/articles/stocks-today-indexes-rise-tech-enthusaism-179fb755"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
     "session_date": "2026-12-16",
-    "generated_at": "2026-12-16T06:01:54-05:00",
+    "generated_at": "2026-12-16T23:42:00-05:00",
     "draft_path": "drafts/2026-12-16-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Micron reports Wednesday, EPS est. 38.29",
+        "title": "Micron reports Dec. 17, EPS est. 38.5",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$MU reports Wednesday, December 17.\n\nConsensus EPS estimate: 38.29.\n\nRevenue estimate: about $61.83 billion.\n\nThe release is when the company posts results for the period\u2014useful for reading supply and end-market demand in chips and memory, not a forecast of what the stock does next.\n\nWhat do you watch first on a Micron report\u2014revenue, margins, or guidance?",
+        "body": "$MU reports Dec. 17.\n\nEPS estimate: 38.5.\n\nRevenue estimate: about $62.28B.\n\nThe release is the main semiconductor earnings checkpoint left on this week\u2019s calendar after several chip names already reported.\n\nIt shows how customers are stocking data-center and AI-related memory, and what management says about supply and pricing into the next quarter.\n\nResults land whenever the company files after the close\u2014check the exact time on Micron\u2019s investor site that day.\n\nWhat part of the report do you watch first\u2014revenue, margins, or guidance?",
         "skip_reason": "",
         "supporting_data": [
-          "MU EPS estimate: 38.29 \u2014 source: FMP earnings_calendar",
-          "MU revenue estimate: 61831170000 (~$61.83B) \u2014 source: FMP earnings_calendar",
-          "MU report date: 2026-12-17 \u2014 source: FMP earnings_calendar"
+          "EPS estimate (MU): 38.5 \u2014 [source: FMP earnings_calendar]",
+          "Revenue estimate (MU): 62280090000 (~$62.28B) \u2014 [source: FMP earnings_calendar]",
+          "Earnings date (MU): 2026-12-17 \u2014 [source: FMP earnings_calendar]",
+          "Company: Micron Technology, Inc. \u2014 [source: FMP earnings_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
+        "source_url": "https://site.financialmodelingprep.com/developer/docs#earning-calendar",
+        "source_notes": "https://site.financialmodelingprep.com/developer/docs#earning-calendar"
       },
       {
-        "title": "Housing starts est. 1.26M Thursday 1:30 p.m.",
+        "title": "Nov. housing starts, permits Dec. 17 at 1:30",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Thursday, December 17, 1:30 p.m.\nET: November housing data.\n\nHousing starts (November level): estimate 1.26M units (1.255M in the calendar); prior month 1.31M.\n\nHousing starts month-over-month: estimate \u22122.2%.\n\nBuilding permits (November level): estimate 1.32M units (1.315M); prior 1.30M.\n\nBuilding permits month-over-month: estimate +0.9%; prior month \u22127.2%.\n\nThese are counts of new home construction and approved projects\u2014not home prices\u2014and they print at the same time as the weekly jobless claims bundle.\n\nWhich housing line do you track\u2014starts, permits, or the month-over-month rates?",
+        "body": "Thursday Dec. 17, 1:30 p.m.\nET: November homebuilding data.\n\nHousing Starts (Nov): estimate 1.26M units; prior month 1.31M.\n\nHousing Starts MoM: estimate \u22122.2%; prior +9.9%.\n\nBuilding Permits (Nov): estimate 1.32M; prior 1.30M.\n\nBuilding Permits MoM: estimate +0.9%; prior \u22127.2%.\n\nStarts count how many homes builders broke ground on; permits are approvals to build\u2014both are read as a pulse on construction and related jobs and materials demand.\n\nThe numbers settle the month\u2019s picture in one release window.\n\nWhich line do you track\u2014permits, starts, or the month-over-month rates?",
         "skip_reason": "",
         "supporting_data": [
-          "Housing starts (Nov) estimate: 1.255M \u2014 source: FMP economic_calendar",
-          "Housing starts (Nov) previous: 1.309M \u2014 source: FMP economic_calendar",
-          "Housing starts MoM (Nov) estimate: \u22122.2% \u2014 source: FMP economic_calendar",
-          "Building permits (Nov) estimate: 1.315M \u2014 source: FMP economic_calendar",
-          "Building permits (Nov) previous: 1.297M \u2014 source: FMP economic_calendar",
-          "Building permits MoM (Nov) estimate: 0.9% \u2014 source: FMP economic_calendar",
-          "Release time: 2026-12-17 13:30:00 \u2014 source: FMP economic_calendar"
+          "Housing Starts (Nov) estimate: 1.255M (rounded 1.26M) \u2014 [source: FMP economic_calendar]",
+          "Housing Starts previous: 1.309M (1.31M) \u2014 [source: FMP economic_calendar]",
+          "Housing Starts MoM estimate: \u22122.2% \u2014 [source: FMP economic_calendar]",
+          "Housing Starts MoM previous: 9.9% \u2014 [source: FMP economic_calendar]",
+          "Building Permits (Nov) estimate: 1.315M (1.32M) \u2014 [source: FMP economic_calendar]",
+          "Building Permits previous: 1.297M (1.30M) \u2014 [source: FMP economic_calendar]",
+          "Building Permits MoM estimate: 0.9% \u2014 [source: FMP economic_calendar]",
+          "Building Permits MoM previous: \u22127.2% \u2014 [source: FMP economic_calendar]",
+          "Release time: 2026-12-17 13:30:00 ET \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
+        "source_url": "https://site.financialmodelingprep.com/developer/docs#economics-calendar",
+        "source_notes": "https://site.financialmodelingprep.com/developer/docs#economics-calendar"
       },
       {
-        "title": "Cintas, General Mills report Wednesday",
+        "title": "Cintas, General Mills earn Dec. 17",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Wednesday, December 17\u2014two large caps on the earnings calendar.\n\n- $CTAS \u2014 EPS estimate 1.37; revenue estimate about $3.03 billion (uniforms and facility services demand in the P&amp;L).\n\n- $GIS \u2014 EPS estimate 0.94; revenue estimate about $4.71 billion (packaged food sales for the quarter).\n\nNeither date has results in the calendar yet; both resolve when the companies file after the close or before the open, per their usual schedule.\n\nDo you line up industrial services names like Cintas with consumer staples on the same day, or keep them separate?",
+        "body": "Two large NYSE/Nasdaq names report Dec. 17:\n\n- $CTAS \u2014 EPS estimate 1.37; revenue estimate about $3.03B\n\n- $GIS \u2014 EPS estimate 0.94; revenue estimate about $4.71B\n\nCintas tracks uniform rental and facility services\u2014useful for reading activity at offices, plants, and hospitals.\n\nGeneral Mills reflects grocery and pantry demand through brands sold in stores.\n\nNeither print is a market-wide macro release; together they fill in services employment and consumer staples spending for the quarter.\n\nWatch for report timing on each company\u2019s investor relations page Dec. 17.\n\nDo you treat these as consumer signals, or as single-stock updates only?",
         "skip_reason": "",
         "supporting_data": [
-          "CTAS EPS estimate: 1.37 \u2014 source: FMP earnings_calendar",
-          "CTAS revenue estimate: 3028400000 (~$3.03B) \u2014 source: FMP earnings_calendar",
-          "GIS EPS estimate: 0.935 (0.94 rounded) \u2014 source: FMP earnings_calendar",
-          "GIS revenue estimate: 4708066000 (~$4.71B) \u2014 source: FMP earnings_calendar",
-          "Report date: 2026-12-17 \u2014 source: FMP earnings_calendar"
+          "CTAS EPS estimate: 1.37 \u2014 [source: FMP earnings_calendar]",
+          "CTAS revenue estimate: 3028400000 (~$3.03B) \u2014 [source: FMP earnings_calendar]",
+          "CTAS date: 2026-12-17 \u2014 [source: FMP earnings_calendar]",
+          "GIS EPS estimate: 0.935 (0.94) \u2014 [source: FMP earnings_calendar]",
+          "GIS revenue estimate: 4708064000 (~$4.71B) \u2014 [source: FMP earnings_calendar]",
+          "GIS date: 2026-12-17 \u2014 [source: FMP earnings_calendar]"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
-        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
+        "source_url": "https://site.financialmodelingprep.com/developer/docs#earning-calendar",
+        "source_notes": "https://site.financialmodelingprep.com/developer/docs#earning-calendar"
       }
     ]
   }

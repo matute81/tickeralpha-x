@@ -1,191 +1,203 @@
 {
-  "updated_at": "2026-12-17T22:58:18-05:00",
+  "updated_at": "2026-12-18T22:54:25-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-17",
-    "generated_at": "2026-12-17T22:56:33-05:00",
-    "draft_path": "drafts/2026-12-17-am.md",
+    "session_date": "2026-12-18",
+    "generated_at": "2026-12-18T22:52:49-05:00",
+    "draft_path": "drafts/2026-12-18-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "US jobless claims 181K vs 194K est.",
+        "title": "Michigan sentiment 56.4 tops 55.8 estimate",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Initial jobless claims: 181K actual vs 194K estimate (prior week 195K).\n\nThat is the weekly count of people filing for unemployment benefits for the first time \u2014 a read on how fast layoffs are happening.\n\n4-week average: 187K vs 189K estimate (prior 192.25K).\n\nContinuing claims: 1,683K vs 1,673K estimate (prior 1,653K).\n\nThat line tracks people still on unemployment rolls after the first filing.\n\nThe release hit at 8:30 a.m.\nET on Dec. 17 alongside housing figures from the same report window.\n\nDid you expect claims to land this far under the consensus?",
+        "body": "December Michigan consumer sentiment: 56.4 actual vs 55.8 estimate.\n\nPrior month: 51.5 \u2014 a 4.9-point step up in the headline reading.\n\nThe survey tracks how households feel about jobs, inflation, and big purchases; it is one of the last high-impact U.S. mood prints before year-end.\n\nBenchmarks at the prior close:\n\n- $SPY proxy ^GSPC +1.5% to 7,304.71\n- ^IXIC +1.9% to 24,888.18\n- ^VIX -14.7% to 17.39\n\nCoverage tied the session to firmer consumer mood alongside tech leadership.\n\nWhat do you watch first when sentiment jumps but inflation worries still show up in the survey detail?",
         "skip_reason": "",
         "supporting_data": [
-          "Initial Jobless Claims (Dec/12): 181K actual, 194K estimate, 195K previous \u2014 source: FMP economic_calendar",
-          "Jobless Claims 4-Week Average: 187K actual, 189K estimate, 192.25K previous \u2014 source: FMP economic_calendar",
-          "Continuing Jobless Claims (Dec/05): 1,683K actual, 1,673K estimate, 1,653K previous \u2014 source: FMP economic_calendar"
+          "Michigan Consumer Sentiment (Dec) actual: 56.4 \u2014 source: FMP economic_calendar",
+          "Michigan Consumer Sentiment (Dec) estimate: 55.8 \u2014 source: FMP economic_calendar",
+          "Michigan Consumer Sentiment previous: 51.5 \u2014 source: FMP economic_calendar",
+          "S&P 500 (^GSPC) change: +1.5% \u2014 source: FMP indexes",
+          "S&P 500 (^GSPC) price: 7,304.71 \u2014 source: FMP indexes",
+          "Nasdaq Composite (^IXIC) change: +1.9% \u2014 source: FMP indexes",
+          "Nasdaq Composite (^IXIC) price: 24,888.18 \u2014 source: FMP indexes",
+          "VIX change: -14.7% \u2014 source: FMP indexes",
+          "VIX price: 17.39 \u2014 source: FMP indexes"
         ],
-        "source_url": "https://www.youtube.com/watch?v=nPHpYz5sEvM",
-        "source_notes": "https://www.youtube.com/watch?v=nPHpYz5sEvM"
+        "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+        "source_notes": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
       },
       {
-        "title": "November housing permits \u22128.2% MoM",
+        "title": "U.S. adds 47 firms to trade blacklist",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Building permits (Nov): 1.191M vs 1.315M estimate (Oct 1.297M).\n\nPermits MoM: \u22128.2% vs +0.9% estimate (prior month \u22127.2%).\n\nPermits are local-government approvals to begin construction \u2014 a forward look at upcoming homebuilding.\n\nHousing starts (Nov): 1.191M vs 1.255M estimate (Oct 1.282M).\n\nStarts MoM: \u22127.1% vs \u22122.2% estimate (prior month +7.1%).\n\nStarts measure when construction actually begins on new homes.\n\nAll figures were released Dec. 17 at 8:30 a.m.\nET.\n\nWhich line matters more to you \u2014 permits or starts?",
+        "body": "The administration placed dozens of companies on the trade blacklist that blocks U.S. firms from supplying them without a license.\n\nReporting put the count at 47 targets, framed as a response to criticism over policing of A.I. and related exports.\n\nA separate wire story tied the wave to chip and cloud names, after Commerce Secretary Howard Lutnick\u2019s testimony on chip-smuggling pressure.\n\nThe move is policy, not a single earnings print \u2014 it affects who can buy U.S. semiconductors, software, and cloud services under export rules.\n\nNo index line item in the feed attributes today\u2019s whole move to this headline alone.\n\nHow do you separate headline risk on tech trade rules from what showed up in the prior session\u2019s index levels?",
         "skip_reason": "",
         "supporting_data": [
-          "Building Permits (Nov): 1.191M actual, 1.315M estimate, 1.297M previous \u2014 source: FMP economic_calendar",
-          "Building Permits MoM (Nov): \u22128.2% actual, +0.9% estimate, \u22127.2% previous \u2014 source: FMP economic_calendar",
-          "Housing Starts (Nov): 1.191M actual, 1.255M estimate, 1.282M previous \u2014 source: FMP economic_calendar",
-          "Housing Starts MoM (Nov): \u22127.1% actual, \u22122.2% estimate, +7.1% previous \u2014 source: FMP economic_calendar"
+          "Entity-list expansion: 47 targets \u2014 source: FMP news (NYTimes)",
+          "Policy focus: A.I. export restrictions \u2014 source: FMP news (NYTimes)",
+          "Additional coverage: chip and cloud firms added \u2014 source: FMP news (WSJ)"
         ],
-        "source_url": "https://www.youtube.com/watch?v=nPHpYz5sEvM",
-        "source_notes": "https://www.youtube.com/watch?v=nPHpYz5sEvM"
+        "source_url": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+        "source_notes": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
       },
       {
-        "title": "BOJ hike, Nikkei up 1.2%",
+        "title": "Margin debt down 6.1% in November",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Bank of Japan raised interest rates, per Reuters coverage dated Dec. 17.\n\nHeadline: yen pared its advance and Nikkei futures extended gains slightly after the BOJ rate hike.\n\nNikkei 225: +1.2% to 60,488.83 (session in the feed).\n\nThat index tracks 225 large listed companies in Tokyo.\n\nReuters also cited Goldman Sachs on shipping: costs are expected to stay elevated until the Mideast conflict ends.\n\nOil exposure in the feed: $USO +2.8% to 136.02 (US oil fund, prior session).\n\nHow much are you tracking BOJ decisions vs US data this week?",
+        "body": "Margin debt \u2014 money investors borrow against portfolios to buy more stock \u2014 dropped 6.1% in November.\n\nVersus a year earlier, that debt pile is still up 12.1%.\n\nAfter adjusting for inflation, real margin debt was down 5.6% month over month and up 8.1% year over year.\n\nThat mix means less leverage on the margin at the end of November, but a higher stock than a year ago on a nominal basis.\n\nThe same session that carried this read also saw broad U.S. indexes higher at the close:\n\n- ^GSPC +1.5% to 7,304.71\n- ^DJI +1.2% to 49,574.63\n\nDo you treat margin debt as a coincident indicator with the index, or something that only shows up with a lag?",
         "skip_reason": "",
         "supporting_data": [
-          "Nikkei 225 (^N225): +1.2%, 60,488.83 \u2014 source: FMP indexes/overseas",
-          "USO (United States Oil Fund): +2.8%, 136.02 \u2014 source: FMP cross_asset",
-          "News headline (BOJ/yen/Nikkei): Reuters, published 2026-12-17 \u2014 source: FMP news"
+          "Margin debt November change: -6.1% \u2014 source: FMP news (Seeking Alpha)",
+          "Margin debt year-over-year change: +12.1% \u2014 source: FMP news (Seeking Alpha)",
+          "Real margin debt month-over-month: -5.6% \u2014 source: FMP news (Seeking Alpha)",
+          "Real margin debt year-over-year: +8.1% \u2014 source: FMP news (Seeking Alpha)",
+          "S&P 500 (^GSPC) change: +1.5% \u2014 source: FMP indexes",
+          "Dow Jones (^DJI) change: +1.2% \u2014 source: FMP indexes",
+          "Dow Jones (^DJI) price: 49,574.63 \u2014 source: FMP indexes"
         ],
-        "source_url": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/",
-        "source_notes": "https://www.reuters.com/markets/asia/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-2026-12-18/"
+        "source_url": "https://seekingalpha.com/article/4979119-margin-debt-down-6-1-percent-in-november",
+        "source_notes": "https://seekingalpha.com/article/4979119-margin-debt-down-6-1-percent-in-november"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-17",
-    "generated_at": "2026-12-17T22:57:17-05:00",
-    "draft_path": "drafts/2026-12-17.md",
+    "session_date": "2026-12-18",
+    "generated_at": "2026-12-18T22:53:27-05:00",
+    "draft_path": "drafts/2026-12-18.md",
     "errors": [],
     "slots": [
       {
-        "title": "Nvidia closes up 11.8% as AI trade rebounds",
+        "title": "S&P +1.5% as sentiment hits 56.4",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$NVDA +11.8% to 137.77.\n\nThe Nasdaq Composite rose 4.2% to 24,424.71 on the same close.\n\nBarron\u2019s framed the session as the AI trade roaring back after Lutnick\u2019s testimony, with chip names leading.\n\n$SOXL, the 3x daily semiconductor bull ETF, was up 25.4% to 45.10 in heavy trading.\n\nWhich megacap chip name moved most on your screen today?",
+        "body": "The S&P 500 finished at 7,304.71, up 108.11 points (+1.5%).\n\nThe Nasdaq Composite led majors at 24,888.18 (+1.9%).\n\nThe Dow Jones Industrial Average rose to 49,574.63 (+1.2%).\n\nThe December Michigan consumer sentiment print (a monthly survey of how households feel about the economy) reported **actual 56.4** versus **estimate 55.8** and **previous 51.5**, released at 15:00 ET.\n\nThe CBOE Volatility Index ($VIX) settled at 17.39, down 2.99 points (-14.7%) from 20.38.\n\nWhich major index move surprised you more today\u2014the Nasdaq\u2019s pace or the drop in the fear gauge?",
         "skip_reason": "",
         "supporting_data": [
-          "NVDA change: +11.8% \u2014 FMP actives / quote",
-          "NVDA price: 137.77 \u2014 FMP actives",
-          "^IXIC: 24,424.71, +4.2% \u2014 FMP indexes ^IXIC",
-          "SOXL: 45.10, +25.4% \u2014 FMP actives"
+          "S&P 500 close: 7,304.71 (+1.5%) \u2014 source: FMP indexes (^GSPC)",
+          "Nasdaq Composite close: 24,888.18 (+1.9%) \u2014 source: FMP indexes (^IXIC)",
+          "Dow close: 49,574.63 (+1.2%) \u2014 source: FMP indexes (^DJI)",
+          "Michigan Consumer Sentiment (Dec) actual: 56.4; estimate: 55.8; previous: 51.5 \u2014 source: FMP economic_calendar",
+          "VIX close: 17.39 (-14.7%) \u2014 source: FMP indexes (^VIX)"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-ai-bounce-indexes-higher-e02ccc5a",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-ai-bounce-indexes-higher-e02ccc5a"
+        "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+        "source_notes": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
       },
       {
-        "title": "Micron up 7.2% after EPS and revenue beat",
+        "title": "Carnival +6.5% after EPS beats",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$MU +7.2% to 859.81.\n\nEPS actual: 39.93 vs estimate 38.50.\n\nRevenue actual: $63.61B vs estimate $62.28B.\n\nVolume: 48.3M shares.\n\nBarron\u2019s noted Micron testing momentum as the AI-linked chip group bounced.\n\nDid you weigh the print against the single-day move?",
+        "body": "$CCL closed at $31.25, up $1.91 (+6.5%).\n\nSession range: $29.96\u2013$31.77; prior close $29.34.\n\nEarnings for Dec. 18 showed **EPS actual $0.24** vs **EPS estimate $0.22**.\n\n**Revenue actual $6.463B** vs **revenue estimate ~$6.471B**.\n\nVolume: 75,401,685 shares.\n\nCruise names rode a strong consumer-cyclical tape\u2014NASDAQ Consumer Cyclical sector average change **+2.5%** on the session.\n\nDo you weight the EPS beat or the revenue shortfall more when you read this print?",
         "skip_reason": "",
         "supporting_data": [
-          "MU price: 859.81 \u2014 FMP mega_caps",
-          "MU changesPercentage: +7.2% \u2014 FMP mega_caps",
-          "epsActual: 39.93 \u2014 FMP earnings_calendar MU",
-          "epsEstimated: 38.50 \u2014 FMP earnings_calendar MU",
-          "revenueActual: 63613000000 \u2014 FMP earnings_calendar MU",
-          "revenueEstimated: 62280090000 \u2014 FMP earnings_calendar MU",
-          "MU volume: 48325541 \u2014 FMP mega_caps"
+          "CCL price: $31.25 (+6.5%) \u2014 source: FMP mega_caps / earnings_calendar",
+          "CCL EPS actual: 0.24; EPS estimated: 0.22 \u2014 source: FMP earnings_calendar",
+          "CCL revenue actual: 6,463,000,000; revenue estimated: 6,470,777,000 \u2014 source: FMP earnings_calendar",
+          "Consumer Cyclical sector average change: +2.5% \u2014 source: FMP sectors (rounded from 2.53)",
+          "CCL volume: 75,401,685 \u2014 source: FMP mega_caps"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-ai-bounce-indexes-higher-e02ccc5a",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-ai-bounce-indexes-higher-e02ccc5a"
+        "source_url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6",
+        "source_notes": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6"
       },
       {
-        "title": "AMD up 11.6% in chip-led session",
+        "title": "Microsoft +2.9% in a +2.2% tech tape",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$AMD +11.6% to 507.18.\n\nPeer moves on the same close:\n\n- $TSM +7.1% to 357.07\n\n- $GOOG +5.1% to 275.29\n\n- $META +3.8% to 703.80\n\nNASDAQ Technology sector average change: +2.9%.\n\nWSJ reported Asian stocks firmer amid rekindled investor appetite for the AI trade.\n\nHow much of today\u2019s move was group beta vs single-name flow for you?",
+        "body": "The NASDAQ **Technology** sector averaged **+2.2%** for the session.\n\nMegacap chips and platforms moved with the group:\n\n- $MSFT +2.9% to $452.15\n\n- $AAPL +2.7% to $337.76\n\n- $NVDA +2.5% to $141.22\n\n- $AMD +1.1% to $512.84\n\n$MSFT traded between $441.78 and $453.75 on volume of 62,141,773 shares.\n\nThe Nasdaq Composite itself finished at 24,888.18 (+1.9%).\n\nWhich of these large-cap tech moves stood out to you on the tape today?",
         "skip_reason": "",
         "supporting_data": [
-          "AMD: 507.18, +11.6% \u2014 FMP mega_caps",
-          "TSM: 357.07, +7.1% \u2014 FMP mega_caps",
-          "GOOG: 275.29, +5.1% \u2014 FMP mega_caps",
-          "META: 703.80, +3.8% \u2014 FMP mega_caps",
-          "Technology sector averageChange: 2.9% \u2192 +2.9% \u2014 FMP sectors"
+          "Technology sector average change: +2.2% \u2014 source: FMP sectors (rounded from 2.15)",
+          "MSFT: $452.15 (+2.9%) \u2014 source: FMP mega_caps",
+          "AAPL: $337.76 (+2.7%) \u2014 source: FMP mega_caps",
+          "NVDA: $141.22 (+2.5%) \u2014 source: FMP mega_caps",
+          "AMD: $512.84 (+1.1%) \u2014 source: FMP mega_caps",
+          "Nasdaq Composite: 24,888.18 (+1.9%) \u2014 source: FMP indexes (^IXIC)"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d",
-        "source_notes": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d"
+        "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+        "source_notes": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b"
       },
       {
-        "title": "U.S. close \u2014 December 17, 2026",
+        "title": "U.S. close \u2014 December 18, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The S&P 500 closed up 3.2% at 7,193.92, a 219.84-point gain from the prior session\u2019s 6,974.08.\nThe index traded between 7,055.47 and 7,195.71.\n\nThe Nasdaq Composite led the majors, up 4.2% at 24,424.71 (+976.21 points).\nThe Dow Jones Industrial Average rose 2.2% to 48,973.79, and the Russell 2000 gained 2.3% to 2,667.86.\n\nThe VIX fell 14.3% to 20.38 from 23.77, with an intraday low of 20.05\u2014volatility eased as equities rallied.\n\nAt 1:30 p.m.\nEastern, initial jobless claims printed 181K versus a 194K estimate (prior 195K).\nThe four-week average was 187K vs an 189K estimate.\nContinuing claims were 1,683K vs a 1,673K estimate.\n\nHousing data the same release window showed November housing starts at 1.191M vs a 1.255M estimate, with month-over-month starts down 7.1%.\nBuilding permits were 1.191M vs 1.315M estimated, down 8.2% month over month.\n\nCommunication Services (+2.4%) and Technology (+2.9%) were among the stronger NASDAQ sector averages; Utilities rose 2.7% and Industrials 2.2%.\nHealthcare lagged with a +0.4% sector average.\nBasic Materials averaged +0.6%.\n\nChip and megacap tech names dominated the tape:\n- $NVDA +11.8% to 137.77\n- $AMD +11.6% to 507.18\n- $MU +7.2% to 859.81\n- $TSM +7.1% to 357.07\n- $AMZN +3.7% to 259.43\n- $META +3.8% to 703.80\n- $TSLA +3.4% to 376.03\n\nEarnings with reported actuals included Micron (EPS 39.93 vs 38.50 est; revenue ~$63.61B vs ~$62.28B est), CarMax (EPS 0.76 vs 0.42 est; revenue ~$6.68B), Cintas (EPS 1.41 vs 1.37 est), General Mills (EPS 1.06 vs 0.94 est), Nike (EPS 0.37 vs 0.39 est; revenue ~$11.02B vs ~$11.11B est), and FactSet (EPS 5.25 vs 5.01 est; shares still closed down 2.4% at 295.31).\n$KMX finished +13.9% at 56.29.\n\nTreasury yields on the session date showed the 10-year at 5.0% and the 2s10s spread at 0.18 percentage points.\nGold futures eased 1.0% to 3,696.20.\nThe U.S. Oil Fund (USO) rose 2.8% to 136.02.\nBrent crude was little changed at 89.51 (\u22120.2%).\nThe dollar-proxy UUP slipped 0.5% to 30.34.\nBitcoin was down 0.2% at 44,675.43.\n\nOverseas benchmarks were firmer into the next session: Nikkei 225 +1.2% at 60,490.15, FTSE 100 +0.9% at 10,596.25, and Hang Seng +0.8% at 22,039.00.",
+        "body": "U.S. cash equities ended Dec. 18 higher across the major benchmarks.\nThe S&P 500 settled at 7,304.71, up 108.11 points (+1.5%), with an intraday span of 7,181.06 to 7,317.13.\nThe Nasdaq Composite outpaced at 24,888.18 (+1.9%, +468.00 points), while the Dow Jones Industrial Average finished at 49,574.63 (+1.2%).\nThe Russell 2000 rose to 2,687.17 (+0.7%).\n\nThe session\u2019s economic release was the University of Michigan\u2019s December consumer sentiment survey: **actual 56.4**, **estimate 55.8**, **previous 51.5** (15:00 ET, high impact).\nThat reading is a household-confidence gauge, not a direct spending report, but it printed above consensus on the same day equities advanced.\n\nVolatility declined sharply.\nThe VIX closed at 17.39, down 2.99 points (-14.7%) from 20.38, with a session high of 21.19 and low of 17.15.\nRisk assets and large-cap indexes finished firm as the fear index eased.\n\nSector performance on NASDAQ tilted toward cyclical and growth-heavy groups.\nConsumer Cyclical led at **+2.5%** average change, followed by Industrials **+1.8%**, Energy **+1.8%**, Technology **+2.2%**, and Utilities **+2.0%**.\nHealthcare was essentially flat at **-0.1%**; Communication Services **+0.8%** and Financial Services **+0.8%** posted smaller gains.\n\nMegacap technology and platform names carried weight in the Nasdaq\u2019s outperformance.\nMicrosoft ($MSFT) closed at $452.15 (+2.9%).\nApple ($AAPL) at $337.76 (+2.7%).\nNVIDIA ($NVDA) at $141.22 (+2.5%) on volume of 375,444,553 shares.\nAmazon ($AMZN) at $264.38 (+1.9%).\nAlphabet Class A ($GOOGL) at $282.49 (+0.9%) and Class C ($GOOG) at $278.61 (+1.2%).\nAdvanced Micro Devices ($AMD) at $512.84 (+1.1%).\n\nConsumer-facing equities matched the cyclical sector tone.\nPepsiCo ($PEP) at $139.37 (+2.1%).\nWalmart ($WMT) at $121.78 (+1.4%).\nMastercard ($MA) at $654.80 (+1.4%).\nIn energy, Exxon Mobil ($XOM) at $154.21 (+2.7%) aligned with the Energy sector\u2019s **+1.8%** average move.\nUnitedHealth ($UNH) slipped to $347.28 (-0.5%); Eli Lilly ($LLY) at $1,315.88 (-0.7%).\n\nEarnings after the close featured two NYSE names with large price reactions.\nCarnival ($CCL) reported **EPS $0.24** vs **estimate $0.22** and **revenue ~$6.463B** vs **estimate ~$6.471B**, closing at $31.25 (+6.5%).\nDarden Restaurants ($DRI) reported **EPS $2.21** vs **estimate $2.26** with **revenue ~$3.287B** vs **estimate ~$3.273B**, yet finished at $245.37 (+6.0%), matching its session high of $250.53.\n\nTreasury yields on Dec. 18 showed a 10-year at **5.0%**, a 2-year at **4.8%**, and a 2s10s spread of **0.17** percentage points.\nCross-asset moves included gold futures unchanged at $3,677.90; Brent crude at $90.02 (+0.4%); the Invesco dollar bull fund proxy (UUP) at $30.49 (+0.5%); EUR/USD at 1.07 (-0.5%); and Bitcoin at $46,868.48 (+2.6%).\n\nOverseas indexes also finished higher ahead of or alongside the U.S. session: Nikkei 225 at 60,482.35 (+1.2%), FTSE 100 at 10,684.84 (+0.8%), Hang Seng at 22,006.64 (+0.6%), with the Germany ETF proxy (EWG) at $39.36 (+0.3%). U.S. headline flow included Commerce Department entity-list actions affecting chip and cloud firms and continued discussion of AI trade dynamics, without tying any single headline to every individual stock move in the data set.",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC: 7,193.92, +3.2%, change 219.84 \u2014 FMP indexes",
-          "^IXIC: 24,424.71, +4.2% \u2014 FMP indexes",
-          "^DJI: 48,973.79, +2.2% \u2014 FMP indexes",
-          "^RUT: 2,667.86, +2.3% \u2014 FMP indexes",
-          "^VIX: 20.38, \u221214.3% \u2014 FMP indexes",
-          "Jobless claims actual: 181K \u2014 FMP economic_calendar",
-          "Housing starts: 1.191M \u2014 FMP economic_calendar",
-          "treasury year10: 4.99 \u2014 FMP treasury",
-          "spread_2s10s: 0.18 \u2014 FMP treasury",
-          "gold: 3,696.20, \u22121.0% \u2014 FMP cross_asset",
-          "NVDA, AMD, MU, TSM, earnings rows \u2014 FMP mega_caps / earnings_calendar"
+          "S&P 500: 7,304.71 (+1.5%) \u2014 source: FMP indexes (^GSPC)",
+          "Nasdaq: 24,888.18 (+1.9%) \u2014 source: FMP indexes (^IXIC)",
+          "Michigan sentiment: 56.4 / 55.8 / 51.5 \u2014 source: FMP economic_calendar",
+          "VIX: 17.39 (-14.7%) \u2014 source: FMP indexes (^VIX)",
+          "Sector averages (Consumer Cyclical, Technology, Energy, Healthcare) \u2014 source: FMP sectors",
+          "CCL & DRI prices and earnings \u2014 source: FMP mega_caps / earnings_calendar",
+          "Treasury 10Y 5.0%, 2Y 4.8%, spread_2s10s 0.17 \u2014 source: FMP treasury",
+          "Gold, Brent, UUP, EURUSD, BTC \u2014 source: FMP cross_asset",
+          "Overseas: ^N225, ^FTSE, ^HSI, EWG \u2014 source: FMP overseas"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quotes/index?symbol=^GSPC",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quotes/index?symbol=^GSPC"
+        "source_url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6",
+        "source_notes": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-17",
-    "generated_at": "2026-12-17T22:58:18-05:00",
-    "draft_path": "drafts/2026-12-17-week-ahead.md",
+    "session_date": "2026-12-18",
+    "generated_at": "2026-12-18T22:54:25-05:00",
+    "draft_path": "drafts/2026-12-18-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Carnival reports Friday, EPS est. $0.22",
+        "title": "Carnival, Darden EPS land before weekend",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$CCL reports Friday, Dec. 18.\n\nConsensus EPS: $0.22.\n\nRevenue estimate: about $6.47B.\n\nThe print sums up ticket sales, onboard spending, and how full ships ran versus a year ago.\n\nResults typically drop after the US cash session; the date is when the quarter\u2019s numbers are scheduled to land.\n\nWhich line item do you watch first on cruise earnings \u2014 occupancy, pricing, or costs?",
+        "body": "$CCL reported EPS of $0.24 versus a $0.22 estimate.\n\nRevenue came in at about $6.46B versus roughly $6.47B estimated.\n\n$DRI posted EPS of $2.21 versus a $2.26 estimate.\n\nRevenue was about $3.29B versus roughly $3.27B estimated.\n\nBoth are cruise and sit-down dining reads on travel and consumer spending.\n\nNeither number tells you what happens next \u2014 only what the companies printed on Dec. 18.\n\nNext week\u2019s sessions are the first stretch to see how those figures trade through the tape without Friday\u2019s earnings headline.\n\nWhich line item are you tracking first \u2014 $CCL revenue or $DRI EPS versus estimate?\n\n#earnings",
         "skip_reason": "",
         "supporting_data": [
-          "EPS estimate (CCL): 0.22 \u2014 source: FMP earnings_calendar",
-          "Revenue estimate (CCL): $6.47B (6,470,777,000 USD) \u2014 source: FMP earnings_calendar",
-          "Report date (CCL): 2026-12-18 \u2014 source: FMP earnings_calendar"
-        ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
-      },
-      {
-        "title": "Darden set for Friday, EPS est. $2.26",
-        "status": "ready",
-        "kind": "x_idea",
-        "body": "$DRI is scheduled for Friday, Dec. 18.\n\nEPS estimate: $2.26.\n\nRevenue estimate: about $3.27B.\n\nThe report is a snapshot of sit-down dining demand \u2014 checks, guest counts, and costs across Darden\u2019s brands.\n\nThat is the next large-cap name on the FMP earnings calendar after the Dec. 17 slate.\n\nDo you treat restaurant earnings as a consumer-spending print or a company-specific story?",
-        "skip_reason": "",
-        "supporting_data": [
-          "EPS estimate (DRI): 2.26 \u2014 source: FMP earnings_calendar",
-          "Revenue estimate (DRI): $3.27B (3,272,951,000 USD) \u2014 source: FMP earnings_calendar",
-          "Report date (DRI): 2026-12-18 \u2014 source: FMP earnings_calendar"
-        ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
-      },
-      {
-        "title": "Dec. 18 closes week with two NYSE earners",
-        "status": "ready",
-        "kind": "x_idea",
-        "body": "The calendar\u2019s last day in this week window is Friday, Dec. 18.\n\nTwo NYSE names are still slated to report:\n\n- $CCL \u2014 EPS est. $0.22, revenue est. ~$6.47B\n\n- $DRI \u2014 EPS est. $2.26, revenue est. ~$3.27B\n\nUS data already on the board for the week included Nov. housing starts and building permits and the Dec. 12 jobless-claims figures, all released Dec. 17 at 1:30 p.m.\nET.\n\nIndexes finished the Dec. 17 session at 7,193.92 on the S&P 500 (+3.2%) and 24,424.71 on the Nasdaq Composite (+4.2%) before that final earnings day.\n\nWhat else is on your watchlist once this week\u2019s scheduled prints are done?",
-        "skip_reason": "",
-        "supporting_data": [
-          "CCL EPS estimate: 0.22 \u2014 source: FMP earnings_calendar",
-          "CCL revenue estimate: $6.47B \u2014 source: FMP earnings_calendar",
+          "CCL EPS actual: 0.24 \u2014 source: FMP earnings_calendar",
+          "CCL EPS estimate: 0.22 (rounded $0.22) \u2014 source: FMP earnings_calendar",
+          "CCL revenue actual: 6,463,000,000 \u2014 source: FMP earnings_calendar",
+          "CCL revenue estimate: 6,470,777,000 \u2014 source: FMP earnings_calendar",
+          "DRI EPS actual: 2.21 \u2014 source: FMP earnings_calendar",
           "DRI EPS estimate: 2.26 \u2014 source: FMP earnings_calendar",
-          "DRI revenue estimate: $3.27B \u2014 source: FMP earnings_calendar",
-          "Week end (calendar window): 2026-12-18 \u2014 source: FMP_DATA week_end",
-          "^GSPC close: 7,193.92 (+3.2%) \u2014 source: FMP indexes",
-          "^IXIC close: 24,424.71 (+4.2%) \u2014 source: FMP indexes",
-          "Housing starts (Nov): 1.191M (est. 1.255M) \u2014 released 2026-12-17 13:30:00 \u2014 source: FMP economic_calendar",
-          "Initial jobless claims (Dec/12): 181K (est. 194K) \u2014 released 2026-12-17 13:30:00 \u2014 source: FMP economic_calendar"
+          "DRI revenue actual: 3,287,300,000 \u2014 source: FMP earnings_calendar",
+          "DRI revenue estimate: 3,272,951,000 \u2014 source: FMP earnings_calendar",
+          "Report dates: 2026-12-18 \u2014 source: FMP earnings_calendar"
         ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
+        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
+      },
+      {
+        "title": "December Michigan sentiment prints at 56.4",
+        "status": "ready",
+        "kind": "x_idea",
+        "body": "US Michigan Consumer Sentiment (December) was on the calendar for Dec. 18 at 3:00 p.m.\nET.\n\nThe survey asks households how they feel about the economy and their finances \u2014 a plain read on consumer mood, not a spending total.\n\nThe feed shows an actual reading of 56.4.\n\nThe estimate in the feed was 55.8.\n\nThe prior reading was 51.5.\n\nThat resolves the December print; the open question for the next trading week is how that 56.4 sits against other recent demand data already in the feed.\n\nNo outcome is implied \u2014 only what printed and when it hit the calendar.\n\nWhat do you compare sentiment against first when the tape reopens?\n\n#economy",
+        "skip_reason": "",
+        "supporting_data": [
+          "Event: Michigan Consumer Sentiment (Dec) \u2014 source: FMP economic_calendar",
+          "Date/time: 2026-12-18 15:00:00 \u2014 source: FMP economic_calendar",
+          "Actual: 56.4 \u2014 source: FMP economic_calendar",
+          "Estimate: 55.8 \u2014 source: FMP economic_calendar",
+          "Previous: 51.5 \u2014 source: FMP economic_calendar",
+          "Impact: High \u2014 source: FMP economic_calendar"
+        ],
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
+      },
+      {
+        "title": "CarMax EPS $0.76 vs $0.42 estimate",
+        "status": "ready",
+        "kind": "x_idea",
+        "body": "$KMX earnings in the feed are dated Dec. 17.\n\nEPS actual: $0.76.\n\nEPS estimate: $0.42.\n\nRevenue actual: about $6.68B.\n\nRevenue estimate: about $6.69B.\n\nCarMax is a used-vehicle retailer \u2014 the report is a window on used-car demand and pricing, not broad employment data.\n\nThe report date has passed; what remains for the week ahead is how that EPS and revenue pair trade against the rest of the consumer stack in the feed.\n\nThe numbers describe what was reported, not where the stock goes.\n\nDoes $KMX belong in the same conversation as Friday\u2019s dining and cruise prints for you?\n\n#earnings",
+        "skip_reason": "",
+        "supporting_data": [
+          "KMX EPS actual: 0.76 \u2014 source: FMP earnings_calendar",
+          "KMX EPS estimate: 0.42 (rounded $0.42) \u2014 source: FMP earnings_calendar",
+          "KMX revenue actual: 6,680,302,000 \u2014 source: FMP earnings_calendar",
+          "KMX revenue estimate: 6,692,911,000 \u2014 source: FMP earnings_calendar",
+          "Report date: 2026-12-17 \u2014 source: FMP earnings_calendar"
+        ],
+        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar"
       }
     ]
   }

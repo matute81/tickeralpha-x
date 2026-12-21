@@ -1,201 +1,185 @@
 {
-  "updated_at": "2026-12-19T22:42:15-05:00",
+  "updated_at": "2026-12-20T22:59:35-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-19",
-    "generated_at": "2026-12-19T22:40:24-05:00",
-    "draft_path": "drafts/2026-12-19-am.md",
+    "session_date": "2026-12-20",
+    "generated_at": "2026-12-20T22:57:51-05:00",
+    "draft_path": "drafts/2026-12-20-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "Core PPI +0.4% vs 0.2% est.",
+        "title": "Senate passes chip export security bill",
         "status": "ready",
         "kind": "x_idea",
-        "body": "November core PPI, prices producers charge minus food and energy, came in at +0.4% month over month.\n\nEconomists had expected +0.2%.\n\nHeadline PPI fell 0.1% month over month and was up 5.7% from a year earlier.\n\nRetail sales were flat in the same period.\n\nThe prints were summarized in Friday\u2019s week-in-review coverage alongside the tech-led rebound in major indexes.\n\nWhich inflation line do you watch first \u2014 headline PPI, core PPI, or retail sales?",
+        "body": "The Senate passed the Chip Security Act, aimed at tightening semiconductor export controls and restricting access to advanced AI chips.\n\nBloomberg framed the vote alongside bipartisan concern over enforcement of existing rules.\n\nThe bill sits in the macro and policy lane \u2014 chips and AI supply chains touch large caps across the index, not one name.\n\nMonday\u2019s U.S. calendar includes the Chicago Fed National Activity Index for November (prior reading: -0.06).\n\nWhat part of the chip export story are you tracking \u2014 policy text, enforcement, or supply-chain names?",
         "skip_reason": "",
         "supporting_data": [
-          "Core PPI month over month: +0.4% \u2014 [source: Seeking Alpha week in review, FMP news feed]",
-          "Core PPI forecast: +0.2% \u2014 [source: Seeking Alpha week in review, FMP news feed]",
-          "Headline PPI month over month: -0.1% \u2014 [source: Seeking Alpha week in review, FMP news feed]",
-          "Headline PPI year over year: +5.7% \u2014 [source: Seeking Alpha week in review, FMP news feed]",
-          "Retail sales: flat \u2014 [source: Seeking Alpha week in review, FMP news feed]"
+          "Event: Senate passage of Chip Security Act (semiconductor / AI chip export controls) \u2014 [source: FMP news feed, Bloomberg]",
+          "Chicago Fed National Activity Index (Nov) previous: -0.06 \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://seekingalpha.com/article/4979163-week-in-review-dec-18-2026-ai-roars-back-oil-spikes-silver-merges",
-        "source_notes": "https://seekingalpha.com/article/4979163-week-in-review-dec-18-2026-ai-roars-back-oil-spikes-silver-merges"
+        "source_url": "https://www.youtube.com/watch?v=39LCzNnrquw",
+        "source_notes": "https://www.youtube.com/watch?v=39LCzNnrquw"
       },
       {
-        "title": "SEC ends 2005 trade-through rule",
+        "title": "Chicago Fed index due Monday at 8:30",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The SEC on December 18 rescinded Rule 611, the 2005 \u201ctrade-through\u201d restriction on U.S. stocks.\n\nThe rule had barred filling orders at prices worse than the best displayed quotes on other exchanges.\n\nThe repeal becomes effective 180 days after it is published in the Federal Register.\n\nCoverage framed it as a structural change to how U.S. equity orders can be routed and matched.\n\nDid you know this rule existed before this week\u2019s vote?",
+        "body": "Monday 8:30 a.m.\nEastern: Chicago Fed National Activity Index for November.\n\nThe calendar shows a prior reading of -0.06 and an estimate of 0.2.\n\nThe index bundles production, income, employment, and sales into one monthly score \u2014 a positive print means activity above trend, negative means below.\n\nIt is a medium-impact U.S. release, not the same as CPI or jobs, but it lands ahead of a short holiday week.\n\nBill auctions are also on the calendar Monday afternoon (3-month estimate 4.2% yield area; 6-month prior 4.4%).\n\nDo you treat this index as a warm-up print or mostly noise before the holidays?",
         "skip_reason": "",
         "supporting_data": [
-          "Action date: December 18, 2026 \u2014 [source: StockAnalysis, FMP news feed]",
-          "Rule rescinded: Rule 611 (trade-through) \u2014 [source: StockAnalysis, FMP news feed]",
-          "Effective timing: 180 days after Federal Register publication \u2014 [source: StockAnalysis, FMP news feed]"
+          "Chicago Fed National Activity Index (Nov) estimate: 0.2 \u2014 [source: FMP economic_calendar]",
+          "Chicago Fed National Activity Index (Nov) previous: -0.06 \u2014 [source: FMP economic_calendar]",
+          "3-Month Bill Auction estimate: 4.2% \u2014 [source: FMP economic_calendar]",
+          "6-Month Bill Auction previous: 4.4% \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://stockanalysis.com/news/sec-scraps-trade-through-rule/",
-        "source_notes": "https://stockanalysis.com/news/sec-scraps-trade-through-rule/"
+        "source_url": "https://www.barrons.com/articles/stock-futures-sunday-trading-7b88bb5e",
+        "source_notes": "https://www.barrons.com/articles/stock-futures-sunday-trading-7b88bb5e"
       },
       {
-        "title": "Trump Asia remarks on troops, chips",
+        "title": "Nikkei up 1.5% on AI sentiment",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Bloomberg weekend coverage focused on President Donald Trump\u2019s suggestion that he could withdraw U.S. troops from South Korea.\n\nThe same discussion linked his remarks on Taiwan\u2019s semiconductor industry to U.S. foreign policy and American AI ambitions.\n\nReporting also noted tension between Treasury Secretary Scott Bessent and other officials in the segment\u2019s broader Asia-policy thread.\n\nThe piece did not attach market index moves to those headlines in the feed.\n\nWhat part of U.S.\u2013Asia policy do you think markets price most directly \u2014 defense, trade, or semiconductors?",
+        "body": "Nikkei 225: +1.5% to 61,371.38 in the latest overseas session.\n\nWSJ tied early Monday strength in Asian equities to improved sentiment around artificial intelligence.\n\nAnother WSJ piece described Asian currencies consolidating against the dollar, with traders weighing expectations of further Fed rate increases \u2014 higher U.S. rates can pull capital toward dollar bonds.\n\nHang Seng: +0.9% to 22,201.00.\n\nFTSE 100: +0.8% to 10,684.84.\n\nU.S. indexes from the prior close: S&P 500 +1.5% to 7,301.33; Nasdaq Composite +1.9% to 24,888.18.\n\nWhich link matters more to you right now \u2014 AI-led equity moves abroad or currency moves vs. the dollar?",
         "skip_reason": "",
         "supporting_data": [
-          "Headline theme: Trump Asia policy, South Korea troops, Taiwan semiconductors \u2014 [source: Bloomberg Markets and Finance, FMP news feed]",
-          "Published: 2026-12-19 08:10:05 \u2014 [source: FMP news feed]"
+          "^N225 price: 61,371.38 \u2014 [source: FMP indexes/overseas ^N225]",
+          "^N225 changesPercentage: 1.5% \u2014 [source: FMP indexes/overseas ^N225]",
+          "^HSI price: 22,201.00; changesPercentage: 0.9% \u2014 [source: FMP overseas ^HSI]",
+          "^FTSE price: 10,684.84; changesPercentage: 0.8% \u2014 [source: FMP overseas ^FTSE]",
+          "^GSPC price: 7,301.33; changesPercentage: 1.5% \u2014 [source: FMP indexes ^GSPC]",
+          "^IXIC price: 24,888.18; changesPercentage: 1.9% \u2014 [source: FMP indexes ^IXIC]"
         ],
-        "source_url": "https://www.youtube.com/watch?v=W_LgPzL2F2s",
-        "source_notes": "https://www.youtube.com/watch?v=W_LgPzL2F2s"
+        "source_url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd",
+        "source_notes": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-19",
-    "generated_at": "2026-12-19T22:41:21-05:00",
-    "draft_path": "drafts/2026-12-19.md",
+    "session_date": "2026-12-20",
+    "generated_at": "2026-12-20T22:58:43-05:00",
+    "draft_path": "drafts/2026-12-20.md",
     "errors": [],
     "slots": [
       {
-        "title": "Nasdaq +1.9% as VIX drops 14.7%",
+        "title": "Tesla closes up 4.6% at 393.33",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Nasdaq Composite closed at 24,888.18, up 468.00 points (+1.9%) on the session.\n\nThe S&P 500 finished at 7,301.33, up 104.73 points (+1.5%).\n\nThe Dow Jones Industrial Average rose 600.84 points (+1.2%) to 49,574.63.\n\nThe VIX settled at 17.39, down 2.99 points (-14.7%) from the prior close of 20.38.\n\nCoverage of the week framed the S&P 500\u2019s advance as a rebound week for growth and high-beta names, with technology among the leadership groups in that narrative.\n\nWhich index level are you tracking into the next session?",
+        "body": "$TSLA +4.6% to 393.33.\n\nThe stock traded between 374.59 and 393.73 on the day.\n\nAmong the megacap names in the dataset, that was the steepest percentage change at the close.\n\nWhich large-cap move caught your eye besides this one?",
         "skip_reason": "",
         "supporting_data": [
-          "Nasdaq close: 24,888.18 \u2014 FMP indexes ^IXIC",
-          "Nasdaq change: +1.9% \u2014 FMP indexes ^IXIC changesPercentage",
-          "Nasdaq point change: +468.00 \u2014 FMP indexes ^IXIC change",
-          "S&P 500 close: 7,301.33 \u2014 FMP indexes ^GSPC",
-          "S&P 500 change: +1.5% \u2014 FMP indexes ^GSPC changesPercentage",
-          "Dow close: 49,574.63 \u2014 FMP indexes ^DJI",
-          "Dow change: +1.2% \u2014 FMP indexes ^DJI changesPercentage",
-          "VIX close: 17.39 \u2014 FMP indexes ^VIX",
-          "VIX change: -14.7% \u2014 FMP indexes ^VIX changesPercentage",
-          "VIX point change: -2.99 \u2014 FMP indexes ^VIX change"
+          "TSLA change: +4.6% \u2014 FMP mega_caps / EOD quote",
+          "TSLA price: 393.33 \u2014 FMP mega_caps",
+          "TSLA day range: 374.59\u2013393.73 \u2014 FMP mega_caps"
         ],
-        "source_url": "https://seekingalpha.com/article/4979199-the-1-minute-market-report-december-19-2026",
-        "source_notes": "https://seekingalpha.com/article/4979199-the-1-minute-market-report-december-19-2026"
+        "source_url": "https://financialmodelingprep.com/api/v3/quote/TSLA",
+        "source_notes": "https://financialmodelingprep.com/api/v3/quote/TSLA"
       },
       {
-        "title": "Microsoft +2.9% to 452.15",
+        "title": "ASML up 2.7% after U.S. tech session",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$MSFT closed at 452.15, up 12.95 (+2.9%) on the session.\n\nThe session range ran from 441.78 to 453.75.\n\n$AAPL rose 9.03 (+2.7%) to 337.76.\n\n$GOOGL rose 2.57 (+0.9%) to 282.49.\n\nThe Nasdaq Composite finished +1.9% at 24,888.18 in the same session.\n\nWhere does megacap tech sit on your Friday close screen?",
+        "body": "$ASML +2.7% to 1,434.43.\n\nJapanese equities were described as higher in early trade, led by electronics and technology, tied in coverage to gains in U.S. technology shares on Friday.\n\nOther chip-linked quotes in the same dataset also closed higher:\n\n- $NVDA +2.5% to 141.22\n- $MSFT +2.9% to 452.15\n\nDoes equipment ($ASML) or chips ($NVDA) tell you more about Friday\u2019s tape?",
         "skip_reason": "",
         "supporting_data": [
-          "MSFT close: 452.15 \u2014 FMP mega_caps MSFT",
-          "MSFT change: +2.9% \u2014 FMP mega_caps MSFT changesPercentage",
-          "MSFT point change: +12.95 \u2014 FMP mega_caps MSFT change",
-          "MSFT day low / high: 441.78 / 453.75 \u2014 FMP mega_caps MSFT",
-          "AAPL close: 337.76, +2.7% \u2014 FMP mega_caps AAPL",
-          "GOOGL close: 282.49, +0.9% \u2014 FMP mega_caps GOOGL",
-          "Nasdaq: 24,888.18, +1.9% \u2014 FMP indexes ^IXIC"
+          "ASML change: +2.7% \u2014 FMP mega_caps",
+          "ASML price: 1,434.43 \u2014 FMP mega_caps",
+          "NVDA change: +2.5%, price 141.22 \u2014 FMP mega_caps / actives",
+          "MSFT change: +2.9%, price 452.15 \u2014 FMP mega_caps"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/MSFT",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/MSFT"
+        "source_url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592",
+        "source_notes": "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592"
       },
       {
-        "title": "Exxon +2.7% with Brent at 90.02",
+        "title": "Anthropic quote up 12.8% on heavy activity",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$XOM closed at 154.21, up 4.08 (+2.7%) on the session.\n\nBrent crude settled at 90.02, up 0.36 (+0.4%).\n\nThe United States Oil Fund ($USO proxy in the tape) closed at 136.62, up 0.6 (+0.4%).\n\nEnergy was not the only gainers\u2019 lane that day:\n\n- $NVDA +2.5% to 141.22\n- $AMZN +1.9% to 264.38\n\nDo you tie oil names to Brent on your close checklist?",
+        "body": "$ANT +12.8% to 155.07.\n\nThe symbol sat atop the injected \u201cactives\u201d list by percentage change.\n\nCoverage quoted Nasdaq\u2019s president on how SpaceX and Anthropic\u2019s path toward listing fits the exchange\u2019s role for next-generation firms.\n\nA related active name in the data:\n\n- $SPCX +1.0% to 154.00\n\nHow much do you follow pre-IPO or newly tracked names versus index members?",
         "skip_reason": "",
         "supporting_data": [
-          "XOM close: 154.21 \u2014 FMP mega_caps XOM",
-          "XOM change: +2.7% \u2014 FMP mega_caps XOM changesPercentage",
-          "Brent close: 90.02 \u2014 FMP cross_asset brent",
-          "Brent change: +0.4% \u2014 FMP cross_asset brent changesPercentage",
-          "USO close: 136.62, +0.4% \u2014 FMP cross_asset wti",
-          "NVDA: 141.22, +2.5% \u2014 FMP mega_caps NVDA",
-          "AMZN: 264.38, +1.9% \u2014 FMP mega_caps AMZN"
+          "ANT change: +12.8% \u2014 FMP actives",
+          "ANT price: 155.07 \u2014 FMP actives",
+          "SPCX change: +1.0%, price 154.00 \u2014 FMP actives"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/XOM",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/XOM"
+        "source_url": "https://www.youtube.com/watch?v=56lH7gkW2H4",
+        "source_notes": "https://www.youtube.com/watch?v=56lH7gkW2H4"
       },
       {
         "title": "U.S. close \u2014 December 19, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The S&P 500 closed at 7,301.33, up 104.73 points (+1.5%), with an intraday span of 7,181.06 to 7,317.13.\n\nThe Nasdaq Composite led the major US benchmarks at 24,888.18, up 468.00 (+1.9%), after trading between 24,312.74 and 24,897.03.\n\nThe Dow Jones Industrial Average rose 600.84 (+1.2%) to 49,574.63, while the Russell 2000 added 19.31 (+0.7%) to 2,687.17.\n\nThe VIX finished at 17.39, down 2.99 (-14.7%) from 20.38, with a session low of 17.15 and high of 21.19.\n\nNo entries appeared in the injected economic or earnings calendars for this recap window, so the tape summary is price- and cross-asset-driven only.\n\nMegacap technology and growth names mostly advanced:\n- $MSFT +2.9% to 452.15\n- $AAPL +2.7% to 337.76\n- $NVDA +2.5% to 141.22\n- $AMZN +1.9% to 264.38\n- $META +1.2% to 712.46\n\n$AMD finished +1.1% at 512.84; $GOOG rose +1.2% to 278.61 and $GOOGL +0.9% to 282.49.\n\nFinancials and payments names participated in the up session:\n- $JPM +1.1% to 304.23\n- $BAC +1.0% to 46.56\n- $V +1.1% to 428.21\n- $MA +1.4% to 654.80\n\n$COST rose +2.1% to 1,041.02; $XOM gained +2.7% to 154.21 alongside firmer oil quotes.\n\nHealthcare heavyweights were mixed:\n- $LLY -0.7% to 1,315.88\n- $UNH -0.5% to 347.28\n\nwhile $JNJ rose +0.5% to 254.11.\n\n$CRM slipped -1.0% to 157.66 among the injected megacap decliners.\n\nOn the most-active list, $ANT showed +12.8% to 155.07; $NVDA and $AAPL also ranked among actives with the same closes as above.\n\nOverseas indexes in the bundle closed higher: Nikkei 225 +1.2% to 60,482.35, FTSE 100 +0.8% to 10,684.84, Hang Seng +0.6% to 22,006.60, and the Germany proxy ETF (EWG) +0.3% to 39.36.\n\nGold futures were unchanged at 3,677.90 on the injected snapshot.\nBrent crude settled at 90.02 (+0.4%); the oil fund proxy closed at 136.62 (+0.4%).\nThe dollar proxy (UUP) rose +0.5% to 30.49 while EUR/USD was -0.5% at 1.07.\nBitcoin (BTCUSD) closed at 46,402.56, down 635.51 (-1.4%).\n\nTreasury yields in the injected set are dated 2026-12-18: the 10-year at 5.0% and the 2s10s spread at 0.17 percentage points.",
+        "body": "The S&P 500 finished at 7,301.33, up 104.73 points (+1.5%), with an intraday range of 7,181.06 to 7,317.13.\n\nThe Nasdaq Composite rose 1.9% to 24,888.18 (+468.00 points); the Dow Jones Industrial Average gained 1.2% to 49,574.63 (+600.84).\n\nThe Russell 2000 added 0.7% to 2,687.17.\n\nThe VIX fell 14.7% to 17.39 (down 2.99 points from 20.38), with a session low of 17.15 and high of 21.19.\n\n$TSLA led megacap percentage change in the set at +4.6% (393.33).\n$AAPL closed +2.7% at 337.76.:\n- $MSFT +2.9% to 452.15\n- $NVDA +2.5% to 141.22\n- $ASML +2.7% to 1,434.43\n\nEnergy-linked megacaps also closed higher: $XOM +2.7% to 154.21 and $CVX +1.9% to 200.57.\n\nConsumer staples in the bundle moved up:\n- $PEP +2.1% to 139.37\n- $PG +1.4% to 174.28\n\n$LLY slipped 0.7% to 1,315.88.\n$TSM edged down 0.6% to 355.06.\n\nOn the actives list, $ANT showed +12.8% to 155.07; $NVDA and $AAPL also appeared among heavily traded names in the feed.\n\nBrent crude (BZUSD) settled at 88.27, down 1.9% (-1.75).\nThe U.S. Oil Fund ($USO) closed at 136.62, up 0.4%.\nGold (GCUSD) was unchanged at 3,677.90.\n\nThe dollar proxy ($UUP) rose 0.5% to 30.49.\nBitcoin (BTCUSD) fell 1.9% to 45,529.97.\n\nTreasury yields in the snapshot (dated 2026-12-18) showed the 10-year at 5.0% and the 2s10s spread at 0.17 percentage points.\n\nOverseas indexes in the package were higher: Nikkei 225 +1.4% to 61,332.86, FTSE 100 +0.8% to 10,684.84, Hang Seng +0.9% to 22,203.51; the Germany ETF proxy (EWG) +0.3% to 39.36.",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC: 7,301.33, +1.5% \u2014 FMP indexes ^GSPC",
-          "^IXIC: 24,888.18, +1.9% \u2014 FMP indexes ^IXIC",
-          "^DJI: 49,574.63, +1.2% \u2014 FMP indexes ^DJI",
-          "^RUT: 2,687.17, +0.7% \u2014 FMP indexes ^RUT",
-          "^VIX: 17.39, -14.7% \u2014 FMP indexes ^VIX",
-          "Mega caps and cross-asset figures as cited \u2014 FMP mega_caps / cross_asset / overseas / treasury",
-          "^N225: 60,482.35, +1.2% \u2014 FMP overseas ^N225",
-          "BTCUSD: 46,402.56, -1.4% \u2014 FMP cross_asset btc",
-          "year10: 5.0%, spread_2s10s: 0.17 \u2014 FMP treasury"
+          "^GSPC: 7,301.33, +1.5% \u2014 FMP indexes",
+          "^IXIC: 24,888.18, +1.9% \u2014 FMP indexes",
+          "^DJI: 49,574.63, +1.2% \u2014 FMP indexes",
+          "^RUT: 2,687.17, +0.7% \u2014 FMP indexes",
+          "^VIX: 17.39, -14.7% \u2014 FMP indexes",
+          "TSLA, AAPL, MSFT, NVDA, ASML, XOM, CVX, PEP, PG, LLY, TSM \u2014 FMP mega_caps",
+          "ANT, NVDA, AAPL \u2014 FMP actives",
+          "BZUSD: 88.27, -1.9%; USO: 136.62, +0.4%; GCUSD: 3,677.90, 0.0% \u2014 FMP cross_asset",
+          "UUP: 30.49, +0.5%; BTCUSD: 45,529.97, -1.9% \u2014 FMP cross_asset",
+          "Treasury 10y: 5.0%; spread_2s10s: 0.17 \u2014 FMP treasury",
+          "^N225, ^FTSE, ^HSI, EWG \u2014 FMP overseas"
         ],
-        "source_url": "https://seekingalpha.com/article/4979163-week-in-review-dec-18-2026-ai-roars-back-oil-spikes-silver-merges",
-        "source_notes": "https://seekingalpha.com/article/4979163-week-in-review-dec-18-2026-ai-roars-back-oil-spikes-silver-merges"
+        "source_url": "https://tickeralpha.ai",
+        "source_notes": "https://tickeralpha.ai"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-19",
-    "generated_at": "2026-12-19T22:42:15-05:00",
-    "draft_path": "drafts/2026-12-19-week-ahead.md",
+    "session_date": "2026-12-20",
+    "generated_at": "2026-12-20T22:59:35-05:00",
+    "draft_path": "drafts/2026-12-20-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Paychex reports Tuesday, EPS est. $1.28",
+        "title": "ADP payrolls land Tuesday at 1:15 p.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$PAYX reports Tuesday, 2026-12-22.\n\nConsensus EPS: $1.28.\n\nRevenue estimate: about $1.62B.\n\nPaychex runs payroll and HR services for employers \u2014 the print is a read on small- and mid-sized business hiring and wage bills.\n\nNYSE-listed; market cap near $39.1B in the calendar data.\n\nMarkets reopen Monday 2026-12-21 after Friday\u2019s rally (S&P 500 +1.5% to 7,301.33).\n\nWhat part of the payroll story are you tracking this holiday week?",
+        "body": "ADP Employment Change (December) \u2014 Tuesday, Dec. 22, 1:15 p.m.\nET.\n\nThe report counts net private-sector jobs added or lost; the prior release showed 1.25K (thousands).\n\nIt is a separate survey from the Bureau of Labor Statistics jobs report and often moves around month to month.\n\nMarkets treat it as an early temperature check on hiring heading into year-end.\n\nWhich labor print do you watch first \u2014 ADP or the official jobs report?",
         "skip_reason": "",
         "supporting_data": [
-          "PAYX EPS estimate: 1.28 \u2014 [source: FMP earnings_calendar]",
-          "PAYX revenue estimate: 1621652000 (~$1.62B) \u2014 [source: FMP earnings_calendar]",
-          "PAYX report date: 2026-12-22 \u2014 [source: FMP earnings_calendar]",
-          "PAYX market cap: 39090163800 (~$39.1B) \u2014 [source: FMP earnings_calendar]",
-          "S&P 500 close: 7,301.33 (+1.5%) \u2014 [source: FMP indexes ^GSPC]"
+          "ADP Employment Change (Dec) date/time: 2026-12-22 13:15:00 \u2014 [source: FMP economic_calendar]",
+          "Prior ADP reading: 1.25K \u2014 [source: FMP economic_calendar]",
+          "Impact: High \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://site.financialmodelingprep.com/developer/docs/stock-earnings-calendar-api",
-        "source_notes": "https://site.financialmodelingprep.com/developer/docs/stock-earnings-calendar-api"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       },
       {
-        "title": "Core PCE inflation lands Wednesday 8:30 a.m.",
+        "title": "Consumer confidence estimate 101.6 on Tuesday",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Wednesday 2026-12-23, 8:30 a.m.\nET: November personal income, spending, and PCE inflation.\n\nCore PCE (year over year) estimate: 3.3% \u2014 same as the prior 3.3% print in the calendar.\n\nCore PCE (month over month) estimate: 0.2% vs prior 0.3%.\n\nHeadline PCE (year over year) estimate: 3.7% vs prior 3.8%.\n\nPersonal spending (month over month) estimate: 0.3% \u2014 matching the prior 0.3%.\n\nPCE tracks what households actually paid, not just sticker prices \u2014 it is the benchmark the Fed cites for inflation goals.\n\nSame release window also includes durable goods orders (November): total MoM estimate 0.1%, ex-transport 0.3%.\n\nWhich line in the PCE report do you watch first?",
+        "body": "CB Consumer Confidence (December) \u2014 Tuesday, Dec. 22, 3:00 p.m.\nET.\n\nConsensus estimate: 101.6.\n\nPrior month: 103.3.\n\nThe index summarizes survey answers on business conditions, the job market, and spending plans\u2014higher readings mean more optimism, lower readings mean more caution.\n\nThe print lands after Tuesday morning\u2019s ADP payroll release.\n\nWhen confidence and jobs data disagree, which do you weigh more for your own read on spending?",
         "skip_reason": "",
         "supporting_data": [
-          "Core PCE Price Index YoY estimate: 3.3% (previous 3.3%) \u2014 [source: FMP economic_calendar]",
-          "Core PCE Price Index MoM estimate: 0.2% (previous 0.3%) \u2014 [source: FMP economic_calendar]",
-          "PCE Price Index YoY estimate: 3.7% (previous 3.8%) \u2014 [source: FMP economic_calendar]",
-          "Personal Spending MoM estimate: 0.3% (previous 0.3%) \u2014 [source: FMP economic_calendar]",
-          "Release date/time: 2026-12-23 13:30:00 (calendar timestamp) \u2014 [source: FMP economic_calendar]",
-          "Durable Goods Orders MoM estimate: 0.1% \u2014 [source: FMP economic_calendar]",
-          "Durable Goods Orders Ex Transp MoM estimate: 0.3% \u2014 [source: FMP economic_calendar]"
+          "CB Consumer Confidence (Dec) estimate: 101.6 \u2014 [source: FMP economic_calendar]",
+          "CB Consumer Confidence (Dec) previous: 103.3 \u2014 [source: FMP economic_calendar]",
+          "Release time: 2026-12-22 15:00:00 \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276",
-        "source_notes": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       },
       {
-        "title": "New home sales print Wednesday at 3 p.m.",
+        "title": "Jobless claims bundle on Christmas Eve",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Tuesday 2026-12-22, 3:00 p.m.\nET: Conference Board Consumer Confidence (December).\n\nEstimate: 101.6 vs prior 103.3 \u2014 a survey of how households feel about jobs and spending.\n\nTuesday 1:15 p.m.\nET: ADP employment change (December) \u2014 private payrolls; the calendar lists prior 1.25 in thousands (unit K) with no consensus estimate in the feed.\n\nWednesday 2026-12-23, 3:00 p.m.\nET: November new home sales.\n\nVolume estimate: 0.66M units vs prior 0.701M.\n\nMonth-over-month change estimate: -5.8% vs prior +14.2%.\n\nThe sales figures count signed contracts on newly built homes \u2014 a direct read on mortgage rates and builder demand in a shortened holiday week (calendar week 2026-12-21 through 2026-12-25).\n\nThursday 2026-12-24 has only a morning jobless-claims bundle in the data; U.S. equity markets are typically thin that day.\n\nHousing volume or the confidence number \u2014 which resolves first on your calendar?",
+        "body": "U.S. jobless claims (week of Dec. 19) \u2014 Wednesday, Dec. 24, 8:30 a.m.\nET.\n\nInitial Jobless Claims:\n- Estimate: 190K\n- Prior: 181K\n\nContinuing Jobless Claims (Dec. 12):\n- Estimate: 1,695K\n- Prior: 1,683K\n\nJobless Claims 4-Week Average:\n- Estimate: 186K\n- Prior: 187K\n\nInitial claims count new filings for unemployment benefits; continuing claims count people still receiving benefits\u2014together they track how fast layoffs are showing up in the data.\n\nThe release hits the same morning as the early Christmas Eve stock close.\n\nDo you treat holiday-week claims as noisier, or still worth the read?",
         "skip_reason": "",
         "supporting_data": [
-          "CB Consumer Confidence estimate: 101.6 (previous 103.3) \u2014 [source: FMP economic_calendar]",
-          "CB Consumer Confidence date: 2026-12-22 15:00:00 \u2014 [source: FMP economic_calendar]",
-          "ADP Employment Change date: 2026-12-22 13:15:00; previous 1.25 (unit K) \u2014 [source: FMP economic_calendar]",
-          "New Home Sales (Nov) estimate: 0.66M (previous 0.701M) \u2014 [source: FMP economic_calendar]",
-          "New Home Sales MoM estimate: -5.8% (previous 14.2%) \u2014 [source: FMP economic_calendar]",
-          "New Home Sales date: 2026-12-23 15:00:00 \u2014 [source: FMP economic_calendar]",
-          "week_start / week_end: 2026-12-21 / 2026-12-25 \u2014 [source: FMP_DATA mode week-ahead]"
+          "Initial Jobless Claims estimate: 190K \u2014 [source: FMP economic_calendar]",
+          "Initial Jobless Claims previous: 181K \u2014 [source: FMP economic_calendar]",
+          "Continuing Jobless Claims estimate: 1,695K \u2014 [source: FMP economic_calendar]",
+          "Continuing Jobless Claims previous: 1,683K \u2014 [source: FMP economic_calendar]",
+          "Jobless Claims 4-Week Average estimate: 186K \u2014 [source: FMP economic_calendar]",
+          "Jobless Claims 4-Week Average previous: 187K \u2014 [source: FMP economic_calendar]",
+          "Release date/time: 2026-12-24 13:30:00 \u2014 [source: FMP economic_calendar]"
         ],
-        "source_url": "https://site.financialmodelingprep.com/developer/docs/economics-calendar-api",
-        "source_notes": "https://site.financialmodelingprep.com/developer/docs/economics-calendar-api"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       }
     ]
   }

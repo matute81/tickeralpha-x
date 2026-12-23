@@ -5,118 +5,114 @@ FMP brief: `data/2026-12-22-week-ahead.json`
 
 ---
 
-## Core PCE lands Wednesday at 8:30 a.m.
+## Core PCE estimate 3.3% YoY Wednesday
 
 **Status:** ready
 **Suggested window:** Stream 3 — Next week preview
 
-**Short Summary:** On December 23, the U.S. publishes November spending, income, durable-goods orders, and the PCE inflation gauges—including core PCE year over year, which the Fed watches closely—with consensus at 3.3% versus 3.3% last time.
+**Short Summary:** On Wednesday morning the U.S. publishes November spending and inflation figures, including the core PCE index—the inflation gauge the Federal Reserve weighs heavily—with year-over-year core PCE estimated unchanged at 3.3%.
 
 ### Post Body
 
-Wednesday, December 23, 8:30 a.m.
-ET: a stack of November numbers hits together.
+November personal spending and income land Wednesday at 8:30 a.m.
+ET, in the same release as PCE inflation.
 
-Core PCE price index YoY—the Fed’s preferred inflation read—is estimated at 3.3%, same as the prior 3.3% print.
+Headline PCE prices: +0% month over month estimated, after +0.3% in October; +3.7% year over year estimated, after +3.8%.
 
-Core PCE MoM estimate: 0.2% (previous 0.3%).
+Core PCE (prices excluding food and energy): +0.2% MoM estimated, after +0.3%; +3.3% YoY estimated, matching October’s +3.3%.
 
-Headline PCE YoY estimate: 3.7% (previous 3.8%).
+Personal income MoM: +0.3% estimated, after +0.7%.
+Personal spending MoM: +0.3% estimated, after +0.3%.
 
-Personal income MoM estimate: 0.3% (previous 0.7%).
+That bundle is the main scheduled read on consumer prices and demand before the Christmas holiday.
 
-Personal spending MoM estimate: 0.3% (previous 0.3%).
-
-Durable goods orders MoM estimate: -0.5% (previous 0.2%).
-
-That bundle resolves how much households earned, spent, and ordered—and how prices moved—before markets break for Christmas.
-
-Which line in that 8:30 a.m. release do you watch first?
+Which line in the release do you watch first—headline PCE, core PCE, or spending?
 
 ### Supporting Data
 
-- Core PCE Price Index YoY (Nov) estimate: 3.3% — [source: FMP economic_calendar]
-- Core PCE Price Index YoY (Nov) previous: 3.3% — [source: FMP economic_calendar]
-- Core PCE Price Index MoM (Nov) estimate: 0.2% — [source: FMP economic_calendar]
-- Core PCE Price Index MoM (Nov) previous: 0.3% — [source: FMP economic_calendar]
-- PCE Price Index YoY (Nov) estimate: 3.7% — [source: FMP economic_calendar]
-- PCE Price Index YoY (Nov) previous: 3.8% — [source: FMP economic_calendar]
-- Personal Income MoM (Nov) estimate: 0.3% — [source: FMP economic_calendar]
-- Personal Income MoM (Nov) previous: 0.7% — [source: FMP economic_calendar]
-- Personal Spending MoM (Nov) estimate: 0.3% — [source: FMP economic_calendar]
-- Personal Spending MoM (Nov) previous: 0.3% — [source: FMP economic_calendar]
-- Durable Goods Orders MoM (Nov) estimate: -0.5% — [source: FMP economic_calendar]
-- Durable Goods Orders MoM (Nov) previous: 0.2% — [source: FMP economic_calendar]
-- Release date/time: 2026-12-23 13:30:00 — [source: FMP economic_calendar]
+- Core PCE Price Index YoY (Nov) estimate: 3.3% — FMP economic_calendar
+- Core PCE Price Index YoY (Nov) previous: 3.3% — FMP economic_calendar
+- Core PCE Price Index MoM (Nov) estimate: 0.2% — FMP economic_calendar
+- PCE Price Index YoY (Nov) estimate: 3.7% — FMP economic_calendar
+- PCE Price Index MoM (Nov) estimate: 0% — FMP economic_calendar
+- Personal Spending MoM (Nov) estimate: 0.3% — FMP economic_calendar
+- Personal Income MoM (Nov) estimate: 0.3% — FMP economic_calendar
+- Release time: 2026-12-23 13:30:00 — FMP economic_calendar
 
-**Source URL:** https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8
+**Source URL:** https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a
 
 ---
 
-## New home sales print Wednesday at 10:00 a.m.
+## New home sales pegged at 0.66M Wednesday
 
 **Status:** ready
 **Suggested window:** Stream 3 — Next week preview
 
-**Short Summary:** November new home sales are due December 23 with a consensus of 0.66 million units and a month-over-month change estimate of -5.8%, after October’s 0.701 million and +14.2% MoM.
+**Short Summary:** The Census report on November new home sales is due Wednesday at 10:00 a.m. ET, with the consensus at 0.66 million units versus 0.701 million in October and a month-over-month change estimate of -5.8%.
 
 ### Post Body
 
-Wednesday, December 23, 10:00 a.m.
-ET: November new home sales (units sold, not starts).
+November new home sales print Wednesday at 10:00 a.m.
+ET.
 
-Consensus level: 0.66 million (previous 0.701 million).
+Level estimate: 0.66 million units (annual rate).
+Prior month: 0.701 million.
 
-Month-over-month change estimate: -5.8% (previous +14.2%).
+Month-over-month change estimate: -5.8%.
+Prior MoM reading: +14.2%.
 
-The release marks how many newly built homes sold in November—demand for new construction in one number.
+The release measures contract signings on newly built homes—a separate slice from existing-home resales.
 
-It lands the same day as the 8:30 a.m. spending and inflation package, so housing and consumption data resolve back-to-back.
+It lands the same day as the PCE and spending bundle at 8:30 a.m.
+ET.
 
-Do you treat new home sales as a housing signal or a rate-sensitivity read?
+Do you track new home sales for volume, or mainly for the MoM swing?
 
 ### Supporting Data
 
-- New Home Sales (Nov) estimate: 0.66 M — [source: FMP economic_calendar]
-- New Home Sales (Nov) previous: 0.701 M — [source: FMP economic_calendar]
-- New Home Sales MoM (Nov) estimate: -5.8% — [source: FMP economic_calendar]
-- New Home Sales MoM (Nov) previous: 14.2% — [source: FMP economic_calendar]
-- Release date/time: 2026-12-23 15:00:00 — [source: FMP economic_calendar]
+- New Home Sales (Nov) estimate: 0.66 M — FMP economic_calendar
+- New Home Sales (Nov) previous: 0.701 M — FMP economic_calendar
+- New Home Sales MoM (Nov) estimate: -5.8% — FMP economic_calendar
+- New Home Sales MoM (Nov) previous: 14.2% — FMP economic_calendar
+- Release time: 2026-12-23 15:00:00 — FMP economic_calendar
 
-**Source URL:** https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8
+**Source URL:** https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a
 
 ---
 
-## Paychex reports with $1.28 EPS estimate
+## Initial jobless claims estimate 190K Dec. 24
 
 **Status:** ready
 **Suggested window:** Stream 3 — Next week preview
 
-**Short Summary:** Paychex ($PAYX) is on the earnings calendar for December 22 with EPS estimated at $1.28 and revenue estimated at about $1.62 billion.
+**Short Summary:** On Christmas Eve at 8:30 a.m. ET the Labor Department posts weekly unemployment insurance filings, with initial claims estimated at 190,000 versus 181,000 in the prior week.
 
 ### Post Body
 
-$PAYX — Paychex, Inc. — earnings are scheduled for December 22 (NASDAQ).
+Weekly jobless claims are scheduled for Wednesday, Dec. 24, at 8:30 a.m.
+ET—a holiday-shortened week for many desks.
 
-EPS estimate: $1.28.
+Initial jobless claims (week ended Dec. 19): 190,000 estimated.
+Prior week: 181,000.
 
-Revenue estimate: $1.62 billion ($1,621,652,000 in the feed).
+Continuing claims (week ended Dec. 12): 1,695,000 estimated.
+Prior week: 1,683,000.
 
-Payroll and HR services results tie to how many businesses are paying workers and using outsourced payroll—useful read on small- and mid-size employer activity.
+Four-week average of initial claims: 186,000 estimated.
+Prior four-week average: 187,000.
 
-It is the only name on this week’s injected earnings calendar (week window December 21–25).
+The figures count new filings for unemployment benefits and how many people remain on continuing aid— a high-frequency labor read with a thin calendar around the holiday.
 
-The S&P 500 finished the prior session at 7,349.16 (+0.7%) as holiday-week schedules thin out.
-
-What do you look for in a payroll processor’s quarter—revenue growth or client counts?
+Initial claims, continuing claims, or the four-week average—which do you treat as the signal?
 
 ### Supporting Data
 
-- $PAYX EPS estimate: 1.28 — [source: FMP earnings_calendar]
-- $PAYX revenue estimate: 1621652000 USD — [source: FMP earnings_calendar]
-- $PAYX earnings date: 2026-12-22 — [source: FMP earnings_calendar]
-- $PAYX market cap: 38253610800 — [source: FMP earnings_calendar]
-- S&P 500 (^GSPC) price: 7,349.16 — [source: FMP indexes]
-- S&P 500 (^GSPC) changesPercentage: 0.7% — [source: FMP indexes]
+- Initial Jobless Claims (Dec/19) estimate: 190 K — FMP economic_calendar
+- Initial Jobless Claims (Dec/19) previous: 181 K — FMP economic_calendar
+- Continuing Jobless Claims (Dec/12) estimate: 1,695 K — FMP economic_calendar
+- Continuing Jobless Claims (Dec/12) previous: 1,683 K — FMP economic_calendar
+- Jobless Claims 4-Week Average (Dec/19) estimate: 186 K — FMP economic_calendar
+- Jobless Claims 4-Week Average (Dec/19) previous: 187 K — FMP economic_calendar
+- Release time: 2026-12-24 13:30:00 — FMP economic_calendar
 
-**Source URL:** https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6
+**Source URL:** https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf

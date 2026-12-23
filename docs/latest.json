@@ -1,204 +1,209 @@
 {
-  "updated_at": "2026-12-22T00:36:08-05:00",
+  "updated_at": "2026-12-22T23:50:10-05:00",
   "morning": {
     "mode": "morning",
     "session_date": "2026-12-22",
-    "generated_at": "2026-12-22T00:34:21-05:00",
+    "generated_at": "2026-12-22T23:48:42-05:00",
     "draft_path": "drafts/2026-12-22-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "House vote on AI chip export controls",
+        "title": "December confidence 92.2, far below 101.6 forecast",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The House is voting on artificial intelligence chip export controls, per Fox Business coverage on the session.\n\nThe segment ties the vote to congressional action on $NVDA-era semiconductor restrictions and export monitoring.\n\nPrior U.S. index close: $SPY proxy \u2014 S&P 500 +0.7% to 7,349.16.\n\nThin holiday-week trading was already in focus across Asia, with investors weighing how long the AI-led equity run can last.\n\nWhat export-control headlines are you tracking this week?",
+        "body": "December U.S. consumer confidence: 92.2.\n\nConsensus had been 101.6; November was 102.4.\n\nADP\u2019s December private payroll change: 4.75K (prior month: 2.75K).\n\nCoverage framed Tuesday as households sounding more worried even as spending data has stayed firm.\n\nWhich of those two signals do you weight more right now?",
         "skip_reason": "",
         "supporting_data": [
-          "S&P 500 changesPercentage: 0.7% \u2014 FMP indexes ^GSPC",
-          "S&P 500 price: 7,349.16 \u2014 FMP indexes ^GSPC",
-          "S&P 500 change: 47.83 \u2014 FMP indexes ^GSPC"
+          "CB Consumer Confidence (Dec) actual: 92.2 \u2014 FMP `economic_calendar`",
+          "CB Consumer Confidence (Dec) estimate: 101.6 \u2014 FMP `economic_calendar`",
+          "CB Consumer Confidence (Dec) previous: 102.4 \u2014 FMP `economic_calendar`",
+          "ADP Employment Change (Dec) actual: 4.75K \u2014 FMP `economic_calendar`",
+          "ADP Employment Change prior: 2.75K \u2014 FMP `economic_calendar`"
         ],
-        "source_url": "https://www.youtube.com/watch?v=F8IIF7P2nXs",
-        "source_notes": "https://www.youtube.com/watch?v=F8IIF7P2nXs"
+        "source_url": "https://www.youtube.com/watch?v=wslBHkdE_zo",
+        "source_notes": "https://www.youtube.com/watch?v=wslBHkdE_zo"
       },
       {
-        "title": "BofA, JPM capital rules held steady",
+        "title": "Trump questions chip curbs as Nasdaq drops 1.1%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Bank of America and JPMorgan Chase capital requirements were left unchanged ahead of a new Fed rule, the WSJ reported.\n\nThe piece notes both banks had faced pressure to hold more capital on their balance sheets under regulations set to bite around the new year.\n\nNo change in published requirement levels is the headline ahead of that rule shift.\n\nU.S. 10-year Treasury yield: 5.0% on the 2026-12-21 curve snapshot in the feed.\n\n2s10s spread: 0.16 percentage point \u2014 short rates below long, but not deeply inverted on this print.\n\nDoes bank capital regulation show up in how you read financials names?",
+        "body": "Nasdaq Composite: -1.1% to 24,745.98.\n\nS&P 500: -0.4% to 7,316.91.\n\nPresident Trump said the chip bill could harm the U.S. chip industry if it becomes law, per WSJ reporting on export restrictions and semiconductor shares.\n\nCongressional approval of A.I. chip controls also drew pushback abroad and hit global chip names in Tuesday\u2019s session, per NYT coverage.\n\nDoes policy headline risk or index level tell the clearer story for you?",
         "skip_reason": "",
         "supporting_data": [
-          "Treasury year10: 5.0% \u2014 FMP treasury",
-          "Treasury spread_2s10s: 0.16 \u2014 FMP treasury",
-          "Treasury date: 2026-12-21 \u2014 FMP treasury"
+          "Nasdaq Composite change: -1.1% \u2014 FMP `indexes` ^IXIC",
+          "Nasdaq Composite close: 24,745.98 \u2014 FMP `indexes` ^IXIC",
+          "S&P 500 change: -0.4% \u2014 FMP `indexes` ^GSPC",
+          "S&P 500 close: 7,316.91 \u2014 FMP `indexes` ^GSPC"
         ],
-        "source_url": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f",
-        "source_notes": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f"
+        "source_url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d",
+        "source_notes": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d"
       },
       {
-        "title": "Core PCE Nov due Dec. 23",
+        "title": "Wednesday PCE, durables on deck before holidays",
         "status": "ready",
         "kind": "x_idea",
-        "body": "November core PCE \u2014 personal spending inflation excluding food and energy, the measure the Fed watches most \u2014 is on the calendar for Dec. 23 at 8:30 a.m.\nET.\n\nConsensus in the feed: 3.3% year over year (prior 3.3%) and 0.2% month over month (prior 0.3%).\n\nSame window includes personal income and spending (each +0.3% month over month estimated), headline PCE at 3.7% year over year estimated, and durable goods orders (-0.5% month over month estimated).\n\nNew home sales for November are slated later that day (0.66M units estimated; prior 0.701M).\n\nHoliday weeks often bring lighter volume; the WSJ flagged choppy conditions as year-end approaches.\n\nWhich print in that stack matters most to you \u2014 inflation, spending, or factory orders?",
+        "body": "Wednesday (Dec. 23) brings a stack of U.S. macro prints before the holiday break.\n\nPCE Price Index YoY (Nov): prior 3.8%; estimate 3.7%.\n\nCore PCE Price Index YoY (Nov): prior 3.3%; estimate 3.3%.\n\nDurable Goods Orders MoM (Nov): prior 0.2%; estimate -0.5%.\n\nNew Home Sales (Nov): prior 0.701M; estimate 0.66M.\n\nAsian currencies were steady against the dollar ahead of these releases, per WSJ\u2019s pre-data wrap.\n\nWhich release on that list are you watching first?",
         "skip_reason": "",
         "supporting_data": [
-          "Core PCE Price Index YoY (Nov) estimate: 3.3% \u2014 FMP economic_calendar",
-          "Core PCE Price Index YoY (Nov) previous: 3.3% \u2014 FMP economic_calendar",
-          "Core PCE Price Index MoM (Nov) estimate: 0.2% \u2014 FMP economic_calendar",
-          "Core PCE Price Index MoM (Nov) previous: 0.3% \u2014 FMP economic_calendar",
-          "Personal Income MoM (Nov) estimate: 0.3% \u2014 FMP economic_calendar",
-          "Personal Spending MoM (Nov) estimate: 0.3% \u2014 FMP economic_calendar",
-          "PCE Price Index YoY (Nov) estimate: 3.7% \u2014 FMP economic_calendar",
-          "Durable Goods Orders MoM (Nov) estimate: -0.5% \u2014 FMP economic_calendar",
-          "New Home Sales (Nov) estimate: 0.66M \u2014 FMP economic_calendar",
-          "New Home Sales (Nov) previous: 0.701M \u2014 FMP economic_calendar"
+          "PCE Price Index YoY (Nov) previous: 3.8% \u2014 FMP `economic_calendar`",
+          "PCE Price Index YoY (Nov) estimate: 3.7% \u2014 FMP `economic_calendar`",
+          "Core PCE Price Index YoY (Nov) previous: 3.3% \u2014 FMP `economic_calendar`",
+          "Core PCE Price Index YoY (Nov) estimate: 3.3% \u2014 FMP `economic_calendar`",
+          "Durable Goods Orders MoM (Nov) previous: 0.2% \u2014 FMP `economic_calendar`",
+          "Durable Goods Orders MoM (Nov) estimate: -0.5% \u2014 FMP `economic_calendar`",
+          "New Home Sales (Nov) previous: 0.701M \u2014 FMP `economic_calendar`",
+          "New Home Sales (Nov) estimate: 0.66M \u2014 FMP `economic_calendar`"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8",
-        "source_notes": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8"
+        "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a",
+        "source_notes": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a"
       }
     ]
   },
   "close": {
     "mode": "close",
     "session_date": "2026-12-22",
-    "generated_at": "2026-12-22T00:35:14-05:00",
+    "generated_at": "2026-12-22T23:49:34-05:00",
     "draft_path": "drafts/2026-12-22.md",
     "errors": [],
     "slots": [
       {
-        "title": "S&P 500 adds 0.7% in rebound session",
+        "title": "Nasdaq \u22121.1% as chip names slip",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The S&P 500 closed at 7,349.16, up 47.83 points (+0.7%).\n\nThe Nasdaq Composite rose 0.5% to 25,017.28.\n\nThe Dow Jones Industrial Average gained 0.5% to 49,799.83.\n\nThe CBOE Volatility Index fell 2.2% to 17.00.\n\nCoverage framed the day as a continuation of last week\u2019s rebound, with megacap names among the leaders into the close.\n\nWhich index level are you tracking into year-end?",
+        "body": "The Nasdaq Composite closed down 1.1% at 24,745.98.\n\nThe S&P 500 finished off 0.4% at 7,316.91.\n\nCoverage tied the tech-heavy index weakness to semiconductor selling after Congress approved chip export measures headed for the president\u2019s desk.\n\n- $NVDA \u22124.6% to 134.93\n- $TSM \u22123.1% to 347.09\n- $AVGO \u22122.7% to 388.94\n\nThe Direxion 3\u00d7 semiconductor bull ETF $SOXL was down 13.8% to 38.15 on heavy volume in the active list.\n\nWhich chip name\u2019s move stood out to you on Tuesday?",
         "skip_reason": "",
         "supporting_data": [
-          "S&P 500: 7,349.16 (+0.7%) \u2014 FMP indexes ^GSPC",
-          "S&P 500 point change: +47.83 \u2014 FMP indexes ^GSPC",
-          "Nasdaq Composite: 25,017.28 (+0.5%) \u2014 FMP indexes ^IXIC",
-          "Dow Jones: 49,799.83 (+0.5%) \u2014 FMP indexes ^DJI",
-          "VIX: 17.00 (-2.2%) \u2014 FMP indexes ^VIX"
+          "Nasdaq Composite close: 24,745.98, \u22121.1% \u2014 FMP indexes ^IXIC",
+          "S&P 500 close: 7,316.91, \u22120.4% \u2014 FMP indexes ^GSPC",
+          "NVDA: 134.93, \u22124.6% \u2014 FMP mega_caps / actives",
+          "TSM: 347.09, \u22123.1% \u2014 FMP mega_caps",
+          "AVGO: 388.94, \u22122.7% \u2014 FMP mega_caps",
+          "SOXL: 38.15, \u221213.8% \u2014 FMP actives"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6"
+        "source_url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+        "source_notes": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
       },
       {
-        "title": "Broadcom up 2.4% among megacap chips",
+        "title": "Consumer confidence 92.2 vs 101.6 expected",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Broadcom ($AVGO) rose 2.4% to $399.79.\n\nMicrosoft ($MSFT) gained 1.5% to $458.76.\n\nNVIDIA ($NVDA) finished up 0.2% at $141.44 on heavy volume (234.6M shares).\n\nASML ($ASML) slid 1.8% to $1,408.56.\n\nThe Direxion Daily Semiconductor Bull 3X ETF ($SOXL) was down 2.3% to $44.24.\n\nChip-related pressure showed up overseas too, with the Nikkei 225 off 0.5% in coverage that cited weaker chip-linked shares.\n\nWhat\u2019s your read on chip names when the index is green but semis split?",
+        "body": "U.S. consumer confidence for December printed at 92.2 at 3:00 p.m.\nET.\n\nEconomists had expected 101.6.\n\nThe prior month\u2019s reading was 102.4.\n\nThe release is a monthly survey of how households view business conditions, jobs, and spending plans\u2014not retail sales themselves.\n\nThe S&P 500 still closed down 0.4% on the session, while the Dow Jones Industrial Average closed up 0.4% at 49,781.23.\n\nEarlier, ADP reported December private payrolls rose by 4.75K, versus 2.75K in the prior report.\n\nDo you weight sentiment surveys or payroll prints more for your read on the consumer?",
         "skip_reason": "",
         "supporting_data": [
-          "AVGO: $399.79 (+2.4%) \u2014 FMP mega_caps AVGO",
-          "MSFT: $458.76 (+1.5%) \u2014 FMP mega_caps MSFT",
-          "NVDA: $141.44 (+0.2%), volume 234,550,756 \u2014 FMP mega_caps NVDA",
-          "ASML: $1,408.56 (-1.8%) \u2014 FMP mega_caps ASML",
-          "SOXL: $44.24 (-2.3%) \u2014 FMP actives SOXL",
-          "Nikkei 225: 61,145.13 (-0.5%) \u2014 FMP overseas ^N225"
+          "CB Consumer Confidence (Dec) actual: 92.2 \u2014 FMP economic_calendar",
+          "Estimate: 101.6 \u2014 FMP economic_calendar",
+          "Previous: 102.4 \u2014 FMP economic_calendar",
+          "Dow Jones close: 49,781.23, +0.4% \u2014 FMP indexes ^DJI",
+          "S&P 500: 7,316.91, \u22120.4% \u2014 FMP indexes ^GSPC",
+          "ADP Employment Change (Dec) actual: 4.75K \u2014 FMP economic_calendar",
+          "ADP previous: 2.75K \u2014 FMP economic_calendar"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548",
-        "source_notes": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548"
+        "source_url": "https://www.youtube.com/watch?v=wslBHkdE_zo",
+        "source_notes": "https://www.youtube.com/watch?v=wslBHkdE_zo"
       },
       {
-        "title": "Anthropic quote off 4.2% on active day",
+        "title": "Paychex EPS $1.30 beats $1.28 estimate",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Anthropic PBC ($ANT) closed down 4.2% at $148.50.\n\nThe stock was listed among the session\u2019s most active issues alongside NVIDIA and several small-cap movers.\n\nBarron\u2019s same-day coverage paired a continued U.S. rebound with \u201cAnthropic falls\u201d among the session\u2019s themes.\n\nNVIDIA ($NVDA), also on the actives list, ended up 0.2% at $141.44.\n\nAre you treating highly active private-company proxies as signal or noise in thin holiday trade?",
+        "body": "$PAYX closed up 1.9% at 109.50 after reporting results for the quarter ended in December.\n\nEarnings per share were $1.30 versus a $1.28 estimate.\n\nRevenue was about $1.63 billion versus roughly $1.62 billion expected.\n\nThe session high was 114.82 and the low 107.40 on 5.87 million shares traded.\n\nFinancial services was among the steadier Nasdaq sectors, up about 0.2% on average for the day.\n\n$V closed up 1.4% at 438.72 and $JPM up 0.5% at 307.50 in the same group.\n\nWhat did you focus on first in Paychex\u2019s release\u2014EPS, revenue, or the full-year outlook?",
         "skip_reason": "",
         "supporting_data": [
-          "ANT: $148.50 (-4.2%) \u2014 FMP actives ANT",
-          "NVDA: $141.44 (+0.2%) \u2014 FMP actives / mega_caps NVDA"
+          "PAYX close: 109.50, +1.9% \u2014 FMP mega_caps",
+          "PAYX EPS actual: 1.30 \u2014 FMP earnings_calendar",
+          "PAYX EPS estimated: 1.28 \u2014 FMP earnings_calendar",
+          "PAYX revenue actual: $1.626B \u2014 FMP earnings_calendar",
+          "PAYX revenue estimated: $1.622B \u2014 FMP earnings_calendar",
+          "V: 438.72, +1.4% \u2014 FMP mega_caps",
+          "JPM: 307.50, +0.5% \u2014 FMP mega_caps"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6"
+        "source_url": "https://financialmodelingprep.com/api/v3/earning_calendar/PAYX",
+        "source_notes": "https://financialmodelingprep.com/api/v3/earning_calendar/PAYX"
       },
       {
-        "title": "U.S. cash session recap \u2014 December 22, 2026",
+        "title": "U.S. cash session \u2014 December 22, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "The S&P 500 led the U.S. index complex with a 0.7% gain to 7,349.16 (range 7,316.62\u20137,366.67).\nThe Nasdaq Composite added 0.5% to 25,017.28, and the Dow rose 0.5% to 49,799.83.\nThe Russell 2000 tacked on 0.3% to 2,695.66.\n\nThe VIX slipped 2.2% to 17.00, with an intraday span of 16.85 to 17.94 \u2014 a calmer close alongside the equity advance.\n\nAmong megacaps, Broadcom rose 2.4% to $399.79 and Netflix gained 2.5% to $63.07.\nMeta Platforms added 1.4% to $722.49.\nVisa and Mastercard were both higher:\n- $V +1.0%\n- $MA +0.6%\n\nto $658.99.\nTesla slipped 0.5% to $391.54.\nCostco fell 1.0% to $1,030.56; PepsiCo and Procter & Gamble were down 1.8% and 0.7%, respectively.\nPaychex ($PAYX), on the earnings calendar for the date, closed down 2.1% at $107.46.\n\nSector averages on NASDAQ showed utilities up about 1.1% and basic materials up 0.9%, while industrials lagged at roughly -1.2%.\nCommunication services averaged about -0.8%; consumer cyclical about -0.6%.\nTechnology was nearly flat at about +0.1%; energy about +0.6%; healthcare about +0.4%.\n\nViking Therapeutics ($VKTX) was among the steepest liquid decliners, down 27.7% to $28.03.\nOn the gainers list, Cars.com ($CARS) rose 32.0% to $16.93 and Magic Empire Global ($MEGL) rose 33.1% to $15.97.\n\nThe economic calendar for the session included U.S. ADP employment change (high impact, 1:15 p.m.\nET) and Conference Board consumer confidence for December (medium impact, 3:00 p.m.\nET; estimate 101.6, prior month 103.3).\nThose releases are listed in the calendar; actual prints were not included in this data set.\n\nTreasury yields in the injected snapshot (dated 2026-12-21) showed the 10-year at 5.0% and the 2-year at 4.9%, for a 2s10s spread of 0.16 percentage point.\n\nGold futures (GC) eased 0.4% to $3,621.20.\nBrent crude was down 0.6% at $88.26.\nThe United States Oil Fund ($USO) rose 1.0% to $137.94.\nThe Invesco DB US Dollar Index Bullish Fund ($UUP) slipped 0.3% to $29.69.\nBitcoin was up 0.1% at $45,018.51.\n\nOverseas references in the tape: the FTSE 100 rose 0.6% to 10,753.45, the Hang Seng gained 0.4% to 22,298.50, and the Nikkei 225 fell 0.5% to 61,145.13.",
+        "body": "Congressional approval of AI chip export controls framed Tuesday\u2019s U.S. session: chip-related megacaps and semis sold off and the Nasdaq Composite underperformed, closing down 1.1% at 24,745.98 after a session range of 24,559.45 to 24,793.60.\n\nThe S&P 500 finished down 0.4% at 7,316.91, off 32.25 points from the prior close, with the intraday low at 7,277.36.\nThe Dow Jones Industrial Average bucked the weakness in large tech, rising 0.4% to 49,781.23.\nThe Russell 2000 slipped 0.7% to 2,676.87.\n\nSemiconductor pressure showed up in active trading: $NVDA fell 4.6% to 134.93, $TSM fell 3.1% to 347.09, and $AVGO fell 2.7% to 388.94.\nThe leveraged semiconductor bull ETF $SOXL was down 13.8% to 38.15.\n$ANT, listed as Anthropic on Nasdaq, closed down 7.2% at 137.85 on high activity.\n\nOn the data calendar, ADP\u2019s December private payroll change printed at 4.75K at 1:15 p.m., up from 2.75K in the prior reading.\nAt 3:00 p.m., the Conference Board\u2019s December consumer confidence came in at 92.2 versus a 101.6 estimate and 102.4 in November\u2014a drop in the household mood survey during the holiday week.\n\nNasdaq sector averages split: healthcare lagged, down about 0.7%, while consumer cyclical names averaged about +0.9% and communication services about +0.5%.\n$UNH fell 1.3% to 344.11; $META rose 1.3% to 732.04, $AMZN rose 1.2% to 272.83, $COST rose 1.7% to 1,047.70, and $PEP rose 1.7% to 139.21.\n$MSFT was flat at 458.91 and $GOOGL slipped 0.1% to 289.92.\n\n$PAYX reported earnings after the fiscal calendar date: EPS of $1.30 versus a $1.28 estimate and revenue near $1.63 billion versus about $1.62 billion expected; the stock closed up 1.9% at 109.50.\nEnergy-related equities joined a firmer oil tape: $XOM rose 1.8% to 158.70 as the United States Oil Fund proxy $USO rose 3.4% to 142.59.\nBrent crude futures settled at 90.68, down 0.8%.\n\nCross-asset readings at the close: the CBOE VIX rose 2.1% to 17.35.\nGold futures were off 0.2% at 3,601.70.\nBitcoin traded around 47,315.44, down 1.4%.\nThe Invesco dollar-bull ETF $UUP was effectively unchanged at 29.68.\n\nTreasury yields on the session date showed the 10-year at 5.0% and the 2s10s spread at 0.17 percentage point.\nOverseas, the Nikkei 225 was down 1.1% at 60,369.61, the Hang Seng up 2.1% at 22,700.00, and the FTSE 100 up 0.5% at 10,802.32.",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC: 7,349.16 (+0.7%) \u2014 FMP indexes",
-          "^IXIC: 25,017.28 (+0.5%) \u2014 FMP indexes",
-          "^DJI: 49,799.83 (+0.5%) \u2014 FMP indexes",
-          "^RUT: 2,695.66 (+0.3%) \u2014 FMP indexes",
-          "^VIX: 17.00 (-2.2%) \u2014 FMP indexes",
-          "AVGO, NFLX, META, V, MA, TSLA, COST, PEP, PG, PAYX \u2014 FMP mega_caps / earnings_calendar",
-          "VKTX, CARS, MEGL \u2014 FMP liquid_losers / liquid_gainers",
-          "Sectors \u2014 FMP sectors array (2026-12-22)",
-          "ADP & Consumer Confidence \u2014 FMP economic_calendar",
-          "Treasury \u2014 FMP treasury",
-          "GCUSD, BZUSD, USO, UUP, BTCUSD \u2014 FMP cross_asset",
-          "^FTSE, ^HSI, ^N225 \u2014 FMP overseas"
+          "Session date: 2026-12-22 \u2014 FMP_DATA session_date",
+          "^IXIC: 24,745.98, \u22121.1% \u2014 FMP indexes",
+          "^GSPC: 7,316.91, \u22120.4% \u2014 FMP indexes",
+          "^DJI: 49,781.23, +0.4% \u2014 FMP indexes",
+          "^RUT: 2,676.87, \u22120.7% \u2014 FMP indexes",
+          "NVDA, TSM, AVGO, SOXL, ANT \u2014 FMP mega_caps / actives",
+          "ADP 4.75K; Consumer confidence 92.2 / est. 101.6 / prev. 102.4 \u2014 FMP economic_calendar",
+          "Sector averageChange entries \u2014 FMP sectors",
+          "PAYX earnings and close \u2014 FMP earnings_calendar, mega_caps",
+          "XOM, USO; BZUSD 90.68 \u2014 FMP mega_caps, cross_asset",
+          "^VIX 17.35; GCUSD; BTCUSD; UUP \u2014 FMP indexes, cross_asset",
+          "Treasury year10 5.02, spread_2s10s 0.17 \u2014 FMP treasury",
+          "^N225, ^HSI, ^FTSE \u2014 FMP overseas"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6"
+        "source_url": "https://www.barrons.com/articles/stocks-today-chip-sector-moves-lower-7d5d2970",
+        "source_notes": "https://www.barrons.com/articles/stocks-today-chip-sector-moves-lower-7d5d2970"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
     "session_date": "2026-12-22",
-    "generated_at": "2026-12-22T00:36:08-05:00",
+    "generated_at": "2026-12-22T23:50:10-05:00",
     "draft_path": "drafts/2026-12-22-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Core PCE lands Wednesday at 8:30 a.m.",
+        "title": "Core PCE estimate 3.3% YoY Wednesday",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Wednesday, December 23, 8:30 a.m.\nET: a stack of November numbers hits together.\n\nCore PCE price index YoY\u2014the Fed\u2019s preferred inflation read\u2014is estimated at 3.3%, same as the prior 3.3% print.\n\nCore PCE MoM estimate: 0.2% (previous 0.3%).\n\nHeadline PCE YoY estimate: 3.7% (previous 3.8%).\n\nPersonal income MoM estimate: 0.3% (previous 0.7%).\n\nPersonal spending MoM estimate: 0.3% (previous 0.3%).\n\nDurable goods orders MoM estimate: -0.5% (previous 0.2%).\n\nThat bundle resolves how much households earned, spent, and ordered\u2014and how prices moved\u2014before markets break for Christmas.\n\nWhich line in that 8:30 a.m. release do you watch first?",
+        "body": "November personal spending and income land Wednesday at 8:30 a.m.\nET, in the same release as PCE inflation.\n\nHeadline PCE prices: +0% month over month estimated, after +0.3% in October; +3.7% year over year estimated, after +3.8%.\n\nCore PCE (prices excluding food and energy): +0.2% MoM estimated, after +0.3%; +3.3% YoY estimated, matching October\u2019s +3.3%.\n\nPersonal income MoM: +0.3% estimated, after +0.7%.\nPersonal spending MoM: +0.3% estimated, after +0.3%.\n\nThat bundle is the main scheduled read on consumer prices and demand before the Christmas holiday.\n\nWhich line in the release do you watch first\u2014headline PCE, core PCE, or spending?",
         "skip_reason": "",
         "supporting_data": [
-          "Core PCE Price Index YoY (Nov) estimate: 3.3% \u2014 [source: FMP economic_calendar]",
-          "Core PCE Price Index YoY (Nov) previous: 3.3% \u2014 [source: FMP economic_calendar]",
-          "Core PCE Price Index MoM (Nov) estimate: 0.2% \u2014 [source: FMP economic_calendar]",
-          "Core PCE Price Index MoM (Nov) previous: 0.3% \u2014 [source: FMP economic_calendar]",
-          "PCE Price Index YoY (Nov) estimate: 3.7% \u2014 [source: FMP economic_calendar]",
-          "PCE Price Index YoY (Nov) previous: 3.8% \u2014 [source: FMP economic_calendar]",
-          "Personal Income MoM (Nov) estimate: 0.3% \u2014 [source: FMP economic_calendar]",
-          "Personal Income MoM (Nov) previous: 0.7% \u2014 [source: FMP economic_calendar]",
-          "Personal Spending MoM (Nov) estimate: 0.3% \u2014 [source: FMP economic_calendar]",
-          "Personal Spending MoM (Nov) previous: 0.3% \u2014 [source: FMP economic_calendar]",
-          "Durable Goods Orders MoM (Nov) estimate: -0.5% \u2014 [source: FMP economic_calendar]",
-          "Durable Goods Orders MoM (Nov) previous: 0.2% \u2014 [source: FMP economic_calendar]",
-          "Release date/time: 2026-12-23 13:30:00 \u2014 [source: FMP economic_calendar]"
+          "Core PCE Price Index YoY (Nov) estimate: 3.3% \u2014 FMP economic_calendar",
+          "Core PCE Price Index YoY (Nov) previous: 3.3% \u2014 FMP economic_calendar",
+          "Core PCE Price Index MoM (Nov) estimate: 0.2% \u2014 FMP economic_calendar",
+          "PCE Price Index YoY (Nov) estimate: 3.7% \u2014 FMP economic_calendar",
+          "PCE Price Index MoM (Nov) estimate: 0% \u2014 FMP economic_calendar",
+          "Personal Spending MoM (Nov) estimate: 0.3% \u2014 FMP economic_calendar",
+          "Personal Income MoM (Nov) estimate: 0.3% \u2014 FMP economic_calendar",
+          "Release time: 2026-12-23 13:30:00 \u2014 FMP economic_calendar"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8",
-        "source_notes": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8"
+        "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a",
+        "source_notes": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a"
       },
       {
-        "title": "New home sales print Wednesday at 10:00 a.m.",
+        "title": "New home sales pegged at 0.66M Wednesday",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Wednesday, December 23, 10:00 a.m.\nET: November new home sales (units sold, not starts).\n\nConsensus level: 0.66 million (previous 0.701 million).\n\nMonth-over-month change estimate: -5.8% (previous +14.2%).\n\nThe release marks how many newly built homes sold in November\u2014demand for new construction in one number.\n\nIt lands the same day as the 8:30 a.m. spending and inflation package, so housing and consumption data resolve back-to-back.\n\nDo you treat new home sales as a housing signal or a rate-sensitivity read?",
+        "body": "November new home sales print Wednesday at 10:00 a.m.\nET.\n\nLevel estimate: 0.66 million units (annual rate).\nPrior month: 0.701 million.\n\nMonth-over-month change estimate: -5.8%.\nPrior MoM reading: +14.2%.\n\nThe release measures contract signings on newly built homes\u2014a separate slice from existing-home resales.\n\nIt lands the same day as the PCE and spending bundle at 8:30 a.m.\nET.\n\nDo you track new home sales for volume, or mainly for the MoM swing?",
         "skip_reason": "",
         "supporting_data": [
-          "New Home Sales (Nov) estimate: 0.66 M \u2014 [source: FMP economic_calendar]",
-          "New Home Sales (Nov) previous: 0.701 M \u2014 [source: FMP economic_calendar]",
-          "New Home Sales MoM (Nov) estimate: -5.8% \u2014 [source: FMP economic_calendar]",
-          "New Home Sales MoM (Nov) previous: 14.2% \u2014 [source: FMP economic_calendar]",
-          "Release date/time: 2026-12-23 15:00:00 \u2014 [source: FMP economic_calendar]"
+          "New Home Sales (Nov) estimate: 0.66 M \u2014 FMP economic_calendar",
+          "New Home Sales (Nov) previous: 0.701 M \u2014 FMP economic_calendar",
+          "New Home Sales MoM (Nov) estimate: -5.8% \u2014 FMP economic_calendar",
+          "New Home Sales MoM (Nov) previous: 14.2% \u2014 FMP economic_calendar",
+          "Release time: 2026-12-23 15:00:00 \u2014 FMP economic_calendar"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8",
-        "source_notes": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8"
+        "source_url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a",
+        "source_notes": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a"
       },
       {
-        "title": "Paychex reports with $1.28 EPS estimate",
+        "title": "Initial jobless claims estimate 190K Dec. 24",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$PAYX \u2014 Paychex, Inc. \u2014 earnings are scheduled for December 22 (NASDAQ).\n\nEPS estimate: $1.28.\n\nRevenue estimate: $1.62 billion ($1,621,652,000 in the feed).\n\nPayroll and HR services results tie to how many businesses are paying workers and using outsourced payroll\u2014useful read on small- and mid-size employer activity.\n\nIt is the only name on this week\u2019s injected earnings calendar (week window December 21\u201325).\n\nThe S&P 500 finished the prior session at 7,349.16 (+0.7%) as holiday-week schedules thin out.\n\nWhat do you look for in a payroll processor\u2019s quarter\u2014revenue growth or client counts?",
+        "body": "Weekly jobless claims are scheduled for Wednesday, Dec. 24, at 8:30 a.m.\nET\u2014a holiday-shortened week for many desks.\n\nInitial jobless claims (week ended Dec. 19): 190,000 estimated.\nPrior week: 181,000.\n\nContinuing claims (week ended Dec. 12): 1,695,000 estimated.\nPrior week: 1,683,000.\n\nFour-week average of initial claims: 186,000 estimated.\nPrior four-week average: 187,000.\n\nThe figures count new filings for unemployment benefits and how many people remain on continuing aid\u2014 a high-frequency labor read with a thin calendar around the holiday.\n\nInitial claims, continuing claims, or the four-week average\u2014which do you treat as the signal?",
         "skip_reason": "",
         "supporting_data": [
-          "$PAYX EPS estimate: 1.28 \u2014 [source: FMP earnings_calendar]",
-          "$PAYX revenue estimate: 1621652000 USD \u2014 [source: FMP earnings_calendar]",
-          "$PAYX earnings date: 2026-12-22 \u2014 [source: FMP earnings_calendar]",
-          "$PAYX market cap: 38253610800 \u2014 [source: FMP earnings_calendar]",
-          "S&P 500 (^GSPC) price: 7,349.16 \u2014 [source: FMP indexes]",
-          "S&P 500 (^GSPC) changesPercentage: 0.7% \u2014 [source: FMP indexes]"
+          "Initial Jobless Claims (Dec/19) estimate: 190 K \u2014 FMP economic_calendar",
+          "Initial Jobless Claims (Dec/19) previous: 181 K \u2014 FMP economic_calendar",
+          "Continuing Jobless Claims (Dec/12) estimate: 1,695 K \u2014 FMP economic_calendar",
+          "Continuing Jobless Claims (Dec/12) previous: 1,683 K \u2014 FMP economic_calendar",
+          "Jobless Claims 4-Week Average (Dec/19) estimate: 186 K \u2014 FMP economic_calendar",
+          "Jobless Claims 4-Week Average (Dec/19) previous: 187 K \u2014 FMP economic_calendar",
+          "Release time: 2026-12-24 13:30:00 \u2014 FMP economic_calendar"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-magnificent-seven-gains-anthropic-falls-fa15f4e6"
+        "source_url": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf",
+        "source_notes": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf"
       }
     ]
   }

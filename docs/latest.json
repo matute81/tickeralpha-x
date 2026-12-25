@@ -1,214 +1,214 @@
 {
-  "updated_at": "2026-12-23T23:54:49-05:00",
+  "updated_at": "2026-12-24T23:41:43-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-23",
-    "generated_at": "2026-12-23T23:53:17-05:00",
-    "draft_path": "drafts/2026-12-23-am.md",
+    "session_date": "2026-12-24",
+    "generated_at": "2026-12-24T23:39:45-05:00",
+    "draft_path": "drafts/2026-12-24-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "Core PCE stayed at 3.4% year over year",
+        "title": "Trump flags trade-war risk on chip bill",
         "status": "ready",
         "kind": "x_idea",
-        "body": "November core PCE inflation: 3.4% year over year, matching the 3.4% forecast (prior month 3.3%).\n\nHeadline PCE: 3.8% YoY versus a 3.7% estimate.\n\nCore PCE rose 0.2% month over month, in line with the 0.2% forecast.\n\nPCE Price Index rose 0.1% MoM, matching the 0.1% estimate.\n\nAfter the morning data batch, the prior US session closed with the S&P 500 up 0.8% to 7,378.14 and the VIX down 9.6% to 15.68.\n\nWhich inflation line do you watch first\u2014core PCE, headline PCE, or something else?",
+        "body": "Fox Business aired discussion of President Trump\u2019s warning on the chip export bill and what it means for rare earths and U.S.\u2013China trade.\n\nBarrons reported rare-earth names rebounding on a pledge to sign the legislation, with the piece noting concern that China could respond by limiting critical mineral exports.\n\nCNBC reported Trump is expected to sign a sweeping AI chip export bill despite reservations.\n\nNone of those headlines carry a single \u201cactual vs estimate\u201d print\u2014the story is the policy headline itself.\n\nWhich part of the chip-and-minerals chain do you follow most closely?",
         "skip_reason": "",
         "supporting_data": [
-          "Core PCE Price Index YoY (Nov): 3.4% \u2014 FMP economic_calendar",
-          "Core PCE YoY estimate: 3.4% \u2014 FMP economic_calendar",
-          "Core PCE Price Index MoM (Nov): 0.2% \u2014 FMP economic_calendar",
-          "PCE Price Index YoY (Nov): 3.8% \u2014 FMP economic_calendar",
-          "PCE Price Index YoY estimate: 3.7% \u2014 FMP economic_calendar",
-          "PCE Price Index MoM (Nov): 0.1% \u2014 FMP economic_calendar",
-          "S&P 500 (^GSPC) close: 7,378.14 (+0.8%) \u2014 FMP indexes",
-          "VIX (^VIX) close: 15.68 (\u22129.6%) \u2014 FMP indexes"
+          "News headline (chip export / trade war): Fox Business, 2026-12-24 \u2014 source: FMP news feed",
+          "News headline (rare-earth rebound on sign pledge): Barrons, 2026-12-24 \u2014 source: FMP news feed",
+          "News headline (plans to sign exports bill): CNBC Television, 2026-12-24 \u2014 source: FMP news feed"
         ],
-        "source_url": "https://seekingalpha.com/article/4980040-november-pce-the-fed-is-walking-into-a-trap",
-        "source_notes": "https://seekingalpha.com/article/4980040-november-pce-the-fed-is-walking-into-a-trap"
+        "source_url": "https://www.barrons.com/articles/rare-earth-stocks-trump-chip-export-bill-fcd6c8ae",
+        "source_notes": "https://www.barrons.com/articles/rare-earth-stocks-trump-chip-export-bill-fcd6c8ae"
       },
       {
-        "title": "New home sales fell 11.1% in November",
+        "title": "30-year mortgage rate 7.2% Dec. 24",
         "status": "ready",
         "kind": "x_idea",
-        "body": "November new home sales: 0.56 million (annual rate).\n\nForecast had been 0.65 million; October was 0.63 million.\n\nMonth over month: \u221211.1%.\n\nEconomists had expected about \u22125.8% MoM.\n\nBuilding permits for November were 1.21 million, above the 1.19 million estimate but down 6.4% MoM.\n\nHow much weight do you put on a single month of housing sales data?",
+        "body": "The 30-year fixed mortgage rate printed at 7.2% on Dec. 24.\n\nThat is up from 7.2% in the prior reading.\n\nThe 15-year rate came in at 6.6%, up from 6.5%.\n\nThose are the published \u201cactual\u201d fields for housing borrowing costs\u2014not a forecast line in the feed.\n\nThe 10-year Treasury yield sat at 5.0% in the same session\u2019s rate snapshot, with the 2s10s spread at 0.19 percentage points.\n\nHow do you usually track mortgage rates against the 10-year yield?",
         "skip_reason": "",
         "supporting_data": [
-          "New Home Sales (Nov): 0.562M (rounded 0.56M) \u2014 FMP economic_calendar",
-          "New Home Sales estimate: 0.652M (rounded 0.65M) \u2014 FMP economic_calendar",
-          "New Home Sales previous: 0.632M (rounded 0.63M) \u2014 FMP economic_calendar",
-          "New Home Sales MoM (Nov): \u221211.1% \u2014 FMP economic_calendar",
-          "New Home Sales MoM estimate: \u22125.8% \u2014 FMP economic_calendar",
-          "Building Permits (Nov): 1.214M (rounded 1.21M) \u2014 FMP economic_calendar",
-          "Building Permits estimate: 1.191M (rounded 1.19M) \u2014 FMP economic_calendar",
-          "Building Permits MoM (Nov): \u22126.4% \u2014 FMP economic_calendar"
+          "30-Year Mortgage Rate (Dec/24) actual: 7.2% \u2014 source: FMP economic_calendar",
+          "30-Year Mortgage Rate previous: 7.2% \u2014 source: FMP economic_calendar",
+          "15-Year Mortgage Rate (Dec/24) actual: 6.6% \u2014 source: FMP economic_calendar",
+          "15-Year Mortgage Rate previous: 6.5% \u2014 source: FMP economic_calendar",
+          "10-year Treasury yield: 5.0% \u2014 source: FMP treasury",
+          "2s10s spread: 0.19 \u2014 source: FMP treasury"
         ],
-        "source_url": "https://www.youtube.com/watch?v=vUyDq-ac6AI",
-        "source_notes": "https://www.youtube.com/watch?v=vUyDq-ac6AI"
+        "source_url": "https://financialmodelingprep.com/api/v3/economic_calendar",
+        "source_notes": "https://financialmodelingprep.com/api/v3/economic_calendar"
       },
       {
-        "title": "U.S.\u2013China trade truce extended six months",
+        "title": "Diesel below $5, bill yields up Dec. 24",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The U.S. and China agreed to extend their trade truce by six months, toward July 2026.\n\nTreasury Secretary Scott Bessent announced the extension on Dec. 23 coverage.\n\nThe move follows talk in Congress of tighter chip-export rules and export-control legislation.\n\nOverseas equity benchmarks were mixed to firmer in the data set: FTSE 100 +1.0%, Nikkei 225 +0.6%, Hang Seng +0.5%.\n\nBrent crude settled at $87.82 (\u22120.7%); WSJ reporting tied oil to signals the U.S. was not planning immediate escalation over Iran.\n\nDoes a longer truce window change how you read chip and trade headlines, or is it mostly noise until the next deadline?",
+        "body": "MarketWatch reported the U.S. retail diesel price dropped below $5 a gallon for the first time since summer, with gasoline and diesel stockpiles cited in the story.\n\nOn the same Dec. 24 calendar slate, the 4-week bill auction cleared at 4.2% (4.2% in the feed).\n\nThe prior 4-week auction was 4.1% (4.1%).\n\nThe 8-week bill auction printed at 4.3% (4.3%).\n\nThe prior 8-week auction was 4.2% (4.2%).\n\nBrent crude in the cross-asset snapshot was $87.99, down 0.5% on the session.\n\nDo you watch diesel at the pump or bill auctions when you think about inflation pressure?",
         "skip_reason": "",
         "supporting_data": [
-          "FTSE 100 (^FTSE): 10,907.42 (+1.0%) \u2014 FMP overseas",
-          "Nikkei 225 (^N225): 60,554.37 (+0.6%) \u2014 FMP overseas",
-          "Hang Seng (^HSI): 22,697.41 (+0.5%) \u2014 FMP overseas",
-          "Brent crude (BZUSD): $87.82 (\u22120.7%) \u2014 FMP cross_asset",
-          "USO (oil ETF proxy in data): $137.47 (\u22123.6%) \u2014 FMP cross_asset"
+          "Diesel headline (below $5/gal retail): MarketWatch, 2026-12-24 \u2014 source: FMP news feed",
+          "4-Week Bill Auction actual: 4.2% (rounded 4.2%) \u2014 source: FMP economic_calendar",
+          "4-Week Bill Auction previous: 4.1% (rounded 4.1%) \u2014 source: FMP economic_calendar",
+          "8-Week Bill Auction actual: 4.3% (rounded 4.3%) \u2014 source: FMP economic_calendar",
+          "8-Week Bill Auction previous: 4.2% (rounded 4.2%) \u2014 source: FMP economic_calendar",
+          "Brent crude price: 87.99 \u2014 source: FMP cross_asset (BZUSD)",
+          "Brent changesPercentage: -0.5% \u2014 source: FMP cross_asset (BZUSD)"
         ],
-        "source_url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-        "source_notes": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        "source_url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20",
+        "source_notes": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-23",
-    "generated_at": "2026-12-23T23:53:53-05:00",
-    "draft_path": "drafts/2026-12-23.md",
+    "session_date": "2026-12-24",
+    "generated_at": "2026-12-24T23:40:35-05:00",
+    "draft_path": "drafts/2026-12-24.md",
     "errors": [],
     "slots": [
       {
-        "title": "Nasdaq up 0.9% as NVDA gains 4.4%",
+        "title": "Dow adds 432.60 on Christmas Eve",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Nasdaq Composite closed up 0.9% at 24,975.71.\n\nThe S&P 500 rose 0.8% to 7,378.14.\n\nThe Dow Jones Industrial Average added 0.7% to 50,106.46.\n\nAmong large, heavily traded names:\n\n- $NVDA +4.4% to 140.81\n\n- $SOXL +5.0% to 40.05\n\nCoverage tied the chip complex to a six-month extension of the U.S.\u2013China trade truce, framed as a step that could reduce near-term retaliation risk around export curbs.\n\nDid you notice chip-led volume showing up more in ETFs or in single names on your feed?",
+        "body": "The Dow closed up 432.60 points to 50,539.10 (+0.9%).\n\nThe S&P 500 finished at 7,432.90 (+0.7%).\n\nThe Nasdaq Composite closed at 25,187.15 (+0.6%).\n\nCoverage tied the advance to the seasonal Santa rally window opening after a choppy stretch, with indexes higher for a second straight session.\n\nThe Russell 2000 added 0.5% to 2,701.40.\n\nThe VIX eased 5.5% to 14.82.\n\nWhich index move stood out most to you on the half-day tape?",
         "skip_reason": "",
         "supporting_data": [
-          "Nasdaq Composite close: 24,975.71 (+0.9%) \u2014 FMP indexes ^IXIC, session 2026-12-23",
-          "S&P 500 close: 7,378.14 (+0.8%) \u2014 FMP indexes ^GSPC, session 2026-12-23",
-          "Dow close: 50,106.46 (+0.7%) \u2014 FMP indexes ^DJI, session 2026-12-23",
-          "NVDA: 140.81 (+4.4%) \u2014 FMP mega_caps NVDA, session 2026-12-23",
-          "SOXL: 40.05 (+5.0%) \u2014 FMP actives, session 2026-12-23"
+          "Dow close: 50,539.10 \u2014 FMP indexes: ^DJI",
+          "Dow change: +432.60 (+0.9%) \u2014 FMP indexes: ^DJI",
+          "S&P 500 close: 7,432.90 (+0.7%) \u2014 FMP indexes: ^GSPC",
+          "Nasdaq Composite close: 25,187.15 (+0.6%) \u2014 FMP indexes: ^IXIC",
+          "Russell 2000 close: 2,701.40 (+0.5%) \u2014 FMP indexes: ^RUT",
+          "VIX: 14.82 (-5.5%) \u2014 FMP indexes: ^VIX"
         ],
-        "source_url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-        "source_notes": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        "source_url": "https://www.investors.com/market-trend/the-big-picture/stock-market-dow-jones-sp500-nasdaq-santa-claus-rally/",
+        "source_notes": "https://www.investors.com/market-trend/the-big-picture/stock-market-dow-jones-sp500-nasdaq-santa-claus-rally/"
       },
       {
-        "title": "Core PCE 3.4% as indexes close higher",
+        "title": "Visa closes at its 52-week high",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Core PCE (year over year, November): 3.4% actual vs 3.4% estimate.\n\nPCE price index (year over year): 3.8% actual vs 3.7% estimate.\n\nPersonal spending rose 0.4% month over month in November vs a 0.3% estimate.\n\nDespite the inflation prints, cash equity indexes closed up for the session:\n\n- S&P 500 +0.8% to 7,378.14\n\n- Nasdaq Composite +0.9% to 24,975.71\n\n- Russell 2000 +0.4% to 2,688.78\n\nThe report landed the same morning as a heavy data slate that also included third-quarter GDP growth at 4.3% (in line with the 4.3% estimate).\n\nHow did you weigh the inflation line items against the GDP revision in your read of the tape?",
+        "body": "$V closed +1.5% at 447.41.\n\nThe session high was 447.50 \u2014 the same level as the 52-week high in the feed.\n\nPrior close was 440.76.\n\nMegacap payments names led part of the financials tilt on a green index day (Nasdaq financial services average +0.6%).\n\n$JPM closed +0.8% at 311.50 on the same session.\n\nDo you track payment stocks mainly on price levels or on volume days like this?",
         "skip_reason": "",
         "supporting_data": [
-          "Core PCE YoY (Nov): 3.4% \u2014 FMP economic_calendar, 2026-12-23",
-          "PCE Price Index YoY (Nov): 3.8% \u2014 FMP economic_calendar, 2026-12-23",
-          "Personal Spending MoM (Nov): 0.4% \u2014 FMP economic_calendar, 2026-12-23",
-          "GDP Growth QoQ (Q3): 4.3% \u2014 FMP economic_calendar, 2026-12-23",
-          "^GSPC: 7,378.14 (+0.8%) \u2014 FMP indexes, 2026-12-23",
-          "^IXIC: 24,975.71 (+0.9%) \u2014 FMP indexes, 2026-12-23",
-          "^RUT: 2,688.78 (+0.4%) \u2014 FMP indexes, 2026-12-23"
+          "V close: 447.41 (+1.5%) \u2014 FMP mega_caps: V",
+          "V day high / year high: 447.50 \u2014 FMP mega_caps: V",
+          "V prior close: 440.76 \u2014 FMP mega_caps: V",
+          "JPM close: 311.50 (+0.8%) \u2014 FMP mega_caps: JPM",
+          "Financial Services sector average: +0.6% \u2014 FMP sectors"
         ],
-        "source_url": "https://www.youtube.com/watch?v=vUyDq-ac6AI",
-        "source_notes": "https://www.youtube.com/watch?v=vUyDq-ac6AI"
+        "source_url": "https://financialmodelingprep.com/api/v3/quote/V",
+        "source_notes": "https://financialmodelingprep.com/api/v3/quote/V"
       },
       {
-        "title": "VIX down 9.6% to 15.68",
+        "title": "Energy leads Nasdaq sectors at +1.1%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The VIX closed at 15.68, down 1.67 points (-9.6%) from the prior session\u2019s 17.35.\n\nIt touched an intraday low of 15.68.\n\nEquity indexes moved the other way:\n\n- S&P 500 +0.8% to 7,378.14\n\n- Nasdaq Composite +0.9% to 24,975.71\n\nNasdaq-listed sector averages showed Technology up about 1.7% for the day, the largest gain among the sector buckets in the feed.\n\nReal Estate and Utilities also paced ahead of the broader market on average, at about +0.7% and +1.0%, respectively.\n\nCommunication Services was the weakest sector group in the set, down about 0.4% on average.\n\nWhen volatility compresses like this into a year-end session, what do you usually check first \u2014 breadth or a single index?",
+        "body": "Nasdaq Energy sector average: +1.1%.\n\nReal Estate averaged +1.0%.\n\nConsumer Cyclical averaged -0.5%.\n\nNamed large caps in the tape:\n\n- $XOM +0.6% to 160.16\n- $CRM +1.9% to 156.67\n- $MSFT +1.4% to 466.63\n- $TSLA -0.1% to 393.52\n\nOil-linked ETFs and crude benchmarks were softer on the day (USO -1.1%, Brent -0.5% to 87.99) while energy equities still posted the strongest sector average in this set.\n\nWhen sector breadth splits like this, do you look at ETFs or single names first?",
         "skip_reason": "",
         "supporting_data": [
-          "VIX: 15.68 (-9.6%, change -1.67) \u2014 FMP indexes ^VIX, 2026-12-23",
-          "VIX day low: 15.68 \u2014 FMP indexes ^VIX, 2026-12-23",
-          "VIX previous close: 17.35 \u2014 FMP indexes ^VIX, 2026-12-23",
-          "Technology sector averageChange: 1.7% (rounded from 1.72) \u2014 FMP sectors, 2026-12-23",
-          "Real Estate sector: 0.7% \u2014 FMP sectors, 2026-12-23",
-          "Utilities sector: 1.0% \u2014 FMP sectors, 2026-12-23",
-          "Communication Services: -0.4% \u2014 FMP sectors, 2026-12-23",
-          "^GSPC / ^IXIC closes \u2014 FMP indexes, 2026-12-23"
+          "Energy sector averageChange: +1.1% \u2014 FMP sectors",
+          "Real Estate sector averageChange: +1.0% \u2014 FMP sectors",
+          "Consumer Cyclical sector averageChange: -0.5% \u2014 FMP sectors",
+          "XOM: 160.16 (+0.6%) \u2014 FMP mega_caps: XOM",
+          "CRM: 156.67 (+1.9%) \u2014 FMP mega_caps: CRM",
+          "MSFT: 466.63 (+1.4%) \u2014 FMP mega_caps: MSFT",
+          "TSLA: 393.52 (-0.1%) \u2014 FMP mega_caps: TSLA",
+          "USO: 136.02 (-1.1%) \u2014 FMP cross_asset: wti",
+          "Brent (BZUSD): 87.99 (-0.5%) \u2014 FMP cross_asset: brent"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-indexes-rise-before-santa-claus-period-77a8715d",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-indexes-rise-before-santa-claus-period-77a8715d"
+        "source_url": "https://financialmodelingprep.com/api/v3/sector-performance-snapshot",
+        "source_notes": "https://financialmodelingprep.com/api/v3/sector-performance-snapshot"
       },
       {
-        "title": "U.S. cash session \u2014 December 23, 2026",
+        "title": "U.S. cash session \u2014 December 24, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "U.S. equity indexes finished higher across the board on December 23.\nThe S&P 500 rose 0.8% to 7,378.14, the Nasdaq Composite added 0.9% to 24,975.71, and the Dow Jones Industrial Average gained 0.7% to 50,106.46.\nThe Russell 2000 ticked up 0.4% to 2,688.78.\n\nThe morning data slate included inflation and spending figures tied to the PCE family.\nCore PCE for November was 3.4% year over year, matching the estimate.\nThe broader PCE price index was 3.8% year over year versus a 3.7% estimate.\nCore PCE rose 0.2% month over month, and personal spending increased 0.4% month over month versus a 0.3% estimate.\nPersonal income rose 0.3% month over month, in line with the estimate.\n\nLabor-market claims also printed: initial jobless claims were 181K versus a 190K estimate, continuing claims were 1,652K versus 1,695K estimated, and the four-week average was 184.5K.\nGDP growth for the third quarter was revised to 4.3% quarter over quarter, matching the 4.3% estimate.\n\nHousing activity data later in the day showed new home sales at 0.562M in November versus a 0.652M estimate, with month-over-month sales down 11.1% versus a -5.8% estimate.\nDurable goods orders fell 1.6% month over month in November versus a -0.6% estimate; orders excluding transportation were down 0.2% versus a +0.5% estimate, and orders excluding defense were down 2.1% versus a +0.2% estimate.\n\nSector-wise among Nasdaq-group averages, Technology led at about +1.7%, followed by Utilities near +1.0%, Real Estate about +0.7%, and Industrials about +0.6%.\nHealthcare rose about +0.6%, Energy about +0.4%, and Consumer Cyclical about +0.3%.\nCommunication Services lagged, down about 0.4%, and Consumer Defensive was down about 0.3%.\n\nNVIDIA was among the most active large names, closing up 4.4% at 140.81 on heavy volume in the actives list.\nThe Direxion Daily Semiconductor Bull 3X ETF (SOXL) rose 5.0% to 40.05.\nAmong megacap quotes in the feed, most moved modestly: Apple +0.3% to 342.43, Amazon +0.2% to 273.24, Tesla +0.5% to 394.02, and Visa +0.5% to 440.76, while Meta slipped 0.2% to 730.22 and Alphabet (GOOG) was down 0.2% to 285.50.\n\nThe VIX fell 9.6% to 15.68, from a prior close of 17.35, with the session low at 15.68.\nTreasury yields in the snapshot showed the 10-year at 5.0% and the 2s10s spread at 0.17 percentage point.\n\nCross-asset moves included gold futures up 1.0% at 3,654.50.\nThe United States Oil Fund (USO) fell 3.6% to 137.47, while Brent crude was down 0.7% at 87.80.\nThe Invesco DB US Dollar Index Bullish Fund (UUP) rose 0.2% to 29.75.\nBitcoin was up 0.4% at 47,172.24.\n\nOverseas index references in the feed included the FTSE 100 up 1.0%, the Nikkei 225 up 0.6%, the Hang Seng up 0.5%, and the Germany proxy ETF (EWG) up 1.0%.\n\nHeadline flow during the session included reporting on a six-month extension of the U.S.\u2013China trade truce and mixed oil trading amid signals that the U.S. did not intend immediate escalation on Iran.\nNo earnings actuals were listed in the session earnings calendar.",
+        "body": "U.S. equities finished higher across the board on Dec. 24.\nThe Dow Jones Industrial Average rose 432.60 points to 50,539.10 (+0.9%).\nThe S&P 500 gained 0.7% to 7,432.90.\nThe Nasdaq Composite added 0.6% to 25,187.15.\nThe Russell 2000 was up 0.5% to 2,701.40.\n\nImplied volatility fell with the tape.\nThe VIX closed at 14.82, down 5.5% from the prior session\u2019s 15.68, with an intraday range between 14.69 and 17.26.\n\nSector averages on Nasdaq showed Energy up about 1.1% and Real Estate up about 1.0%, while Consumer Cyclical names averaged about -0.5% and Industrials about -0.4%.\nCommunication Services and Basic Materials averaged roughly +0.7%, with Technology roughly flat at +0.1%.\n\nLarge technology and platform names mostly closed green:\n- $MSFT +1.4% to 466.63\n- $GOOGL +1.2% to 292.91\n- $GOOG +1.3% to 289.20\n- $AAPL +0.9% to 345.67\n- $NVDA +0.7% to 141.83\n\n$AVGO slipped -0.3% to 398.38.\n$NFLX rose +1.3% to 65.59.\n\nFinancials and consumer staples showed steady gains among megacaps:\n- $V +1.5% to 447.41\n- $JPM +0.8% to 311.50\n- $PEP +1.6% to 141.93\n- $PG +0.8% to 176.49\n\n$LLY rose +1.5% to 1,349.81.\n$CRM led several software names at +1.9% to 156.67.\n\nEnergy equities firmed even as quoted crude proxies eased: $XOM +0.6% to 160.16 while the USO ETF was -1.1% to 136.02 and Brent settled at 87.99 (-0.5%).\nGold futures were unchanged at 3,646.70.\nThe UUP dollar proxy was -0.2% to 29.68.\nBitcoin (BTCUSD) was +0.2% to 49,291.49.\n\nTreasury yields in the Dec. 24 snapshot showed the 10-year at 5.0% and the 2-year at 4.8%, for a 2s10s spread of 0.19 percentage point.\nMortgage-rate releases printed a 30-year average of 7.2% (prior 7.2%) and a 15-year average of 6.6% (prior 6.5%).\nFour- and eight-week bill auction results were 4.2% and 4.3%, respectively.\n\nThe economic calendar also listed a Fed Cook speech (medium impact) with no actual figure in the feed.\nThe earnings calendar for the session was empty in the injected data.\n\nOverseas benchmarks were mixed versus the U.S. lift: the Nikkei 225 was -0.6%, the FTSE 100 +0.3%, the Hang Seng +0.5%, and the Germany proxy (EWG) +1.4%.\n\nHeadlines in the feed linked the U.S. advance to the Santa rally window and to positioning after a reported six-month extension of the U.S.\u2013China trade truce, alongside debate over a sweeping chip export bill and rare-earth supply risk.\nNo earnings actuals were available for Dec. 24 in the injected calendar.",
         "skip_reason": "",
         "supporting_data": [
-          "Session date: 2026-12-23 \u2014 FMP_DATA session_date",
-          "Index closes (^GSPC, ^IXIC, ^DJI, ^RUT, ^VIX) \u2014 FMP indexes",
-          "economic_calendar actuals (PCE, GDP, claims, durables, new home sales) \u2014 FMP economic_calendar",
-          "sectors averageChange \u2014 FMP sectors",
-          "mega_caps, actives \u2014 FMP mega_caps / actives",
-          "cross_asset gold, USO, BZUSD, UUP, BTCUSD \u2014 FMP cross_asset",
-          "treasury year10, spread_2s10s \u2014 FMP treasury",
-          "overseas ^FTSE, ^N225, ^HSI, EWG \u2014 FMP overseas"
+          "Session date: 2026-12-24 \u2014 FMP_DATA session_date",
+          "^DJI: 50,539.10 (+0.9%) \u2014 FMP indexes: ^DJI",
+          "^GSPC: 7,432.90 (+0.7%) \u2014 FMP indexes: ^GSPC",
+          "^IXIC: 25,187.15 (+0.6%) \u2014 FMP indexes: ^IXIC",
+          "^RUT: 2,701.40 (+0.5%) \u2014 FMP indexes: ^RUT",
+          "^VIX: 14.82 (-5.5%) \u2014 FMP indexes: ^VIX",
+          "Sector averages (Energy +1.1%, Real Estate +1.0%, Consumer Cyclical -0.5%) \u2014 FMP sectors",
+          "Mega cap closes (MSFT, GOOGL, AAPL, NVDA, V, CRM, XOM, etc.) \u2014 FMP mega_caps",
+          "GCUSD: 3,646.70 (0.0%) \u2014 FMP cross_asset: gold",
+          "USO: 136.02 (-1.1%); BZUSD: 87.99 (-0.5%) \u2014 FMP cross_asset",
+          "UUP: 29.68 (-0.2%); BTCUSD: 49,291.49 (+0.2%) \u2014 FMP cross_asset",
+          "Treasury 10y: 5.0%; 2y: 4.8%; spread_2s10s: 0.19 \u2014 FMP treasury",
+          "Mortgage rates 30y: 7.2%; 15y: 6.6% \u2014 FMP economic_calendar",
+          "^N225 -0.6%; ^FTSE +0.3%; ^HSI +0.5%; EWG +1.4% \u2014 FMP overseas"
         ],
-        "source_url": "https://tickeralpha.ai",
-        "source_notes": "https://tickeralpha.ai"
+        "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde",
+        "source_notes": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-23",
-    "generated_at": "2026-12-23T23:54:49-05:00",
-    "draft_path": "drafts/2026-12-23-week-ahead.md",
+    "session_date": "2026-12-24",
+    "generated_at": "2026-12-24T23:41:43-05:00",
+    "draft_path": "drafts/2026-12-24-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "No US macro left after Dec. 23 slate",
+        "title": "No earnings slots after Dec. 22 in feed",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Through Dec. 25, the US economic calendar in this feed has no entries after Dec. 23.\n\nWednesday at 8:30 a.m.\nET already carried the heavy block: core PCE inflation at 3.4% year over year (the Fed\u2019s preferred inflation gauge), initial jobless claims at 181K vs a 190K consensus, and Q3 GDP growth at 4.3% quarter over quarter.\n\nSame morning: durable goods orders down 1.6% month over month vs a 0.6% decline expected, and personal spending up 0.4% vs 0.3% expected.\n\nLater Wednesday: new home sales at 0.562M annualized vs 0.652M expected, down 11.1% month over month.\n\nIndexes finished the Dec. 23 session higher into that holiday week lull:\n- $SPY proxy ^GSPC +0.8% to 7,378.14\n- ^IXIC +0.9% to 24,975.71\n- ^VIX \u22129.6% to 15.68\n\nWhat do you watch for when there is no fresh US macro on the calendar \u2014 liquidity, overseas moves, or something else?",
+        "body": "Week-ahead window in the data: Dec. 21 through Dec. 25.\n\nEarnings calendar rows after Dec. 22 in that feed: none.\n\nThe only report in the slice is $PAYX on 2026-12-22 (already in the calendar with actuals).\n\nThat leaves the rest of the holiday week without a named EPS date in this dataset.\n\nMacro side: the US economic_calendar block has no entries timestamped Dec. 24 or Dec. 25\u2014last cluster is 2026-12-23.\n\nIf you track earnings by the calendar feed, what do you use when the holiday week goes quiet?",
         "skip_reason": "",
         "supporting_data": [
-          "Week window end: 2026-12-25 \u2014 source: FMP week-ahead payload (`week_end`)",
-          "Core PCE Price Index YoY (Nov): 3.4% (estimate 3.4%) \u2014 source: FMP `economic_calendar`",
-          "Initial Jobless Claims (Dec/19): 181K (estimate 190K) \u2014 source: FMP `economic_calendar`",
-          "GDP Growth Rate QoQ (Q3): 4.3% (estimate 4.3%) \u2014 source: FMP `economic_calendar`",
-          "Durable Goods Orders MoM (Nov): \u22121.6% (estimate \u22120.6%) \u2014 source: FMP `economic_calendar`",
-          "Personal Spending MoM (Nov): 0.4% (estimate 0.3%) \u2014 source: FMP `economic_calendar`",
-          "New Home Sales (Nov): 0.562M (estimate 0.652M) \u2014 source: FMP `economic_calendar`",
-          "New Home Sales MoM (Nov): \u221211.1% \u2014 source: FMP `economic_calendar`",
-          "^GSPC: 7,378.14, +0.8% \u2014 source: FMP `indexes`",
-          "^IXIC: 24,975.71, +0.9% \u2014 source: FMP `indexes`",
-          "^VIX: 15.68, \u22129.6% \u2014 source: FMP `indexes`"
+          "week_end: 2026-12-25 \u2014 [source: FMP week-ahead mode metadata]",
+          "week_start: 2026-12-21 \u2014 [source: FMP week-ahead mode metadata]",
+          "session_date: 2026-12-24 \u2014 [source: FMP week-ahead mode metadata]",
+          "PAYX earnings date: 2026-12-22 \u2014 [source: FMP earnings_calendar]",
+          "PAYX epsActual: 1.3 \u2014 [source: FMP earnings_calendar]",
+          "PAYX epsEstimated: 1.28 \u2014 [source: FMP earnings_calendar]"
         ],
-        "source_url": "https://www.youtube.com/watch?v=vUyDq-ac6AI",
-        "source_notes": "https://www.youtube.com/watch?v=vUyDq-ac6AI"
+        "source_url": "https://site.financialmodelingprep.com/developer/docs/stable-earnings-calendar",
+        "source_notes": "https://site.financialmodelingprep.com/developer/docs/stable-earnings-calendar"
       },
       {
-        "title": "U.S.\u2013China truce extended six months",
+        "title": "Dow up 432.60 on Dec. 24 close",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Trump administration said it agreed with Beijing to extend the U.S.\u2013China trade truce by six months.\n\nTreasury Secretary Scott Bessent announced the six-month extension on Dec. 23.\n\nThe deal is framed as a window that could delay potential Chinese retaliation tied to new U.S. curbs on chips.\n\nThat lands the same session US equities closed higher:\n- ^GSPC +0.8% to 7,378.14\n- ^IXIC +0.9% to 24,975.71\n- ^DJI +0.7% to 50,106.46\n\nThrough Dec. 25, the feed lists no further US economic releases \u2014 so policy headlines may carry more weight per session than scheduled macro.\n\nWhat detail on implementation are you tracking first \u2014 chips, tariffs, or something outside tech?",
+        "body": "Session_date in the feed: 2026-12-24.\n\nDec. 24 index closes in the data:\n\n- $^DJI +0.9% to 50,539.10 (+432.60)\n- $^GSPC +0.7% to 7,432.90 (+54.46)\n- $^IXIC +0.6% to 25,187.15 (+158.19)\n- $^RUT +0.5% to 2,701.40 (+12.62)\n\n$^VIX -5.5% to 14.82 (-0.86).\n\nWeek-ahead metadata still runs through 2026-12-25; these are the latest benchmark levels bundled with that window.\n\nHeadlines in the same feed tie the move to a short Christmas Eve session and the Santa rally window opening.\n\nWhich benchmark print are you lining up against year-end?",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC: 7,378.14, +0.8% \u2014 source: FMP `indexes`",
-          "^IXIC: 24,975.71, +0.9% \u2014 source: FMP `indexes`",
-          "^DJI: 50,106.46, +0.7% \u2014 source: FMP `indexes`",
-          "Calendar after 2026-12-23: no US events dated Dec. 24\u201325 in payload \u2014 source: FMP `economic_calendar` / `week_end` 2026-12-25"
+          "^DJI price: 50,539.10 \u2014 [source: FMP indexes ^DJI]",
+          "^DJI change: 432.60 \u2014 [source: FMP indexes ^DJI]",
+          "^DJI changesPercentage: 0.9% \u2014 [source: FMP indexes ^DJI]",
+          "^GSPC price: 7,432.90 \u2014 [source: FMP indexes ^GSPC]",
+          "^GSPC change: 54.46 \u2014 [source: FMP indexes ^GSPC]",
+          "^GSPC changesPercentage: 0.7% \u2014 [source: FMP indexes ^GSPC]",
+          "^IXIC price: 25,187.15 \u2014 [source: FMP indexes ^IXIC]",
+          "^IXIC change: 158.19 \u2014 [source: FMP indexes ^IXIC]",
+          "^IXIC changesPercentage: 0.6% \u2014 [source: FMP indexes ^IXIC]",
+          "^RUT price: 2,701.40 \u2014 [source: FMP indexes ^RUT]",
+          "^RUT change: 12.62 \u2014 [source: FMP indexes ^RUT]",
+          "^RUT changesPercentage: 0.5% \u2014 [source: FMP indexes ^RUT]",
+          "^VIX price: 14.82 \u2014 [source: FMP indexes ^VIX]",
+          "^VIX change: -0.86 \u2014 [source: FMP indexes ^VIX]",
+          "^VIX changesPercentage: -5.5% \u2014 [source: FMP indexes ^VIX]"
         ],
-        "source_url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-        "source_notes": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+        "source_url": "https://www.investors.com/market-trend/the-big-picture/stock-market-dow-jones-sp500-nasdaq-santa-claus-rally/",
+        "source_notes": "https://www.investors.com/market-trend/the-big-picture/stock-market-dow-jones-sp500-nasdaq-santa-claus-rally/"
       },
       {
-        "title": "No US macro after Dec. 23 cluster",
+        "title": "Chip export bill on the policy watch list",
         "status": "ready",
         "kind": "x_idea",
-        "body": "In this week-ahead window (through Dec. 25), the US economic calendar has no releases dated Dec. 24 or Dec. 25.\n\nWednesday\u2019s 8:30 a.m.\nET stack already rolled out.\n\nCore PCE inflation \u2014 the price gauge the Fed watches most closely \u2014 was 3.4% year over year in November (estimate 3.4%).\n\nInitial jobless claims for the week of Dec. 19: 181K vs a 190K estimate.\n\nQ3 GDP growth: 4.3% quarter over quarter (estimate 4.3%).\n\nDurable goods orders: \u22121.6% month over month in November vs a \u22120.6% estimate.\n\nPersonal spending: +0.4% vs +0.3% expected.\n\nWednesday at 10:00 a.m.\nET, new home sales came in at 0.562M annualized vs 0.652M expected, down 11.1% month over month.\n\nIndexes at the Dec. 23 close:\n- ^GSPC +0.8% to 7,378.14\n- ^IXIC +0.9% to 24,975.71\n- ^VIX \u22129.6% to 15.68\n\nWith no fresh US macro on the calendar for the rest of the week, what are you watching session to session?",
+        "body": "Several Dec. 24 headlines in the feed center on a sweeping AI chip export bill and whether the president signs it.\n\nCNBC Television (2026-12-24 13:54:27): reported plan to sign despite reservations.\n\nWSJ (2026-12-24 13:42:00): stocks higher as the Santa rally window opens, citing a six-month extension of the U.S.\u2013China trade truce.\n\nBarrons (2026-12-24 14:52:00): rare-earth names in focus after a pledge to sign the chip export bill.\n\nFox Business (2026-12-24 21:00:22): trade-war risk framing around the same bill.\n\nThere is no signing timestamp in the economic_calendar or earnings_calendar blocks\u2014this is a policy headline to monitor outside the macro print schedule.\n\nThe same feed shows $^IXIC at 25,187.15 (+0.6% on Dec. 24) as the latest Nasdaq close bundled with the week-ahead file.\n\nWhen trade headlines hit without a clock time, what do you watch first?",
         "skip_reason": "",
         "supporting_data": [
-          "`week_end`: 2026-12-25 \u2014 source: FMP week-ahead payload",
-          "Core PCE Price Index YoY (Nov): 3.4% (estimate 3.4%) \u2014 source: FMP `economic_calendar`",
-          "Initial Jobless Claims (Dec/19): 181K (estimate 190K) \u2014 source: FMP `economic_calendar`",
-          "GDP Growth Rate QoQ (Q3): 4.3% (estimate 4.3%) \u2014 source: FMP `economic_calendar`",
-          "Durable Goods Orders MoM (Nov): \u22121.6% (estimate \u22120.6%) \u2014 source: FMP `economic_calendar`",
-          "Personal Spending MoM (Nov): 0.4% (estimate 0.3%) \u2014 source: FMP `economic_calendar`",
-          "New Home Sales (Nov): 0.562M (estimate 0.652M) \u2014 source: FMP `economic_calendar`",
-          "New Home Sales MoM (Nov): \u221211.1% \u2014 source: FMP `economic_calendar`",
-          "^GSPC: 7,378.14, +0.8% \u2014 source: FMP `indexes`",
-          "^IXIC: 24,975.71, +0.9% \u2014 source: FMP `indexes`",
-          "^VIX: 15.68, \u22129.6% \u2014 source: FMP `indexes`"
+          "^IXIC price: 25,187.15 \u2014 [source: FMP indexes ^IXIC]",
+          "^IXIC changesPercentage: 0.6% \u2014 [source: FMP indexes ^IXIC]",
+          "News publishedDate (CNBC): 2026-12-24 13:54:27 \u2014 [source: FMP news]",
+          "News publishedDate (Barrons rare-earth): 2026-12-24 14:52:00 \u2014 [source: FMP news]"
         ],
-        "source_url": "https://www.youtube.com/watch?v=vUyDq-ac6AI",
-        "source_notes": "https://www.youtube.com/watch?v=vUyDq-ac6AI"
+        "source_url": "https://www.barrons.com/articles/rare-earth-stocks-trump-chip-export-bill-fcd6c8ae",
+        "source_notes": "https://www.barrons.com/articles/rare-earth-stocks-trump-chip-export-bill-fcd6c8ae"
       }
     ]
   }

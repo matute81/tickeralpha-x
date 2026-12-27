@@ -1,212 +1,204 @@
 {
-  "updated_at": "2026-12-25T23:38:35-05:00",
+  "updated_at": "2026-12-26T23:21:01-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-25",
-    "generated_at": "2026-12-25T23:37:09-05:00",
-    "draft_path": "drafts/2026-12-25-am.md",
+    "session_date": "2026-12-26",
+    "generated_at": "2026-12-26T23:19:45-05:00",
+    "draft_path": "drafts/2026-12-26-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "VIX down 5.5% to 14.82 on the session",
+        "title": "Core PCE at 3.4% year-over-year",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The CBOE Volatility Index finished at 14.82, down 0.86 points (-5.5%) from a prior close of 15.68.\n\nThat reading is the session low as well as the close in the feed.\n\nCoverage on Dec. 25 cited a 59% drop over five weeks on weekly closes\u2014the largest such stretch since 1990, per that report.\n\nThe S&P 500 was at 7,430.93 (+0.7%) and the Dow at 50,539.10 (+0.9%) in the same snapshot.\n\nHow do you track \u201cfear\u201d indexes when major U.S. cash markets are shut for the holiday?",
+        "body": "Core PCE \u2014 inflation minus food and energy, the measure the Federal Reserve watches most closely \u2014 printed at 3.4% year-over-year and 0.2% month-over-month for November.\n\nCoverage tied that outcome to Reuters\u2019 consensus and noted the month-on-month reading matched what many economists expected.\n\nThe same week\u2019s market recap also cited a six-month extension of the U.S.\u2013China trade truce alongside those inflation figures as part of what moved prices.\n\nPrior session benchmarks from the feed:\n\n- $^GSPC +0.7% to 7,430.93\n\n- $^DJI +0.9% to 50,539.10\n\n- $^IXIC +0.6% to 25,187.15\n\nHow do you read a 3.4% core inflation pace against where Treasury yields closed in the last snapshot in the feed?",
         "skip_reason": "",
         "supporting_data": [
-          "VIX close: 14.82 \u2014 [source: FMP indexes / ^VIX]",
-          "VIX change: -5.5% \u2014 [source: FMP indexes / changesPercentage]",
-          "VIX prior close: 15.68 \u2014 [source: FMP indexes / ^VIX]",
-          "S&P 500: 7,430.93 (+0.7%) \u2014 [source: FMP indexes / ^GSPC]",
-          "Dow Jones: 50,539.10 (+0.9%) \u2014 [source: FMP indexes / ^DJI]"
+          "Core PCE year-over-year: 3.4% \u2014 source: Seeking Alpha news (`https://seekingalpha.com/article/4980368-peak-inflation-doesnt-mean-weve-seen-the-low-of-this-correction`)",
+          "Core PCE month-over-month: 0.2% \u2014 source: Seeking Alpha news (`https://seekingalpha.com/article/4980382-what-moved-markets-this-week`)",
+          "S&P 500 change: +0.7% to 7,430.93 \u2014 source: FMP indexes `^GSPC`",
+          "Dow Jones change: +0.9% to 50,539.10 \u2014 source: FMP indexes `^DJI`",
+          "Nasdaq Composite change: +0.6% to 25,187.15 \u2014 source: FMP indexes `^IXIC`"
         ],
-        "source_url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
-        "source_notes": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/"
+        "source_url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
+        "source_notes": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week"
       },
       {
-        "title": "Fed hikes cited after last cut in Dec. 2025",
+        "title": "Six-month extension on U.S.\u2013China trade truce",
         "status": "ready",
         "kind": "x_idea",
-        "body": "A Dec. 25 piece tied the late-year tone in U.S. stocks to policy: the Fed started a rate-*increase* cycle in September with a 25-basis-point (0.2%) move.\n\nThat same summary lists the last *cut* as December 2025.\n\nTreasury yields in the Dec. 24 snapshot show a 10-year at 5.0% and a 2-year at 4.8%.\n\nThe gap between those two maturities\u2014the \u201c2s10s\u201d spread\u2014was 0.19 percentage point in that same treasury block.\n\nThe S&P 500 printed 7,430.93 (+0.7%) in the index feed for the session date.\n\nDo you map Fed stories to the yield curve or to index levels first?",
+        "body": "Headlines in the feed said the U.S.\u2013China trade truce was extended by six months as the year-end week closed.\n\nThat policy step sat in the same recap as core PCE at 0.2% month-over-month and 3.4% year-over-year, matching expectations in the reporting.\n\nIndex levels from the prior U.S. session in the data:\n\n- $^DJI +0.9% to 50,539.10\n\n- $^GSPC +0.7% to 7,430.93\n\n- $^RUT +0.5% to 2,701.40\n\nReporting also described Wall Street finishing the trading week higher, with the Dow finishing above 50,000 in that narrative.\n\nWhat part of the truce timeline do you watch first when reading cross-border tech and supply-chain headlines?",
         "skip_reason": "",
         "supporting_data": [
-          "10-year Treasury: 5.0% \u2014 [source: FMP treasury / year10]",
-          "2-year Treasury: 4.8% \u2014 [source: FMP treasury / year2]",
-          "2s10s spread: 0.19 \u2014 [source: FMP treasury / spread_2s10s]",
-          "Treasury date: 2026-12-24 \u2014 [source: FMP treasury / date]",
-          "S&P 500: 7,430.93 (+0.7%) \u2014 [source: FMP indexes / ^GSPC]"
+          "U.S.\u2013China trade truce extension: six months \u2014 source: Seeking Alpha news (`https://seekingalpha.com/article/4980382-what-moved-markets-this-week`)",
+          "Dow Jones: 50,539.10 (+0.9%) \u2014 source: FMP indexes `^DJI`",
+          "S&P 500: 7,430.93 (+0.7%) \u2014 source: FMP indexes `^GSPC`",
+          "Russell 2000: 2,701.40 (+0.5%) \u2014 source: FMP indexes `^RUT`"
         ],
-        "source_url": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close",
-        "source_notes": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close"
+        "source_url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
+        "source_notes": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week"
       },
       {
-        "title": "CFTC positioning prints due 8:30 p.m. ET",
+        "title": "Trump flags Cuba decision within weeks",
         "status": "ready",
         "kind": "x_idea",
-        "body": "U.S. markets observed Christmas Day on Dec. 25; the economic calendar still lists several CFTC \u201cspeculative net positions\u201d releases for 20:30 ET.\n\nFor stock indexes, the prior S&P 500 figure in the feed was -46.2K contracts (medium impact).\n\nThe prior Nasdaq 100 figure was 22.3K (medium impact).\n\nCommodity lines in the same slate include prior gold at 168.6K and prior crude oil at 28.8K (both medium impact in the calendar).\n\nBaker Hughes U.S. oil rig count for Dec. 25 is also on the day\u2019s U.S. list (low impact); no new rig count value appears in this feed.\n\nOil-linked ETF $USO was at 136.02 (-1.1%) in the cross-asset snapshot.\n\nWhich CFTC line do you usually open first\u2014equity index or crude?",
+        "body": "Coverage said President Trump plans to decide on military action in Cuba within weeks.\n\nThe same piece noted two operations this year started on a Saturday, with U.S. markets closed those days.\n\nThe feed\u2019s U.S. session snapshot for 2026-12-26 still shows benchmark indexes up on the close:\n\n- $^GSPC +0.7% to 7,430.93\n\n- $^IXIC +0.6% to 25,187.15\n\nThat geopolitical storyline arrived alongside holiday-week trading, not a fresh economic calendar line in today\u2019s feed.\n\nWhen you map headlines like this, do you start with indexes, rates, or oil from the same data bundle?",
         "skip_reason": "",
         "supporting_data": [
-          "CFTC S&P 500 speculative net positions (previous): -46.2K \u2014 [source: FMP economic_calendar]",
-          "CFTC Nasdaq 100 speculative net positions (previous): 22.3K \u2014 [source: FMP economic_calendar]",
-          "CFTC Gold speculative net positions (previous): 168.6K \u2014 [source: FMP economic_calendar]",
-          "CFTC Crude Oil speculative net positions (previous): 28.8K \u2014 [source: FMP economic_calendar]",
-          "USO: 136.02 (-1.1%) \u2014 [source: FMP cross_asset / wti proxy USO]"
+          "Policy headline: Cuba military decision within weeks \u2014 source: Seeking Alpha news (`https://seekingalpha.com/article/4980383-trump-struck-twice-on-a-saturday-a-cuba-weekend-could-be-coming-next`)",
+          "S&P 500: 7,430.93 (+0.7%) \u2014 source: FMP indexes `^GSPC`",
+          "Nasdaq Composite: 25,187.15 (+0.6%) \u2014 source: FMP indexes `^IXIC`"
         ],
-        "source_url": "https://financialmodelingprep.com/",
-        "source_notes": "https://financialmodelingprep.com/"
+        "source_url": "https://seekingalpha.com/article/4980383-trump-struck-twice-on-a-saturday-a-cuba-weekend-could-be-coming-next",
+        "source_notes": "https://seekingalpha.com/article/4980383-trump-struck-twice-on-a-saturday-a-cuba-weekend-could-be-coming-next"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-25",
-    "generated_at": "2026-12-25T23:37:50-05:00",
-    "draft_path": "drafts/2026-12-25.md",
+    "session_date": "2026-12-26",
+    "generated_at": "2026-12-26T23:20:33-05:00",
+    "draft_path": "drafts/2026-12-26.md",
     "errors": [],
     "slots": [
       {
-        "title": "Fear gauge VIX down 5.5% to 14.82",
+        "title": "Oracle up 1.9% as AI names draw ink",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The CBOE Volatility Index \u2014 a common read on how much traders are paying for short-term downside protection \u2014 closed at 14.82, down 0.86 points on the session.\n\nThat is a 5.5% drop from the prior close of 15.68.\n\nThe session range ran from an intraday high of 17.26 down to a low of 14.82.\n\nMeanwhile U.S. benchmarks advanced:\n\n- S&P 500 +0.7% to 7,430.93\n- Dow Jones +0.9% to 50,539.10\n- Nasdaq Composite +0.6% to 25,187.15\n\nCoverage of the index noted an unusually fast retreat in the fear gauge on recent weekly closes; the Dec. 25 print is another lower close on the day stocks firmed.\n\nWhich index do you watch first when the VIX prints a new session low?",
+        "body": "$ORCL finished at 120.04, up 2.22 (+1.9%) on the session.\n\nThe Wall Street Journal reported that stock analysts are betting on Amazon and Alphabet, and also SpaceX and Oracle, as tech\u2019s 2027 standouts\u2014not only the usual megacap handful.\n\nOracle traded between 118.90 and 120.81; prior close was 117.82.\n\nWhich AI-linked megacap are you tracking into year-end?",
         "skip_reason": "",
         "supporting_data": [
-          "VIX close: 14.82 \u2014 FMP_INDEX ^VIX",
-          "VIX change: -0.86 \u2014 FMP_INDEX ^VIX",
-          "VIX changesPercentage: -5.5% \u2014 FMP_INDEX ^VIX",
-          "VIX previousClose: 15.68 \u2014 FMP_INDEX ^VIX",
-          "VIX dayHigh: 17.26 \u2014 FMP_INDEX ^VIX",
-          "VIX dayLow: 14.82 \u2014 FMP_INDEX ^VIX",
-          "S&P 500: 7,430.93 (+0.7%) \u2014 FMP_INDEX ^GSPC",
-          "Dow Jones: 50,539.10 (+0.9%) \u2014 FMP_INDEX ^DJI",
-          "Nasdaq Composite: 25,187.15 (+0.6%) \u2014 FMP_INDEX ^IXIC"
+          "ORCL close: 120.04 \u2014 mega_caps / FMP EOD",
+          "ORCL change: +2.22 \u2014 mega_caps / FMP EOD",
+          "ORCL changesPercentage: +1.9% \u2014 mega_caps / FMP EOD",
+          "ORCL day range: 118.90\u2013120.81 \u2014 mega_caps / FMP EOD",
+          "ORCL previousClose: 117.82 \u2014 mega_caps / FMP EOD"
         ],
-        "source_url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
-        "source_notes": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/"
+        "source_url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+        "source_notes": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826"
       },
       {
-        "title": "Mastercard prints 52-week high at 685.49",
+        "title": "UnitedHealth adds 1.2% to 350.35",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$MA finished at 685.49, up 12.12 on the day.\n\nThe close matches the 52-week high in the session profile (year high 685.49).\n\nPayment and enterprise software peers also advanced:\n\n- $V +1.5% to 447.41\n- $CRM +1.9% to 156.67\n- $ORCL +1.9% to 120.04\n- $MSFT +1.4% to 466.63\n\nThe S&P 500 added 0.7% to 7,430.93 on the same date.\n\nHoliday-week commentary framed a broad U.S. equity bid as the year-end window continued.\n\nDo payment networks or software names lead your watchlist when the S&P is above 7400?",
+        "body": "$UNH closed at 350.35, up 4.04 (+1.2%).\n\nThe session range ran from 346.00 to 353.63; the prior close was 346.31.\n\nVolume on the print was 2,049,338 shares.\n\nHow are you weighing health-care megacaps versus the big tech tape this week?",
         "skip_reason": "",
         "supporting_data": [
-          "MA price: 685.49 \u2014 FMP mega_caps MA",
-          "MA change: 12.12 \u2014 FMP mega_caps MA",
-          "MA changesPercentage: 1.8% \u2014 FMP mega_caps MA",
-          "MA yearHigh: 685.49 \u2014 FMP mega_caps MA",
-          "V: 447.41 (+1.5%) \u2014 FMP mega_caps V",
-          "CRM: 156.67 (+1.9%) \u2014 FMP mega_caps CRM",
-          "ORCL: 120.04 (+1.9%) \u2014 FMP mega_caps ORCL",
-          "MSFT: 466.63 (+1.4%) \u2014 FMP mega_caps MSFT",
-          "S&P 500: 7,430.93 (+0.7%) \u2014 FMP_INDEX ^GSPC"
+          "UNH close: 350.35 \u2014 mega_caps / FMP EOD",
+          "UNH change: +4.04 \u2014 mega_caps / FMP EOD",
+          "UNH changesPercentage: +1.2% \u2014 mega_caps / FMP EOD",
+          "UNH dayHigh: 353.63 \u2014 mega_caps / FMP EOD",
+          "UNH dayLow: 346.00 \u2014 mega_caps / FMP EOD",
+          "UNH previousClose: 346.31 \u2014 mega_caps / FMP EOD",
+          "UNH volume: 2,049,338 \u2014 mega_caps / FMP EOD"
         ],
-        "source_url": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close",
-        "source_notes": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close"
+        "source_url": "https://financialmodelingprep.com/stable/quote?symbol=UNH",
+        "source_notes": "https://financialmodelingprep.com/stable/quote?symbol=UNH"
       },
       {
-        "title": "AMD slips 1.3% on Dec. 25 session",
+        "title": "Microsoft leads software lifts near 1.4%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$AMD closed at 481.10, down 6.52 for a 1.3% session decline.\n\nThe day\u2019s range was 478.04 to 492.17.\n\nOther large semiconductor-related names mixed:\n\n- $NVDA +0.7% to 141.83\n- $TSM -0.5% to 348.11\n- $AVGO -0.3% to 398.38\n\nRecent coverage tied chip-sector volatility to Washington\u2019s export legislation and U.S.\u2013China trade friction, without a company-specific earnings release in the Dec. 25 feed.\n\nThe Nasdaq Composite still finished up 0.6% at 25,187.15.\n\nWhen chip policy is in the headlines, do you track equipment makers, foundries, or designers first?",
+        "body": "The Nasdaq Composite closed at 25,187.15, up 158.19 (+0.6%) on the session.\n\nAmong software-heavy megacaps on the same close:\n\n- $MSFT +1.4% to 466.63\n- $CRM +1.9% to 156.67\n\nMicrosoft\u2019s range was 462.58\u2013466.83; Salesforce\u2019s was 154.45\u2013157.03.\n\nAre you grouping cloud and CRM names with the AI narrative, or keeping them separate?",
         "skip_reason": "",
         "supporting_data": [
-          "AMD price: 481.10 \u2014 FMP mega_caps AMD",
-          "AMD change: -6.52 \u2014 FMP mega_caps AMD",
-          "AMD changesPercentage: -1.3% \u2014 FMP mega_caps AMD",
-          "AMD dayLow: 478.04 \u2014 FMP mega_caps AMD",
-          "AMD dayHigh: 492.17 \u2014 FMP mega_caps AMD",
-          "NVDA: 141.83 (+0.7%) \u2014 FMP mega_caps NVDA",
-          "TSM: 348.11 (-0.5%) \u2014 FMP mega_caps TSM",
-          "AVGO: 398.38 (-0.3%) \u2014 FMP mega_caps AVGO",
-          "Nasdaq Composite: 25,187.15 (+0.6%) \u2014 FMP_INDEX ^IXIC"
+          "^IXIC close: 25,187.15 \u2014 indexes / FMP EOD",
+          "^IXIC change: +158.19 \u2014 indexes / FMP EOD",
+          "^IXIC changesPercentage: +0.6% \u2014 indexes / FMP EOD",
+          "MSFT close: 466.63 \u2014 mega_caps / FMP EOD",
+          "MSFT changesPercentage: +1.4% \u2014 mega_caps / FMP EOD",
+          "CRM close: 156.67 \u2014 mega_caps / FMP EOD",
+          "CRM changesPercentage: +1.9% \u2014 mega_caps / FMP EOD",
+          "MSFT dayHigh/dayLow: 466.83 / 462.58 \u2014 mega_caps / FMP EOD",
+          "CRM dayHigh/dayLow: 157.03 / 154.45 \u2014 mega_caps / FMP EOD"
         ],
-        "source_url": "https://seekingalpha.com/article/4980300-im-staying-long-through-the-chip-ban",
-        "source_notes": "https://seekingalpha.com/article/4980300-im-staying-long-through-the-chip-ban"
+        "source_url": "https://financialmodelingprep.com/stable/quote?symbol=MSFT",
+        "source_notes": "https://financialmodelingprep.com/stable/quote?symbol=MSFT"
       },
       {
-        "title": "U.S. cash session \u2014 December 25, 2026",
+        "title": "U.S. cash session \u2014 December 26, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "U.S. equities closed higher on Dec. 25, 2026.\nThe S&P 500 gained 52.49 points to 7,430.93, a 0.7% move, with an intraday span of 7,393.87 to 7,436.59.\n\nThe Dow Jones Industrial Average rose 432.60 to 50,539.10, up 0.9% on the session, trading between 50,223.47 and 50,554.51.\n\nThe Nasdaq Composite added 158.19 points to 25,187.15, a 0.6% advance.\nThe Russell 2000 rose 0.5% to 2,701.40.\n\nThe VIX fell 5.5% to 14.82, down 0.86 from the prior close of 15.68, after touching 17.26 intraday.\n\nAmong megacaps, $MA led payment names with a 1.8% gain to 685.49 at the 52-week high.\n$V rose 1.5% to 447.41.\n$CRM and $ORCL each gained 1.9%, to 156.67 and 120.04.\n$MSFT was up 1.4% to 466.63.\n$GOOGL and $GOOG added 1.2% and 1.3%, to 292.91 and 289.20.\n$META rose 0.9% to 736.89.\n$AAPL gained 0.9% to 345.67.\n$NVDA closed up 0.7% at 141.83 on heavy volume in the actives list.\n\nChip-linked names were split: $AMD fell 1.3% to 481.10, $TSM slipped 0.5% to 348.11, and $AVGO eased 0.3% to 398.38.\n$PG, $JNJ, $ABBV, $XOM, and $HD posted modest gains in the 0.3% to 0.8% range.\n$AMZN ticked up 0.4% to 274.21.\n$BABA was flat-ish at 85.29, up 0.2%.\n\nThe economic calendar for the date listed U.S. CFTC speculative positioning releases and a Baker Hughes oil rig count slot; the injected feed did not include new macro actuals for those items.\nThe earnings calendar was empty.\n\nTreasury snapshot data dated 2026-12-24 showed a 10-year yield at 5.0% and a 2s10s spread of 0.19.\n\nGold futures were unchanged at 3,646.70 for the session.\nBrent crude declined 0.5% to 87.99.\nThe oil ETF proxy $USO fell 1.1% to 136.02.\nThe dollar fund $UUP slipped 0.2% to 29.68.\nBitcoin traded at 48,938.98, down 1.8% on the session.\n\nOverseas benchmarks in the feed were mixed: Japan\u2019s Nikkei 225 fell 0.6% to 60,245.04, the FTSE 100 rose 0.3% to 10,938.00, the Hang Seng gained 0.5% to 22,697.40, and the Germany proxy $EWG rose 1.4% to 41.24.\n\nHeadlines in the bundle emphasized the year-end equity bid and volatility\u2019s retreat; there was no sector ETF performance table in the injected sector array for this close.",
+        "body": "The S&P 500 settled at 7,430.93, up 52.49 points (+0.7%), after trading between 7,393.87 and 7,436.59.\n\nThe Dow Jones Industrial Average finished at 50,539.10, up 432.60 (+0.9%), with an intraday span of 50,223.47\u201350,554.51.\n\nThe Nasdaq Composite closed at 25,187.15, up 158.19 (+0.6%); the Russell 2000 rose 12.62 (+0.5%) to 2,701.40.\n\nThe CBOE Volatility Index ended at 14.82, down 0.86 (-5.5%), with a session high of 17.26 and a low matching the close at 14.82.\n\nCoverage of the week noted Wall Street finishing higher, with Core PCE matching expectations at 0.2% month over month and 3.4% year over year, and a six-month extension of the U.S.\u2013China trade truce\u2014context from the week\u2019s narrative, not a separate release listed for Dec. 26 in the calendar feed.\n\nMega-cap tech logged green closes:\n- $MSFT +1.4% to 466.63\n- $ORCL +1.9% to 120.04\n- $CRM +1.9% to 156.67\n- $GOOGL +1.2% to 292.91\n- $GOOG +1.3% to 289.20\n- $META +0.9% to 736.89\n- $AAPL +0.9% to 345.67\n- $NVDA +0.7% to 141.83\n\namong active names.\n\n$NFLX rose 1.3% to 65.59; $AMZN gained 0.4% to 274.21.\n$TSM slipped 0.5% to 348.11.\n\nConsumer and health names moved up with the tape:\n- $PEP +1.6% to 141.93\n- $PG +0.8% to 176.49\n- $KO +0.5% to 94.07\n- $WMT +1.1% to 124.71\n- $COST +0.5% to 1,051.81\n- $UNH +1.2% to 350.35\n- $JNJ +0.6% to 257.76\n\nEnergy majors edged higher while crude benchmarks softened:\n- $XOM +0.6% to 160.16\n- $CVX +0.6% to 209.73\n\nthe United States Oil Fund ($USO) closed at 136.02, down 1.45 (-1.1%), and Brent crude was 87.99, down 0.46 (-0.5%).\n\nGold futures were unchanged at 3,646.70 for the session; the Invesco DB US Dollar Index Bullish Fund ($UUP) slipped 0.2% to 29.68, and Bitcoin ($BTCUSD) was effectively flat at 49,299.64.\n\nTreasury yields in the feed carried a Dec. 24 stamp: the 10-year at 5.0% and the 2s10s spread at 0.19 percentage points.\n\nOverseas benchmarks in the package mixed: Japan\u2019s Nikkei 225 fell 0.6% to 60,245.04; the FTSE 100 rose 0.3% to 10,938.00; the Hang Seng gained 0.5% to 22,697.40; the Germany proxy (EWG) rose 1.4% to 41.24.\n\nThe sector rankings array was empty for this pull.\nThe economic and earnings calendars for the session also came through empty; liquid gainers and losers were led by smaller names such as $FLD (+28.1%) and $RPGL (-18.9%), outside the megacap focus of the session tape.",
         "skip_reason": "",
         "supporting_data": [
-          "session_date: 2026-12-25 \u2014 FMP_DATA",
-          "S&P 500: 7,430.93 (+0.7%, +52.49) \u2014 FMP_INDEX ^GSPC",
-          "Dow Jones: 50,539.10 (+0.9%, +432.60) \u2014 FMP_INDEX ^DJI",
-          "Nasdaq Composite: 25,187.15 (+0.6%, +158.19) \u2014 FMP_INDEX ^IXIC",
-          "Russell 2000: 2,701.40 (+0.5%) \u2014 FMP_INDEX ^RUT",
-          "VIX: 14.82 (-5.5%) \u2014 FMP_INDEX ^VIX",
-          "MA: 685.49 (+1.8%) \u2014 FMP mega_caps MA",
-          "AMD: 481.10 (-1.3%) \u2014 FMP mega_caps AMD",
-          "NVDA: 141.83 (+0.7%) \u2014 FMP mega_caps NVDA",
-          "year10 Treasury: 5.0% \u2014 FMP_DATA treasury",
-          "spread_2s10s: 0.19 \u2014 FMP_DATA treasury",
-          "Gold: 3,646.70 (0.0%) \u2014 FMP cross_asset gold",
-          "Brent: 87.99 (-0.5%) \u2014 FMP cross_asset brent",
-          "BTC: 48,938.98 (-1.8%) \u2014 FMP cross_asset btc",
-          "Nikkei: 60,245.04 (-0.6%) \u2014 FMP overseas ^N225"
+          "^GSPC: 7,430.93, +0.7% \u2014 indexes",
+          "^DJI: 50,539.10, +432.60, +0.9% \u2014 indexes",
+          "^IXIC: 25,187.15, +0.6% \u2014 indexes",
+          "^RUT: 2,701.40, +0.5% \u2014 indexes",
+          "^VIX: 14.82, -5.5% \u2014 indexes",
+          "Core PCE context (0.2% m/m, 3.4% y/y): Seeking Alpha week recap in news feed",
+          "USO: 136.02, -1.1% \u2014 cross_asset",
+          "BZUSD: 87.99, -0.5% \u2014 cross_asset",
+          "GCUSD: 3,646.70, 0.0% \u2014 cross_asset",
+          "UUP: 29.68, -0.2% \u2014 cross_asset",
+          "BTCUSD: 49,299.64, 0.0% \u2014 cross_asset",
+          "Treasury 10y: 5.0%, spread_2s10s: 0.19 \u2014 treasury (date 2026-12-24)",
+          "^N225: 60,245.04, -0.6% \u2014 overseas",
+          "Megacap figures as cited \u2014 mega_caps"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde",
-        "source_notes": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
+        "source_url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
+        "source_notes": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-25",
-    "generated_at": "2026-12-25T23:38:35-05:00",
-    "draft_path": "drafts/2026-12-25-week-ahead.md",
+    "session_date": "2026-12-26",
+    "generated_at": "2026-12-26T23:21:01-05:00",
+    "draft_path": "drafts/2026-12-26-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "US index benchmarks after the Dec. 25 close",
+        "title": "FOMC minutes land Tuesday evening",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$S&P 500 proxy context: ^GSPC closed at 7,430.93, up 0.7% (+52.49 pts) on the session in the feed.\n\n^IXIC (Nasdaq Composite): 25,187.15, up 0.6% (+158.19).\n\n^DJI (Dow Jones Industrial Average): 50,539.10, up 0.9% (+432.60).\n\n^RUT (Russell 2000): 2,701.40, up 0.5% (+12.62).\n\nThe economic calendar block in this pull stops at 2026-12-23; nothing later is listed to time the next prints.\n\nThat leaves benchmark levels and any new dates the feed adds as the first hard checkpoints when US cash markets reopen.\n\nWhich index are you using as your year-end reference line?",
+        "body": "Tuesday, Dec. 30 \u2014 7:00 p.m.\nET\n\nFOMC Minutes (U.S.)\n\nHigh impact on the calendar\n\nThese are the detailed record of the Federal Open Market Committee\u2019s last gathering \u2014 the group that sets the short-term interest-rate target.\n\nReaders use them to see how policymakers framed inflation, jobs, and financial conditions in their own words.\n\nNo rate decision ships with this release; only the account of what was said.\n\nWhat do you look for first when the minutes drop \u2014 inflation, labor, or credit?",
         "skip_reason": "",
         "supporting_data": [
-          "^GSPC close: 7,430.93 \u2014 FMP indexes ^GSPC",
-          "^GSPC session change: +0.7% (+52.49) \u2014 FMP indexes ^GSPC",
-          "^IXIC close: 25,187.15 (+0.6%) \u2014 FMP indexes ^IXIC",
-          "^DJI close: 50,539.10 (+0.9%, +432.60) \u2014 FMP indexes ^DJI",
-          "^RUT close: 2,701.40 (+0.5%) \u2014 FMP indexes ^RUT",
-          "Last calendar date in feed: 2026-12-23 \u2014 FMP economic_calendar"
+          "Event date/time: 2026-12-30 19:00:00 (America/New_York) \u2014 source: FMP economic calendar (week-ahead feed)",
+          "Event: FOMC Minutes \u2014 source: FMP economic calendar (week-ahead feed)",
+          "Impact: High \u2014 source: FMP economic calendar (week-ahead feed)",
+          "Week window: 2026-12-28 through 2027-01-01 \u2014 source: FMP_DATA week_start / week_end"
         ],
-        "source_url": "https://www.barrons.com/articles/stocks-today-indexes-bounce-first-day-santa-rally-90e4cdde",
-        "source_notes": "https://www.barrons.com/articles/stocks-today-indexes-bounce-first-day-santa-rally-90e4cdde"
+        "source_url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
+        "source_notes": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week"
       },
       {
-        "title": "VIX at 14.82 into year-end week",
+        "title": "Jobless claims trio Dec. 31 at 8:30",
         "status": "ready",
         "kind": "x_idea",
-        "body": "^VIX closed at 14.82 in the feed for 2026-12-25.\n\nSession change: -5.5% (-0.86) versus the prior close of 15.68.\n\nThe VIX is quoted option-implied volatility on the S&P 500 \u2014 a daily reading on how large near-term index swings are priced, not a forecast of direction.\n\nIn this snapshot the year low is 13.52 and the year high is 40.03.\n\nNo subsequent ^VIX print times are included ahead of the next US cash sessions.\n\nAre you tracking implied vol into the first full week of 2027, or only after new macro dates show up?",
+        "body": "Wednesday, Dec. 31 \u2014 8:30 a.m.\nET\n\nThree high-impact U.S. prints, same timestamp:\n\n- Initial Jobless Claims (week ended Dec. 26): consensus 185K, prior 181K\n- Jobless Claims 4-Week Average (Dec. 26): consensus 187K, prior 184.5K\n- Continuing Jobless Claims (week ended Dec. 19): consensus 1,698K, prior 1,652K\n\nInitial claims count new applications for unemployment benefits \u2014 a weekly pulse on layoffs.\n\nContinuing claims track people still on benefits after the first week.\n\nAll three resolve in one data drop at the start of New Year\u2019s Eve.\n\nWhich of the three do you treat as the headline number?",
         "skip_reason": "",
         "supporting_data": [
-          "^VIX close: 14.82 \u2014 FMP indexes ^VIX",
-          "^VIX changesPercentage: -5.5% \u2014 FMP indexes ^VIX",
-          "^VIX change: -0.86 (previousClose 15.68) \u2014 FMP indexes ^VIX",
-          "^VIX yearLow / yearHigh: 13.52 / 40.03 \u2014 FMP indexes ^VIX"
+          "Initial Jobless Claims estimate: 185K \u2014 source: FMP economic calendar",
+          "Initial Jobless Claims previous: 181K \u2014 source: FMP economic calendar",
+          "4-Week Average estimate: 187K \u2014 source: FMP economic calendar",
+          "4-Week Average previous: 184.5K \u2014 source: FMP economic calendar",
+          "Continuing Jobless Claims estimate: 1,698 \u2014 source: FMP economic calendar (Continuing Jobless Claims Dec/19)",
+          "Continuing Jobless Claims previous: 1,652 \u2014 source: FMP economic calendar",
+          "Release time: 2026-12-31 13:30:00 ET \u2014 source: FMP economic calendar"
         ],
-        "source_url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/",
-        "source_notes": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/"
+        "source_url": "https://www.youtube.com/watch?v=TzOJTHlV-pY",
+        "source_notes": "https://www.youtube.com/watch?v=TzOJTHlV-pY"
       },
       {
-        "title": "Calendar feed ends with Dec. 23 labor print",
+        "title": "Trade gap Monday, Chicago PMI Tuesday",
         "status": "ready",
         "kind": "x_idea",
-        "body": "For the week ahead, the feed\u2019s US economic calendar has no rows after 2026-12-23.\n\nThe final high-impact labor line listed:\n\n- Initial Jobless Claims (Dec/19): 181K actual, 190K estimate, 181K previous \u2014 counts new unemployment filings, a weekly read on layoffs.\n\nOther Dec. 23 13:30 ET items still in the same pull include Durable Goods Orders MoM (Nov) at -1.6% actual versus -0.6% estimated (orders for long-lasting factory goods).\n\nCore PCE Price Index YoY (Nov) is also in that cluster at 3.4% actual versus 3.4% estimated (inflation gauge tied to consumer spending).\n\nResolution on **new** dates depends on the calendar updating; this bundle does not list Dec. 26 or later releases.\n\nWhich release type do you want on the watch list first \u2014 labor, inflation, or orders?",
+        "body": "Monday, Dec. 28 \u2014 8:30 a.m.\nET\n\nGoods Trade Balance (November)\n\nConsensus: -$145.8B\n\nPrior: -$149.7B\n\nHigh impact\n\nMeasures whether the U.S. imported more goods than it exported in goods alone \u2014 a monthly read on cross-border demand.\n\nTuesday, Dec. 30 \u2014 2:45 p.m.\nET\n\nChicago PMI (December)\n\nConsensus: 56.6\n\nPrior: 57.4\n\nMedium impact\n\nSurvey of purchasing managers in the Chicago region; readings above 50 point to expansion, below 50 to contraction.\n\nTwo domestic data points bookend the FOMC minutes that same Tuesday night.\n\nDo you watch the trade print for goods only, or pair it with regional PMI?",
         "skip_reason": "",
         "supporting_data": [
-          "Initial Jobless Claims (Dec/19) actual: 181K \u2014 FMP economic_calendar",
-          "Initial Jobless Claims estimate: 190K \u2014 FMP economic_calendar",
-          "Initial Jobless Claims previous: 181K \u2014 FMP economic_calendar",
-          "Calendar timestamp: 2026-12-23 13:30:00 \u2014 FMP economic_calendar",
-          "Durable Goods Orders MoM (Nov) actual: -1.6%, estimate: -0.6% \u2014 FMP economic_calendar",
-          "Core PCE Price Index YoY (Nov) actual: 3.4%, estimate: 3.4% \u2014 FMP economic_calendar"
+          "Goods Trade Balance date: 2026-12-28 13:30:00 ET \u2014 source: FMP economic calendar",
+          "Goods Trade Balance estimate: -145.8 (unit: B USD) \u2014 source: FMP economic calendar",
+          "Goods Trade Balance previous: -149.7 \u2014 source: FMP economic calendar",
+          "Chicago PMI date: 2026-12-30 14:45:00 ET \u2014 source: FMP economic calendar",
+          "Chicago PMI estimate: 56.6 \u2014 source: FMP economic calendar",
+          "Chicago PMI previous: 57.4 \u2014 source: FMP economic calendar",
+          "S&P 500 prior close (Dec. 26 context): 7,430.93 (+0.7%) \u2014 source: FMP_DATA indexes ^GSPC"
         ],
-        "source_url": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close",
-        "source_notes": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close"
+        "source_url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
+        "source_notes": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week"
       }
     ]
   }

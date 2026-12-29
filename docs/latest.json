@@ -1,211 +1,199 @@
 {
-  "updated_at": "2026-12-27T23:49:19-05:00",
+  "updated_at": "2026-12-29T00:57:29-05:00",
   "morning": {
     "mode": "morning",
-    "session_date": "2026-12-27",
-    "generated_at": "2026-12-27T23:48:16-05:00",
-    "draft_path": "drafts/2026-12-27-am.md",
+    "session_date": "2026-12-29",
+    "generated_at": "2026-12-29T00:55:47-05:00",
+    "draft_path": "drafts/2026-12-29-am.md",
     "errors": [],
     "slots": [
       {
-        "title": "Trump calls Fed rates enemy at 4.00\u20134.2%",
+        "title": "Brent up 1.0% as Iran talks fade",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The federal funds rate sits at 4.0%\u20134.2% after a 25 basis-point increase at the Fed\u2019s last 2026 meeting on Dec. 9.\n\nPresident Trump called the central bank the \u201cmost dangerous enemy\u201d of the U.S. and argued it is eroding household wealth, in comments reported ahead of the holiday-shortened week.\n\nReuters and others flag Fed meeting minutes among items investors are watching as 2026 trading winds down.\n\nPrior U.S. index close (Dec. 27 session data): $SPY proxy ^GSPC +0.7% to 7,430.93.\n\nWhat do you watch first when elected officials and the Fed disagree on rates?",
+        "body": "Brent crude settled at 88.86, up 1.0% (+0.87).\n\nWSJ reported oil rose in Asia as prospects for U.S.\u2013Iran talks to end the conflict looked weaker, after Iran dismissed the diplomatic push Vice President JD Vance launched earlier in December.\n\nTrump said Monday the U.S. has \u201ctotal control\u201d of the Strait of Hormuz and that Iran is in its \u201cfinal period,\u201d and that the U.S. is \u201cnot fighting now with Iran,\u201d per CNBC.\n\nWhich energy print do you watch first when Middle East headlines move?",
         "skip_reason": "",
         "supporting_data": [
-          "Federal funds rate band: 4.0%\u20134.2% \u2014 source: FMP news feed (CNBC article text)",
-          "Last Fed move: +25 basis points, Dec. 9, 2026 \u2014 source: FMP news feed (CNBC article text)",
-          "^GSPC close: 7,430.93 (+0.7%) \u2014 source: FMP indexes ^GSPC",
-          "^GSPC change: +52.49 points \u2014 source: FMP indexes ^GSPC"
+          "Brent crude price: 88.86 \u2014 source: FMP cross_asset brent (BZUSD)",
+          "Brent change: +0.87 \u2014 source: FMP cross_asset brent (BZUSD)",
+          "Brent changesPercentage: +1.0% \u2014 source: FMP cross_asset brent (BZUSD)"
         ],
-        "source_url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-        "source_notes": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+        "source_url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff",
+        "source_notes": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff"
       },
       {
-        "title": "Chip export bill heads to law; Nikkei \u22120.3%",
+        "title": "S&P 500 down 0.2% to 7,418.97",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Reporting says tighter rules on exports of advanced chips can take effect even if President Trump declines to sign the bill, which he called \u201cridiculous.\u201d\n\nAsian benchmarks in the feed moved lower alongside that policy story:\n\n- ^N225 (Nikkei 225) \u22120.3% to 60,065.13\n- ^HSI (Hang Seng) \u22121.2% to 22,430.00\n\nThe WSJ tied the Nikkei move to investors weighing U.S. chip-export legislation in thin year-end trade.\n\nU.S. cash indexes finished higher on the prior close in the same data snapshot:\n\n- ^GSPC +0.7% to 7,430.93\n- ^IXIC +0.6% to 25,187.15\n\nHow much do export-control headlines factor into your read of global tech supply chains?",
+        "body": "The S&P 500 closed at 7,418.97, down 11.96 points (\u22120.2%).\n\n- $SPY proxy index ^GSPC \u22120.2% to 7,418.97\n\nThe Nasdaq Composite finished at 25,090.63 (\u22120.4%).\n\nThe Dow Jones Industrial Average was at 50,481.92 (\u22120.1%).\n\nThe VIX \u2014 an index of how much traders expect the S&P 500 to swing \u2014 rose to 15.43 (+4.1%).\n\nInvestors Business Daily described the stock market easing mildly Monday despite the U.S. strike on Cuba, the first major action against that neighbor in 65 years in that framing.\n\nDoes a small index move on a big headline surprise you, or match what you expected?",
         "skip_reason": "",
         "supporting_data": [
-          "^N225: 60,065.13 (\u22120.3%) \u2014 source: FMP overseas ^N225",
-          "^HSI: 22,430.00 (\u22121.2%) \u2014 source: FMP overseas ^HSI",
-          "^GSPC: 7,430.93 (+0.7%) \u2014 source: FMP indexes ^GSPC",
-          "^IXIC: 25,187.15 (+0.6%) \u2014 source: FMP indexes ^IXIC"
+          "S&P 500 price: 7,418.97 \u2014 source: FMP indexes ^GSPC",
+          "S&P 500 change: \u221211.96 \u2014 source: FMP indexes ^GSPC",
+          "S&P 500 changesPercentage: \u22120.2% \u2014 source: FMP indexes ^GSPC",
+          "Nasdaq Composite price: 25,090.63 \u2014 source: FMP indexes ^IXIC",
+          "Nasdaq changesPercentage: \u22120.4% \u2014 source: FMP indexes ^IXIC",
+          "Dow Jones price: 50,481.92 \u2014 source: FMP indexes ^DJI",
+          "Dow changesPercentage: \u22120.1% \u2014 source: FMP indexes ^DJI",
+          "VIX price: 15.43 \u2014 source: FMP indexes ^VIX",
+          "VIX changesPercentage: +4.1% \u2014 source: FMP indexes ^VIX"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
-        "source_notes": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0"
+        "source_url": "https://www.investors.com/market-trend/the-big-picture/stock-market-eases-after-u-s-attack-on-cuba-why-a-big-wad-of-cash-still-benefits-portfolios/",
+        "source_notes": "https://www.investors.com/market-trend/the-big-picture/stock-market-eases-after-u-s-attack-on-cuba-why-a-big-wad-of-cash-still-benefits-portfolios/"
       },
       {
-        "title": "Nov. goods trade gap due; est. \u2212$145.8B",
+        "title": "Nikkei rises 1.0% on Cuba hopes",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Goods Trade Balance (November) \u2014 United States, high impact.\n\nRelease time in the calendar feed: 2026-12-28, 1:30 p.m.\nET (13:30 Eastern).\n\nEstimate: \u2212$145.8 billion.\n\nPrevious: \u2212$149.7 billion.\n\nThe gap measures how much imports exceeded exports in goods; a smaller deficit than the prior month would show up as a less negative number.\n\nBarrons and Reuters also list Fed minutes and housing-related data among items on a light holiday-week schedule.\n\nPrior close: ^DJI +0.9% to 50,539.15; ^RUT +0.5% to 2,701.40 in the same FMP snapshot.\n\nWhat would a narrower goods deficit versus \u2212$149.7B tell you about near-term import demand?",
+        "body": "Japan\u2019s Nikkei 225 settled at 60,521.97, up 1.0% (+574.70).\n\nHong Kong\u2019s Hang Seng Index finished at 22,591.30, up 0.9% (+207.74).\n\nWSJ reported Asian equities rose Tuesday morning on hopes the U.S. attack on Cuba would not escalate into a broader conflict.\n\nReuters also flagged fresh Hong Kong listings for Chinese chip designer Alkaidsemi and battery materials maker Kunlun on the day.\n\nWhen U.S. geopolitics dominate the tape, do you look at Asia first or Europe?",
         "skip_reason": "",
         "supporting_data": [
-          "Goods Trade Balance (Nov) estimate: \u2212145.8 (unit: B USD) \u2014 source: FMP economic_calendar",
-          "Goods Trade Balance (Nov) previous: \u2212149.7 (unit: B USD) \u2014 source: FMP economic_calendar",
-          "Release datetime: 2026-12-28 13:30:00 \u2014 source: FMP economic_calendar",
-          "^DJI: 50,539.15 (+0.9%) \u2014 source: FMP indexes ^DJI",
-          "^RUT: 2,701.40 (+0.5%) \u2014 source: FMP indexes ^RUT"
+          "Nikkei 225 price: 60,521.97 \u2014 source: FMP overseas ^N225",
+          "Nikkei 225 change: +574.70 \u2014 source: FMP overseas ^N225",
+          "Nikkei changesPercentage: +1.0% \u2014 source: FMP overseas ^N225",
+          "Hang Seng price: 22,591.30 \u2014 source: FMP overseas ^HSI",
+          "Hang Seng change: +207.74 \u2014 source: FMP overseas ^HSI",
+          "Hang Seng changesPercentage: +0.9% \u2014 source: FMP overseas ^HSI"
         ],
-        "source_url": "https://www.barrons.com/articles/fed-minutes-housing-data-what-to-watch-this-week-204b2fbb",
-        "source_notes": "https://www.barrons.com/articles/fed-minutes-housing-data-what-to-watch-this-week-204b2fbb"
+        "source_url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b",
+        "source_notes": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b"
       }
     ]
   },
   "close": {
     "mode": "close",
-    "session_date": "2026-12-27",
-    "generated_at": "2026-12-27T23:48:51-05:00",
-    "draft_path": "drafts/2026-12-27.md",
+    "session_date": "2026-12-29",
+    "generated_at": "2026-12-29T00:56:46-05:00",
+    "draft_path": "drafts/2026-12-29.md",
     "errors": [],
     "slots": [
       {
-        "title": "Chip-export bill ink weighs on $AMD",
+        "title": "ASML closes up 4.3% at $1,402.11",
         "status": "ready",
         "kind": "x_idea",
-        "body": "$AMD finished down 1.3% at 481.10.\n\n$ASML slipped 1.5% to 1,344.54.\n\n$TSM eased 0.5% to 348.11.\n\nCoverage tied the pressure overseas and in the group to President Trump saying he would not sign the chip-export legislation and that it would still become law.\n\n$NVDA still closed up 0.7% at 141.83 on the same session.\n\nWhich large chip name moved most on your radar?\n\n#semiconductors",
+        "body": "$ASML +4.3% to 1,402.11.\n\nThe chip-equipment name added 57.57 points from the prior close of 1,344.54.\n\nSession range ran 1,352.51 to 1,406.49 on 1.5M shares.\n\nSemiconductor equipment peers in the same tape mixed: $TSM \u22120.0% to 348.03 and $NVDA 0.0% to 141.85.\n\nWhich chip-supply name stood out most on your screen today?",
         "skip_reason": "",
         "supporting_data": [
-          "AMD change: -1.3% \u2014 mega_caps / FMP quote",
-          "AMD price: 481.10 \u2014 mega_caps / FMP quote",
-          "ASML change: -1.5% \u2014 mega_caps / FMP quote",
-          "ASML price: 1,344.54 \u2014 mega_caps / FMP quote",
-          "TSM change: -0.5% \u2014 mega_caps / FMP quote",
-          "TSM price: 348.11 \u2014 mega_caps / FMP quote",
-          "NVDA change: +0.7% \u2014 mega_caps / FMP quote",
-          "NVDA price: 141.83 \u2014 mega_caps / FMP quote"
+          "ASML change: +4.3% \u2014 FMP mega_caps / quote ASML",
+          "ASML price: 1,402.11 \u2014 FMP mega_caps / quote ASML",
+          "ASML change (points): +57.57 \u2014 FMP mega_caps / quote ASML",
+          "ASML previous close: 1,344.54 \u2014 FMP mega_caps / quote ASML",
+          "ASML day high / low: 1,406.49 / 1,352.51 \u2014 FMP mega_caps / quote ASML",
+          "ASML volume: 1,504,687 \u2014 FMP mega_caps / quote ASML"
         ],
-        "source_url": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0",
-        "source_notes": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0"
+        "source_url": "https://financialmodelingprep.com/stable/quote?symbol=ASML",
+        "source_notes": "https://financialmodelingprep.com/stable/quote?symbol=ASML"
       },
       {
-        "title": "S&P 500 up 0.7% to 7430.93",
+        "title": "Oracle slips 2.1% to $117.53",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The S&P 500 rose 0.7% to 7,430.93.\n\nThat was a 52.49-point gain from the prior close of 7,378.44.\n\nThe Nasdaq Composite added 0.6% to 25,187.15.\n\nThe Russell 2000 ticked up 0.5% to 2,701.40.\n\nOne note in the feed described the index at 7,430.93 as about 40 points above its 200-day moving average \u2014 a line many traders use as a long-term trend reference.\n\nHow do you read a narrow cushion above that line?\n\n#SP500",
+        "body": "$ORCL \u22122.1% to 117.53.\n\nThe stock fell 2.51 from the prior close of 120.04.\n\nThe day\u2019s range was 115.45 to 117.85 on roughly 15.2M shares.\n\nAmong other large software and cloud names in the feed: $MSFT \u22120.6% to 463.73.\n\nHow much weight do you give single-session moves in enterprise software names?",
         "skip_reason": "",
         "supporting_data": [
-          "S&P 500 change: +0.7% \u2014 indexes ^GSPC / FMP quote",
-          "S&P 500 price: 7,430.93 \u2014 indexes ^GSPC / FMP quote",
-          "S&P 500 point change: +52.49 \u2014 indexes ^GSPC / FMP quote",
-          "S&P 500 previous close: 7,378.44 \u2014 indexes ^GSPC / FMP quote",
-          "Nasdaq change: +0.6% \u2014 indexes ^IXIC / FMP quote",
-          "Nasdaq price: 25,187.15 \u2014 indexes ^IXIC / FMP quote",
-          "Russell 2000 change: +0.5% \u2014 indexes ^RUT / FMP quote",
-          "Russell 2000 price: 2,701.40 \u2014 indexes ^RUT / FMP quote"
+          "ORCL change: \u22122.1% \u2014 FMP mega_caps / quote ORCL",
+          "ORCL price: 117.53 \u2014 FMP mega_caps / quote ORCL",
+          "ORCL change (points): \u22122.51 \u2014 FMP mega_caps / quote ORCL",
+          "ORCL previous close: 120.04 \u2014 FMP mega_caps / quote ORCL",
+          "ORCL day high / low: 117.85 / 115.45 \u2014 FMP mega_caps / quote ORCL",
+          "ORCL volume: 15,218,595 \u2014 FMP mega_caps / quote ORCL",
+          "MSFT change: \u22120.6% \u2014 FMP mega_caps / quote MSFT",
+          "MSFT price: 463.73 \u2014 FMP mega_caps / quote MSFT"
         ],
-        "source_url": "https://seekingalpha.com/article/4980480-santa-rally-reclaims-200-day",
-        "source_notes": "https://seekingalpha.com/article/4980480-santa-rally-reclaims-200-day"
+        "source_url": "https://financialmodelingprep.com/stable/quote?symbol=ORCL",
+        "source_notes": "https://financialmodelingprep.com/stable/quote?symbol=ORCL"
       },
       {
-        "title": "Dow adds 432.65 points, 0.9%",
+        "title": "Nasdaq tech sector +0.8% as S&P slips 0.2%",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The Dow Jones Industrial Average rose 0.9% to 50,539.15.\n\nThat was a 432.65-point move from the prior close of 50,106.50.\n\nLarge names also closed higher on the same session:\n\n- $MSFT +1.4% to 466.63\n- $CRM +1.9% to 156.67\n- $GOOGL +1.2% to 292.91\n- $PEP +1.6% to 141.93\n\nThe S&P 500 was up 0.7% on the day; the Nasdaq was up 0.6%.\n\nDid the Dow\u2019s lead surprise you versus the Nasdaq?",
+        "body": "S&P 500 \u22120.2% to 7,418.97 (\u221211.96 points).\n\nNasdaq Composite \u22120.4% to 25,090.63.\n\nNasdaq technology sector average: +0.8%.\n\nNamed movers in that group from the feed:\n\n- $ASML +4.3% to 1,402.11\n- $AVGO +1.4% to 404.12\n- $AMD +0.6% to 484.13\n\nUtilities averaged \u22120.7%, the weakest sector line in the feed.\n\nHealthcare averaged \u22120.4%.\n\nDoes sector divergence like this change how you read a flat-to-down index day?",
         "skip_reason": "",
         "supporting_data": [
-          "Dow change: +0.9% \u2014 indexes ^DJI / FMP quote",
-          "Dow price: 50,539.15 \u2014 indexes ^DJI / FMP quote",
-          "Dow point change: +432.65 \u2014 indexes ^DJI / FMP quote",
-          "Dow previous close: 50,106.50 \u2014 indexes ^DJI / FMP quote",
-          "MSFT change: +1.4% \u2014 mega_caps / FMP quote",
-          "MSFT price: 466.63 \u2014 mega_caps / FMP quote",
-          "CRM change: +1.9% \u2014 mega_caps / FMP quote",
-          "CRM price: 156.67 \u2014 mega_caps / FMP quote",
-          "GOOGL change: +1.2% \u2014 mega_caps / FMP quote",
-          "GOOGL price: 292.91 \u2014 mega_caps / FMP quote",
-          "PEP change: +1.6% \u2014 mega_caps / FMP quote",
-          "PEP price: 141.93 \u2014 mega_caps / FMP quote",
-          "S&P 500 change: +0.7% \u2014 indexes ^GSPC / FMP quote",
-          "Nasdaq change: +0.6% \u2014 indexes ^IXIC / FMP quote"
+          "^GSPC change: \u22120.2% \u2014 FMP indexes / quote ^GSPC",
+          "^GSPC price: 7,418.97 \u2014 FMP indexes / quote ^GSPC",
+          "^GSPC change (points): \u221211.96 \u2014 FMP indexes / quote ^GSPC",
+          "^IXIC change: \u22120.4% \u2014 FMP indexes / quote ^IXIC",
+          "^IXIC price: 25,090.63 \u2014 FMP indexes / quote ^IXIC",
+          "Technology sector averageChange: +0.8% (0.81 rounded) \u2014 FMP sectors",
+          "Utilities sector averageChange: \u22120.7% \u2014 FMP sectors",
+          "Healthcare sector averageChange: \u22120.4% \u2014 FMP sectors",
+          "ASML / AVGO / AMD percentages and prices \u2014 FMP mega_caps"
         ],
-        "source_url": "https://financialmodelingprep.com/api/v3/quote/^DJI,^GSPC,^IXIC",
-        "source_notes": "https://financialmodelingprep.com/api/v3/quote/^DJI,^GSPC,^IXIC"
+        "source_url": "https://financialmodelingprep.com/stable/sector-performance",
+        "source_notes": "https://financialmodelingprep.com/stable/sector-performance"
       },
       {
-        "title": "U.S. session log \u2014 December 27, 2026",
+        "title": "U.S. session log \u2014 December 29, 2026",
         "status": "ready",
         "kind": "x_recap",
-        "body": "U.S. equity benchmarks finished higher in the close data dated 2026-12-27.\nThe S&P 500 rose 0.7% to 7,430.93, gaining 52.49 points from a prior close of 7,378.44.\nThe Dow Jones Industrial Average led on percentage terms among the majors, up 0.9% to 50,539.15 for a 432.65-point session.\n\nThe Nasdaq Composite closed up 0.6% at 25,187.15, with a session range between 25,108.72 and 25,258.41 in the feed.\nThe Russell 2000 added 0.5% to 2,701.40.\nNo macroeconomic release appeared in the injected economic calendar for this recap.\n\nNews flow around advanced chip exports \u2014 including reports that restrictions could proceed without a presidential signature \u2014 overlapped with weaker closes in several semiconductor-related megacaps.\nAdvanced Micro Devices fell 1.3% to 481.10.\nASML declined 1.5% to 1,344.54.\nTaiwan Semiconductor slipped 0.5% to 348.11.\nBroadcom edged down 0.3% to 398.38.\nNVIDIA still finished higher, up 0.7% to 141.83 on volume of 116821516 shares in the quote data.\n\nSoftware and platform megacaps broadly participated in the green index day.\nMicrosoft gained 1.4% to 466.63.\nSalesforce rose 1.9% to 156.67.\nAlphabet Class A shares added 1.2% to 292.91.\nMeta Platforms climbed 0.9% to 736.89.\nApple shares rose 0.9% to 345.67.\nAmazon.com ticked up 0.4% to 274.21.\n\nDefensive and health-care heavyweights also closed higher in the injected set.\nPepsiCo rose 1.6% to 141.93.\nUnitedHealth added 1.2% to 350.35.\nJohnson & Johnson gained 0.6% to 257.76.\nAbbVie was up 0.6% to 292.62.\nCoca-Cola rose 0.5% to 94.07.\n\nThe CBOE Volatility Index fell 5.5% to 14.82, down 0.86 point from a prior close of 15.68, with an intraday high of 17.26 in the quote.\nTreasury yields in the injected snapshot carried a 2026-12-24 date: the 10-year stood at 5.0%, the 2-year at 4.8%, and the 2s10s spread at 0.19 percentage point.\n\nGold futures slid 0.8% to 3,616.50.\nThe United States Oil Fund proxy closed down 1.1% at 136.02.\nBrent crude in the commodity feed rose 0.2% to 88.18.\nThe Invesco dollar-bullish fund proxy dipped 0.2% to 29.68.\nBitcoin USD quoted down 1.9% at 48,282.96.\n\nOverseas indexes in the feed moved separately from the U.S. cash close.\nJapan\u2019s Nikkei 225 fell 0.3% to 60,063.80.\nHong Kong\u2019s Hang Seng declined 1.2% to 22,429.00.\nThe FTSE 100 rose 0.3% to 10,938.00.\nThe Germany proxy ETF labeled DAX in the bundle gained 1.4% to 41.24.\n\nSector performance tables were empty in this injection, so leadership by industry group is not listed here.\nThe earnings calendar block was also empty \u2014 no after-close EPS actuals were attached to this file.\nAmong liquid losers, Republic Power Group Limited was down 18.9% at 24.18 in the screen data.",
+        "body": "The S&P 500 finished at 7,418.97, down 11.96 points or 0.2% from the prior close of 7,430.93, with an intraday range of 7,379.10 to 7,422.55.\n\nThe Nasdaq Composite lost 0.4%, closing at 25,090.63 after a low of 24,879.40, while the Dow Jones Industrial Average slipped 0.1% to 50,481.92 and the Russell 2000 fell 0.3% to 2,692.19.\n\nThe VIX rose 4.1% to 15.43 from 14.82, with an intraday high of 17.29, as the equity benchmarks printed small red numbers.\n\nCoverage in the feed tied the broader tone to geopolitical headlines, including reporting that the stock market eased after the U.S. attack on Cuba and that Asian equities had risen on hopes that escalation would stay limited.\n\nOn Nasdaq sector averages for the session, technology led at +0.8%, real estate was +0.4%, and communication services +0.3%, while utilities lagged at \u22120.7%, industrials \u22120.3%, consumer defensive \u22120.3%, healthcare \u22120.4%, and energy \u22120.2%.\n\nAmong megacap technology and semiconductors, ASML closed up 4.3% at 1,402.11, Broadcom added 1.4% to 404.12, AMD rose 0.6% to 484.13, and NVIDIA finished flat at 141.85 on very high volume in the actives list.\n\nSoftware and internet heavies were softer: Oracle fell 2.1% to 117.53, Meta Platforms declined 1.1% to 729.11, Alphabet Class A shares lost 0.9% to 290.16, Apple slipped 0.6% to 343.76, and Microsoft eased 0.6% to 463.73.\n\nAlibaba\u2019s U.S. listing closed down 2.4% at 83.26, inside a day range of 82.80 to 83.54, among the larger ADR declines in the megacap set.\n\nEnergy equities did not uniformly track crude: Exxon Mobil rose 0.8% to 161.40 while the oil-sensitive United States Oil Fund ETF slipped 0.4% to 135.50.\n\nIn commodities and FX from the feed, Brent crude futures rose 1.0% to 88.85, gold futures gained 0.5% to 3,620.40, the Invesco dollar bull fund ticked up 0.3% to 29.78, and bitcoin was essentially unchanged at 48,961.62.\n\nTreasury snapshot dated 2026-12-28 in the feed showed the 10-year at 5.0% and the 2s10s spread at 0.19 percentage points.\n\nThe economic calendar for the session listed October home-price and Case-Shiller releases at 2:00 p.m.\nET with published estimates and prior readings in the feed; no actual release values were included in this data pull.\n\nOverseas indexes outside U.S. hours in the same package included the Nikkei 225 up 1.0% at 60,521.46 and the Hang Seng up 0.9% at 22,588.97, while the FTSE 100 rose 0.3% to 10,938.00.\n\nEarnings results in the feed\u2019s earnings calendar were empty for this session, so the tape was driven by index, sector, and single-name price moves rather than reported corporate actuals.",
         "skip_reason": "",
         "supporting_data": [
-          "Session date: 2026-12-27 \u2014 FMP_DATA session_date",
-          "S&P 500: +0.7% / 7,430.93 / +52.49 \u2014 indexes ^GSPC",
-          "Dow: +0.9% / 50,539.15 / +432.65 \u2014 indexes ^DJI",
-          "Nasdaq: +0.6% / 25,187.15 \u2014 indexes ^IXIC",
-          "Russell 2000: +0.5% / 2,701.40 \u2014 indexes ^RUT",
-          "VIX: -5.5% / 14.82 \u2014 indexes ^VIX",
-          "AMD: -1.3% / 481.10 \u2014 mega_caps",
-          "ASML: -1.5% / 1,344.54 \u2014 mega_caps",
-          "TSM: -0.5% / 348.11 \u2014 mega_caps",
-          "NVDA: +0.7% / 141.83 \u2014 mega_caps",
-          "MSFT: +1.4% / 466.63 \u2014 mega_caps",
-          "10-year Treasury: 5.0% \u2014 treasury",
-          "Gold: -0.8% / 3,616.50 \u2014 cross_asset gold",
-          "BTC: -1.9% / 48,282.96 \u2014 cross_asset btc",
-          "Nikkei: -0.3% / 60,063.80 \u2014 overseas ^N225"
+          "^GSPC, ^IXIC, ^DJI, ^RUT, ^VIX \u2014 levels and changesPercentage \u2014 FMP indexes",
+          "Sector averageChange array \u2014 FMP sectors (2026-12-29)",
+          "Mega_caps ASML, AVGO, AMD, NVDA, ORCL, META, GOOGL, AAPL, MSFT, BABA, XOM \u2014 FMP mega_caps",
+          "cross_asset gold, brent, wti (USO), dxy (UUP), btc \u2014 FMP cross_asset",
+          "treasury year10, spread_2s10s \u2014 FMP treasury",
+          "overseas ^N225, ^HSI, ^FTSE \u2014 FMP overseas",
+          "news: Investors.com Cuba/market ease; WSJ Asian equities \u2014 FMP news urls"
         ],
-        "source_url": "https://tickeralpha.ai/docs/latest.json",
-        "source_notes": "https://tickeralpha.ai/docs/latest.json"
+        "source_url": "https://financialmodelingprep.com/stable/batch-index-quotes?symbols=^GSPC,^IXIC,^DJI,^RUT,^VIX",
+        "source_notes": "https://financialmodelingprep.com/stable/batch-index-quotes?symbols=^GSPC,^IXIC,^DJI,^RUT,^VIX"
       }
     ]
   },
   "week-ahead": {
     "mode": "week-ahead",
-    "session_date": "2026-12-27",
-    "generated_at": "2026-12-27T23:49:19-05:00",
-    "draft_path": "drafts/2026-12-27-week-ahead.md",
+    "session_date": "2026-12-29",
+    "generated_at": "2026-12-29T00:57:29-05:00",
+    "draft_path": "drafts/2026-12-29-week-ahead.md",
     "errors": [],
     "slots": [
       {
-        "title": "Fed minutes drop Wednesday at 7 p.m.",
+        "title": "Jobless filings print lands Wednesday 1:30 p.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "The FOMC minutes land Wednesday, Dec. 30, at 7:00 p.m.\nET.\n\nThey summarize the discussion behind the Dec. 9 decision that brought the federal funds rate to 4.0%\u20134.2%.\n\nThere is no forecast number attached to the release \u2014 it is a record of what was said in the room.\n\nMarkets closed the prior session with the S&P 500 at 7,430.93, up 0.7% on the day.\n\nThe VIX finished at 14.82, down 5.5%.\n\nWhat do you watch first when the minutes publish \u2014 the vote narrative or the inflation wording?",
+        "body": "Initial Jobless Claims (Dec/26) is scheduled for Wednesday, Dec. 31, at 1:30 p.m.\nET.\n\nThe release counts how many people filed for unemployment benefits that week \u2014 a read on how fast layoffs are showing up in the data.\n\nThe estimate in the calendar is 185K.\n\nThe prior print was 181K.\n\nSame time slot also includes continuing claims and the four-week average; this line item is the \u201cnew filings\u201d slice.\n\n#EconCalendar\n\nWhat number are you watching on the claims report?",
         "skip_reason": "",
         "supporting_data": [
-          "FOMC Minutes date/time: 2026-12-30 19:00:00 \u2014 source: economic_calendar (FMP)",
-          "Federal funds rate band after Dec. 9 meeting: 4.0%\u20134.2% \u2014 source: news (CNBC, FMP_DATA)",
-          "S&P 500 close: 7,430.93, +0.7% \u2014 source: indexes ^GSPC (FMP)",
-          "VIX close: 14.82, -5.5% \u2014 source: indexes ^VIX (FMP)"
+          "Initial Jobless Claims estimate: 185K \u2014 source: FMP economic_calendar",
+          "Initial Jobless Claims previous: 181K \u2014 source: FMP economic_calendar",
+          "Release date/time: 2026-12-31 13:30:00 ET \u2014 source: FMP economic_calendar",
+          "Impact: High \u2014 source: FMP economic_calendar"
         ],
-        "source_url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/",
-        "source_notes": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/"
+        "source_url": "https://financialmodelingprep.com/developer/docs/stable/economics-calendar",
+        "source_notes": "https://financialmodelingprep.com/developer/docs/stable/economics-calendar"
       },
       {
-        "title": "Chicago PMI due Tuesday, estimate 56.6",
+        "title": "Midwest factory gauge due Tuesday 2:45 p.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Chicago PMI for December prints Tuesday, Dec. 30, at 2:45 p.m.\nET.\n\nThe estimate in the calendar is 56.6.\n\nThe prior month came in at 57.4.\n\nThe index is a monthly survey of purchasing managers \u2014 above 50 means manufacturing in that region expanded; below 50 means it shrank.\n\nImpact is tagged medium on the week\u2019s release list.\n\nThe holiday-shortened week runs Dec. 28 through Jan. 1.\n\nWhich regional print do you treat as the best early read on factory orders?",
+        "body": "Chicago PMI (Dec) posts Tuesday, Dec. 30, at 2:45 p.m.\nET.\n\nIt is a purchasing managers\u2019 index for manufacturing in the Chicago area; readings above 50 point to expansion, below 50 to contraction.\n\nEstimate: 56.6.\n\nPrior month: 57.4.\n\nCalendar tags the release as medium impact.\n\n#EconCalendar\n\nDo you treat regional PMI prints as a lead-in to the national factory data?",
         "skip_reason": "",
         "supporting_data": [
-          "Chicago PMI (Dec) date/time: 2026-12-30 14:45:00 \u2014 source: economic_calendar (FMP)",
-          "Estimate: 56.6 \u2014 source: economic_calendar (FMP)",
-          "Previous: 57.4 \u2014 source: economic_calendar (FMP)",
-          "Impact: Medium \u2014 source: economic_calendar (FMP)",
-          "week_start / week_end: 2026-12-28 / 2027-01-01 \u2014 source: FMP_DATA"
+          "Chicago PMI (Dec) estimate: 56.6 \u2014 source: FMP economic_calendar",
+          "Chicago PMI previous: 57.4 \u2014 source: FMP economic_calendar",
+          "Release date/time: 2026-12-30 14:45:00 ET \u2014 source: FMP economic_calendar",
+          "Impact: Medium \u2014 source: FMP economic_calendar"
         ],
-        "source_url": "https://www.barrons.com/articles/fed-minutes-housing-data-what-to-watch-this-week-204b2fbb",
-        "source_notes": "https://www.barrons.com/articles/fed-minutes-housing-data-what-to-watch-this-week-204b2fbb"
+        "source_url": "https://financialmodelingprep.com/developer/docs/stable/economics-calendar",
+        "source_notes": "https://financialmodelingprep.com/developer/docs/stable/economics-calendar"
       },
       {
-        "title": "Three jobless prints Dec. 31 at 1:30 p.m.",
+        "title": "Fed minutes out Tuesday evening 7 p.m.",
         "status": "ready",
         "kind": "x_idea",
-        "body": "Wednesday, Dec. 31, at 1:30 p.m.\nET \u2014 three labor releases in one bundle.\n\nInitial jobless claims (week ended Dec. 26):\n\n- Estimate: 185,000\n- Prior week: 181,000\n\nContinuing claims (week ended Dec. 19):\n\n- Estimate: 1,698,000\n- Prior: 1,652,000\n\nFour-week average of initial claims:\n\n- Estimate: 187,000\n- Prior: 184,500\n\nInitial claims count new filings for unemployment benefits; continuing claims count people still on benefits \u2014 both are tagged high impact.\n\nNo earnings dates are listed in this week\u2019s calendar feed.\n\nDo you weight the headline initial number or the four-week average more in a holiday week?",
+        "body": "FOMC Minutes are scheduled for Tuesday, Dec. 30, at 7:00 p.m.\nET.\n\nThe minutes spell out what officials discussed at the Federal Open Market Committee meeting \u2014 votes, risks, and language around inflation and jobs \u2014 not a new rate decision.\n\nNo consensus estimate is listed in the calendar; the release is the document itself.\n\nImpact flag: High.\n\nThat lands in a shortened holiday week (calendar window Dec. 28 through Jan. 1 in the data set).\n\n#Fed\n\nWhen the minutes drop, what section do you scan first \u2014 inflation, labor, or financial conditions?",
         "skip_reason": "",
         "supporting_data": [
-          "Initial Jobless Claims (Dec/26): estimate 185, previous 181 (K) \u2014 source: economic_calendar (FMP)",
-          "Continuing Jobless Claims (Dec/19): estimate 1698, previous 1652 \u2014 source: economic_calendar (FMP)",
-          "Jobless Claims 4-Week Average (Dec/26): estimate 187, previous 184.5 (K) \u2014 source: economic_calendar (FMP)",
-          "Release time: 2026-12-31 13:30:00 \u2014 source: economic_calendar (FMP)",
-          "earnings_calendar: empty for week \u2014 source: FMP_DATA"
+          "Event: FOMC Minutes \u2014 source: FMP economic_calendar",
+          "Release date/time: 2026-12-30 19:00:00 ET \u2014 source: FMP economic_calendar",
+          "Impact: High \u2014 source: FMP economic_calendar",
+          "Week window: 2026-12-28 to 2027-01-01 \u2014 source: FMP_DATA mode week-ahead"
         ],
-        "source_url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502",
-        "source_notes": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502"
+        "source_url": "https://financialmodelingprep.com/developer/docs/stable/economics-calendar",
+        "source_notes": "https://financialmodelingprep.com/developer/docs/stable/economics-calendar"
       }
     ]
   }

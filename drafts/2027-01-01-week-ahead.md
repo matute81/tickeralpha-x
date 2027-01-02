@@ -5,121 +5,108 @@ FMP brief: `data/2027-01-01-week-ahead.json`
 
 ---
 
-## Initial claims 188K vs 185K estimate
+## Jobless claims land at 188K vs 185K
 
 **Status:** ready
 **Suggested window:** Stream 3 — Next week preview
 
-**Short Summary:** The Dec. 26 initial jobless-claims print came in at 188,000 applications, above the 185,000 forecast, on the same release as continuing claims and the four-week average.
+**Short Summary:** The weekly count of new U.S. unemployment filings for the week ended Dec. 26 came in at 188,000, above the 185,000 consensus—one of the last high-impact labor prints before cash equities settle into January.
 
 ### Post Body
 
-Initial jobless claims (first-time unemployment filings): 188K actual vs 185K estimate.
+Initial jobless claims: **188K** actual vs **185K** estimate (prior **182K**).
 
-Prior week: 182K.
+That is the count of people filing for unemployment insurance for the first time in a given week—a rough pulse on layoffs and hiring speed.
 
-Released Dec. 31, 2026, 8:30 a.m.
-ET with continuing claims and the four-week average.
+The release hit **2026-12-31** at **13:30** ET.
 
-Continuing claims (people still on unemployment): 1,637K vs 1,658K estimate.
+The four-week average was **186.3K** (estimate **186K**; prior **184.5K**).
 
-Four-week average for initial claims: 186.25K vs 186K estimate.
-
-All three are labeled high-impact in the calendar.
-
-What do you watch first when the next weekly claims report hits the tape?
+What labor print do you want on the calendar after the holiday week?
 
 ### Supporting Data
 
 - Initial jobless claims actual: 188K — source: FMP economic_calendar
 - Initial jobless claims estimate: 185K — source: FMP economic_calendar
 - Initial jobless claims previous: 182K — source: FMP economic_calendar
-- Release date/time: 2026-12-31 13:30:00 — source: FMP economic_calendar
-- Continuing jobless claims actual: 1,637K — source: FMP economic_calendar
-- Continuing jobless claims estimate: 1,658K — source: FMP economic_calendar
-- Jobless claims 4-week average actual: 186.25K — source: FMP economic_calendar
+- Release date/time: 2026-12-31 13:30:00 US — source: FMP economic_calendar
+- Jobless claims 4-week average actual: 186.25K (rounded 186.3K) — source: FMP economic_calendar
 - Jobless claims 4-week average estimate: 186K — source: FMP economic_calendar
+- Jobless claims 4-week average previous: 184.5K — source: FMP economic_calendar
 
 **Source URL:** https://financialmodelingprep.com/api/v3/economic_calendar
 
 ---
 
-## November goods trade gap −162.7B
+## Continuing claims 1,637K beat 1,658K est.
 
 **Status:** ready
 **Suggested window:** Stream 3 — Next week preview
 
-**Short Summary:** The U.S. goods trade balance for November printed at −$162.7 billion, wider than the −$146 billion consensus and the −$149.68 billion prior reading.
+**Short Summary:** Americans already on unemployment rolls totaled 1.637 million for the week ended Dec. 19, below the 1.658 million forecast—paired with the latest initial-claims print, it rounds out the year-end job-market snapshot.
 
 ### Post Body
 
-Goods trade balance (exports minus imports of physical goods, in billions of dollars): −162.7B actual.
+Continuing jobless claims: **1,637K** vs **1,658K** estimate.
 
-Estimate: −146.0B.
+That line counts people still receiving unemployment benefits after the first filing—longer-stay joblessness, not just new layoffs.
 
-Previous: −149.68B.
+Released **2026-12-31** at **13:30** ET alongside the initial-claims data.
 
-Calendar impact: high.
+Prior reading: **1,638K**.
 
-Release: Dec. 28, 2026, 8:30 a.m.
-ET.
-
-The reading measures how much more the U.S. imported than exported in goods for November.
-
-Which trade line item do you usually dig into after this print?
+Which side of the labor report do you track first—new filings or continuing claims?
 
 ### Supporting Data
 
-- Goods trade balance actual: −162.7B — source: FMP economic_calendar
-- Goods trade balance estimate: −146B — source: FMP economic_calendar
-- Goods trade balance previous: −149.68B — source: FMP economic_calendar
-- Release date/time: 2026-12-28 13:30:00 — source: FMP economic_calendar
+- Continuing jobless claims actual: 1637K — source: FMP economic_calendar
+- Continuing jobless claims estimate: 1658K — source: FMP economic_calendar
+- Continuing jobless claims previous: 1638K — source: FMP economic_calendar
+- Release date/time: 2026-12-31 13:30:00 US — source: FMP economic_calendar
 - Impact: High — source: FMP economic_calendar
 
 **Source URL:** https://financialmodelingprep.com/api/v3/economic_calendar
 
 ---
 
-## S&P 7265.61 after −0.9% final day
+## S&P 7,265.61; VIX 17.69 at year-end
 
 **Status:** ready
 **Suggested window:** Stream 3 — Next week preview
 
-**Short Summary:** Major U.S. benchmarks finished the last session of 2026 lower, with the S&P 500 at 7,265.61 and the VIX up 5.2% to 17.69—levels that sit under the week-ahead calendar with no earnings dates in the feed.
+**Short Summary:** The last U.S. index prints in the feed show broad benchmarks down about 1% on the session, with the volatility gauge at 17.69, as headlines around new strikes on Iran circulated while U.S. stocks were closed for New Year’s Day.
 
 ### Post Body
 
-Last U.S. index marks in the feed (prior close, not live):
+Last index marks in the dataset (prior-session close framing):
 
-- $SPX (^GSPC) −0.9% to 7,265.61
+- $^GSPC **-0.9%** to **7,265.61**
+- $^IXIC **-1.0%** to **24,493.17**
+- $^DJI **-0.9%** to **49,520.78**
 
-- Nasdaq Composite (^IXIC) −1.0% to 24,493.17
+CBOE Volatility Index **17.69** (**+5.2%** on the day; prior close **16.82**).
 
-- Dow (^DJI) −0.9% to 49,520.78
+U.S. equities were shut for the **2027-01-01** holiday; CNBC reported U.S. airstrikes against Iran the same day.
 
-- Russell 2000 (^RUT) −0.9% to 2,621.44
+MarketWatch noted oil moving and bitcoin sliding on that headline complex while U.S. cash markets were closed.
 
-CBOE volatility index (^VIX): +5.2% to 17.69.
+Seeking Alpha’s year-end S&P snapshot cited a **four-day** losing streak to close **2026** and the index roughly **7.1%** below its record close.
 
-Week-ahead snapshot: earnings calendar empty in today’s pull; economic calendar in the bundle runs through Dec. 31, 2026.
-
-New York Post on the year: S&P 500 closed 2026 with a 6.1% gain for the year vs roughly 16% in 2025, per that write-up.
-
-Which benchmark do you line up first when cash equities trade again?
+When cash trading resumes, what is the first benchmark you check?
 
 ### Supporting Data
 
-- S&P 500 price: 7,265.61 — source: FMP indexes ^GSPC
-- S&P 500 changesPercentage: −0.9% — source: FMP indexes ^GSPC
-- Nasdaq Composite price: 24,493.17 — source: FMP indexes ^IXIC
-- Nasdaq Composite changesPercentage: −1.0% — source: FMP indexes ^IXIC
-- Dow Jones price: 49,520.78 — source: FMP indexes ^DJI
-- Dow Jones changesPercentage: −0.9% — source: FMP indexes ^DJI
-- Russell 2000 price: 2,621.44 — source: FMP indexes ^RUT
-- Russell 2000 changesPercentage: −0.9% — source: FMP indexes ^RUT
-- VIX price: 17.69 — source: FMP indexes ^VIX
-- VIX changesPercentage: +5.2% — source: FMP indexes ^VIX
-- S&P 2026 annual gain cited: 6.1% — source: https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/
-- earnings_calendar length: 0 entries — source: FMP_DATA earnings_calendar
+- S&P 500 (^GSPC) price: 7,265.61 — source: FMP indexes
+- S&P 500 change: -65.83 — source: FMP indexes
+- S&P 500 changesPercentage: -0.9% — source: FMP indexes
+- Nasdaq Composite (^IXIC) price: 24,493.17 — source: FMP indexes
+- Nasdaq Composite changesPercentage: -1.0% — source: FMP indexes
+- Dow Jones (^DJI) price: 49,520.78 — source: FMP indexes
+- Dow Jones changesPercentage: -0.9% — source: FMP indexes
+- VIX price: 17.69 — source: FMP indexes
+- VIX changesPercentage: 5.2% — source: FMP indexes
+- VIX previousClose: 16.82 — source: FMP indexes
+- session_date: 2027-01-01 — source: FMP_DATA
+- Four-day losing streak / ~7.1% below record close: narrative — source: https://seekingalpha.com/article/4981425-sp500-snapshot-index-posts-6-1-percent-annual-gain
 
-**Source URL:** https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/
+**Source URL:** https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html
